@@ -18,6 +18,7 @@ on:
       - "**/*.woff"
       - "**/*.woff2"
       - "scripts/generate-sw.sh"
+      - ".agents/skills/creer-questionnaire/SKILL.md"
       - ".github/workflows/**"
   workflow_dispatch:
 

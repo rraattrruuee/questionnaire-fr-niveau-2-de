@@ -7,7 +7,7 @@
   <link rel="icon" href="quiz_icon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="quiz_icon.png" />
   <link rel="manifest" href="manifest.json" />
-  <title>QuizMaster Dynamique - Générateur & Importateur</title>
+  <title>QuizMaster Dynamique - Générateur &amp; Importateur</title>
   <script>
     (function () {
       try {
@@ -24,7 +24,7 @@
   <link rel="stylesheet" href="css/quiz.css" />
   <style>
     .qm-container {
-      max-width: 900px;
+      max-width: 960px;
       margin: 2rem auto;
       padding: 2rem;
       background: var(--quiz-card-bg);
@@ -48,7 +48,79 @@
       border-radius: 12px;
       margin-bottom: 20px;
     }
-    .prompt-label { margin: 0 0 10px; font-weight: 700; color: var(--quiz-btn-text); font-size: 0.9rem; }
+    .prompt-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .prompt-label {
+      margin: 0;
+      font-weight: 700;
+      color: var(--quiz-btn-text);
+      font-size: 0.92rem;
+    }
+    .skill-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: color-mix(in srgb, var(--quiz-main-btn) 18%, transparent);
+      color: var(--quiz-text);
+      border: 1px solid color-mix(in srgb, var(--quiz-main-btn) 45%, transparent);
+    }
+    .skill-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .btn-secondary-sm {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--quiz-card-bg);
+      color: var(--quiz-text);
+      border: 1px solid var(--quiz-border);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      transition: border-color 0.2s, background-color 0.2s;
+    }
+    .btn-secondary-sm:hover {
+      border-color: var(--quiz-main-btn);
+      background: color-mix(in srgb, var(--quiz-main-btn) 10%, var(--quiz-card-bg));
+    }
+    .btn-secondary-sm input[type="file"] {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      cursor: pointer;
+      font-size: 100px;
+    }
+    .prompt-toggle-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.82rem;
+      color: var(--quiz-text);
+      cursor: pointer;
+      margin-left: auto;
+    }
+    .prompt-toggle-label input {
+      accent-color: var(--quiz-main-btn);
+    }
     .prompt-box {
       display: block;
       width: 100%;
@@ -78,23 +150,174 @@
       cursor: pointer;
       transition: filter 0.3s ease, transform 0.3s ease;
     }
-    .btn-prompt-copy:hover { filter: brightness(0.9); transform: translateY(-1px); }
+    .btn-prompt-copy:hover { filter: brightness(0.92); transform: translateY(-1px); }
     .btn-prompt-copy.success { background: var(--quiz-correct) !important; }
-    .import-zone { display: flex; flex-direction: column; gap: 15px; margin-top: 10px; }
+
+    /* Onglets Création QCM / Import JSON */
+    .qm-tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--quiz-border);
+      padding-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    .qm-tab {
+      background: var(--quiz-card-inner);
+      color: var(--quiz-text);
+      border: 1px solid var(--quiz-border);
+      padding: 8px 16px;
+      border-radius: 10px;
+      font: inherit;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .qm-tab.active {
+      background: var(--quiz-main-btn);
+      color: #fff;
+      border-color: var(--quiz-main-btn);
+    }
+
+    /* Constructeur QCM */
+    .builder-card {
+      background: var(--quiz-card-inner);
+      border: 1px solid var(--quiz-border);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    .builder-card h2 {
+      margin: 0 0 12px;
+      font-size: 1.05rem;
+      color: var(--quiz-btn-text);
+    }
+    .field-grid {
+      display: grid;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    @media (min-width: 700px) {
+      .field-grid-2 { grid-template-columns: 1fr 1fr; }
+    }
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .field-group label {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--quiz-text);
+    }
+    .qm-input, .qm-select, .qm-textarea {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 9px 11px;
+      border-radius: 8px;
+      border: 1px solid var(--quiz-border);
+      background: var(--quiz-card-bg);
+      color: var(--quiz-text);
+      font: inherit;
+      font-size: 0.92rem;
+    }
+    .qm-input:focus, .qm-select:focus, .qm-textarea:focus {
+      outline: none;
+      border-color: var(--quiz-main-btn);
+    }
+    .cat-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+    .option-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .option-row input[type="radio"] {
+      accent-color: var(--quiz-correct);
+      width: 18px;
+      height: 18px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .btn-icon-del {
+      background: transparent;
+      color: var(--quiz-wrong, #ef4444);
+      border: 1px solid var(--quiz-border);
+      border-radius: 8px;
+      padding: 6px 10px;
+      cursor: pointer;
+      font-weight: 700;
+      line-height: 1;
+    }
+    .btn-icon-del:hover {
+      background: color-mix(in srgb, #ef4444 15%, transparent);
+    }
+    .question-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .q-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--quiz-card-bg);
+      border: 1px solid var(--quiz-border);
+    }
+    .q-item-info {
+      min-width: 0;
+      flex: 1;
+    }
+    .q-item-title {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--quiz-text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .q-item-meta {
+      font-size: 0.78rem;
+      opacity: 0.8;
+      color: var(--quiz-text);
+    }
+    .q-item-actions {
+      display: flex;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .builder-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
     .file-upload-wrapper { position: relative; overflow: hidden; display: block; width: 100%; }
     .btn-file-custom {
       display: flex; align-items: center; justify-content: center; gap: 10px;
       background: var(--quiz-card-bg); color: var(--quiz-btn-text);
       border: 2px solid var(--quiz-btn-border); padding: 10px 15px;
       border-radius: 8px; font-weight: 700; cursor: pointer;
-      transition: all 0.3s ease; width: 100%; text-align: center;
+      transition: all 0.3s ease; width: 100%; text-align: center; box-sizing: border-box;
     }
     .btn-file-custom:hover { background: var(--quiz-btn-text); color: #fff; }
     .file-upload-wrapper input[type="file"] {
       font-size: 100px; position: absolute; left: 0; top: 0; opacity: 0; cursor: pointer;
     }
     #json-paste {
-      width: 100%; padding: 10px; border-radius: 8px;
+      width: 100%; padding: 10px; border-radius: 8px; box-sizing: border-box;
       border: 2px solid var(--quiz-border); background: var(--quiz-card-bg);
       font: inherit; color: var(--quiz-text); transition: border-color 0.3s;
     }
@@ -104,7 +327,7 @@
       padding: 10px 15px; border-radius: 8px; font: inherit; font-weight: 700;
       width: 100%; transition: filter 0.3s ease;
     }
-    .btn-load:hover { filter: brightness(0.9); }
+    .btn-load:hover { filter: brightness(0.92); }
     .export-button { background: var(--quiz-btn-text); color: #fff; }
     .export-overlay {
       position: fixed; inset: 0; background: var(--scrim);
@@ -118,7 +341,7 @@
     .export-modal h2 { margin: 0 0 1rem; color: var(--quiz-text); font-size: 1.25rem; }
     .export-modal label { display: block; margin-bottom: 0.5rem; font-weight: 700; color: var(--quiz-btn-text); }
     .export-modal input {
-      width: 100%; padding: 0.85rem 1rem; border-radius: 10px;
+      width: 100%; box-sizing: border-box; padding: 0.85rem 1rem; border-radius: 10px;
       border: 1px solid var(--quiz-border); margin-bottom: 1rem;
       font-size: 1rem; color: var(--quiz-text); background: var(--quiz-card-inner);
     }
@@ -156,32 +379,173 @@
   <div class="qm-container anim-border-fade">
     <h1>
       QuizMaster Dynamique <span class="couleur-qui-change">:</span>
-      <span class="clignotant">Générateur & Importateur</span>
+      <span class="clignotant">Générateur &amp; Constructeur QCM</span>
     </h1>
 
+    <!-- Section Prompt IA synchronisée avec SKILL.md -->
     <div class="prompt-container">
-      <p class="prompt-label">Prompt pour l'IA (génère le format complet avec catégories) :</p>
-      <textarea class="prompt-box" id="prompt-text" readonly spellcheck="false"></textarea>
+      <div class="prompt-header">
+        <p class="prompt-label">Prompt pour l'IA (synchronisé avec le fichier Skill <code>.md</code>) :</p>
+        <span id="skill-status" class="skill-badge" aria-live="polite">Chargement de SKILL.md...</span>
+      </div>
+      <div class="skill-controls">
+        <label class="btn-secondary-sm">
+          <span>Importer un .md</span>
+          <input type="file" id="skill-file-input" accept=".md,.txt" />
+        </label>
+        <button class="btn-secondary-sm" id="sync-skill-btn" type="button">Synchroniser depuis SKILL.md</button>
+        <label class="prompt-toggle-label">
+          <input type="checkbox" id="prompt-json-wrapper" checked />
+          <span>Ajouter l'en-tête « sortie JSON directe »</span>
+        </label>
+      </div>
+      <textarea class="prompt-box" id="prompt-text" readonly spellcheck="false" aria-label="Prompt pour l'IA"></textarea>
       <button class="btn-prompt-copy" id="copy-btn" type="button">Copier le prompt</button>
     </div>
 
-    <div class="qm-grid">
-      <div>
-        <label style="display:block;margin-bottom:5px;font-weight:700;color:var(--quiz-text)">Charger un fichier :</label>
-        <div class="file-upload-wrapper">
-          <div class="btn-file-custom"><span>Sélectionner un JSON</span></div>
-          <input type="file" id="file-input" accept=".json" />
-        </div>
-      </div>
-      <div>
-        <label style="display:block;margin-bottom:5px;font-weight:700;color:var(--quiz-text)">Coller du JSON :</label>
-        <div style="display:flex;gap:5px">
-          <textarea id="json-paste" placeholder="Collez le code ici..." style="height:42px;flex-grow:1"></textarea>
-          <button class="btn-load" id="load-paste" type="button" style="height:42px;width:auto">Charger</button>
-          <button id="export-btn" class="btn-load export-button" type="button" style="height:42px;width:auto;display:none">Exporter</button>
-        </div>
-      </div>
+    <!-- Onglets Constructeur QCM vs Import JSON -->
+    <div class="qm-tabs" role="tablist">
+      <button class="qm-tab active" id="tab-builder" type="button" role="tab" aria-selected="true">Créer / Éditer un QCM</button>
+      <button class="qm-tab" id="tab-import" type="button" role="tab" aria-selected="false">Importer / Coller du JSON</button>
     </div>
+
+    <!-- Panneau Constructeur QCM -->
+    <section id="panel-builder" role="tabpanel">
+      <div class="builder-card">
+        <h2>1. Informations du questionnaire</h2>
+        <div class="field-grid field-grid-2">
+          <div class="field-group">
+            <label for="builder-title">Titre du questionnaire</label>
+            <input class="qm-input" id="builder-title" type="text" placeholder="Ex. : Vocabulaire et grammaire — Chapitre 3" />
+          </div>
+          <div class="field-group">
+            <label for="builder-subject">Matière</label>
+            <select class="qm-select" id="builder-subject">
+              <option value="anglais">Anglais</option>
+              <option value="francais">Français</option>
+              <option value="italien">Italien</option>
+              <option value="ses">Sciences Économiques &amp; Sociales</option>
+              <option value="histoire-geo">Histoire-Géographie</option>
+              <option value="emc">EMC</option>
+              <option value="mathematiques">Mathématiques</option>
+              <option value="snat">SNT</option>
+              <option value="physique-chimie">Physique-Chimie</option>
+              <option value="svt">SVT</option>
+            </select>
+          </div>
+        </div>
+        <div class="field-group">
+          <label for="builder-description">Description</label>
+          <input class="qm-input" id="builder-description" type="text" placeholder="Courte description affichée sur la carte du quiz..." />
+        </div>
+      </div>
+
+      <div class="builder-card">
+        <h2>2. Catégories</h2>
+        <div class="cat-bar">
+          <select class="qm-select" id="builder-cat-select" style="flex:1;min-width:180px" aria-label="Catégorie active"></select>
+          <button class="btn-secondary-sm" id="del-cat-btn" type="button">Supprimer la catégorie</button>
+        </div>
+        <div class="cat-bar">
+          <input class="qm-input" id="new-cat-name" type="text" placeholder="Nom d'une nouvelle catégorie..." style="flex:1;min-width:180px" />
+          <label style="display:inline-flex;align-items:center;gap:6px;font-size:0.85rem;color:var(--quiz-text)">
+            <input type="checkbox" id="new-cat-notepad" style="accent-color:var(--quiz-main-btn)" />
+            <span>Brouillon (notepad)</span>
+          </label>
+          <button class="btn-secondary-sm" id="add-cat-btn" type="button">+ Ajouter catégorie</button>
+        </div>
+      </div>
+
+      <div class="builder-card">
+        <h2 id="q-form-heading">3. Ajouter une question (QCM / Vrai-Faux / Libre)</h2>
+        <div class="field-grid field-grid-2">
+          <div class="field-group">
+            <label for="q-type">Type de question</label>
+            <select class="qm-select" id="q-type">
+              <option value="mcq" selected>QCM (Choix multiples)</option>
+              <option value="vf">Vrai ou Faux</option>
+              <option value="text">Réponse libre (texte)</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="q-image">Image / SVG (optionnel : URL ou chemin)</label>
+            <input class="qm-input" id="q-image" type="text" placeholder="Ex. : assets/images/..." />
+          </div>
+        </div>
+
+        <div class="field-group" style="margin-bottom:12px">
+          <label for="q-text">Énoncé de la question</label>
+          <textarea class="qm-textarea" id="q-text" rows="2" placeholder="Posez une question autonome..."></textarea>
+        </div>
+
+        <!-- Options QCM -->
+        <div id="q-mcq-box" class="field-group" style="margin-bottom:12px">
+          <label>Choix de réponse (cochez le bouton rond devant la bonne réponse)</label>
+          <div id="q-options-list"></div>
+          <div>
+            <button class="btn-secondary-sm" id="add-option-btn" type="button">+ Ajouter un choix</button>
+          </div>
+        </div>
+
+        <!-- Options Vrai/Faux -->
+        <div id="q-vf-box" class="field-group hidden" style="margin-bottom:12px">
+          <label>Bonne réponse</label>
+          <div style="display:flex;gap:16px">
+            <label style="display:inline-flex;align-items:center;gap:6px;font-weight:600">
+              <input type="radio" name="q-vf-val" value="0" checked style="accent-color:var(--quiz-correct)" /> Vrai
+            </label>
+            <label style="display:inline-flex;align-items:center;gap:6px;font-weight:600">
+              <input type="radio" name="q-vf-val" value="1" style="accent-color:var(--quiz-correct)" /> Faux
+            </label>
+          </div>
+        </div>
+
+        <!-- Options Texte libre -->
+        <div id="q-txt-box" class="field-group hidden" style="margin-bottom:12px">
+          <label for="q-accepted">Réponses acceptées (séparées par des virgules)</label>
+          <input class="qm-input" id="q-accepted" type="text" placeholder="Ex. : Paris, la ville de Paris" />
+        </div>
+
+        <div class="field-group" style="margin-bottom:12px">
+          <label for="q-solution">Explication (affichée après la réponse)</label>
+          <textarea class="qm-textarea" id="q-solution" rows="2" placeholder="Expliquez pourquoi c'est la bonne réponse..."></textarea>
+        </div>
+
+        <div class="builder-actions">
+          <button class="btn-load" id="save-q-btn" type="button" style="width:auto">+ Ajouter la question au QCM</button>
+          <button class="btn-secondary-sm hidden" id="cancel-edit-btn" type="button">Annuler la modification</button>
+        </div>
+
+        <div id="q-list-container" class="question-list"></div>
+      </div>
+
+      <div class="builder-actions">
+        <button class="btn-load" id="download-json-btn" type="button" style="width:auto">Télécharger le JSON</button>
+        <button class="btn-load export-button" id="builder-export-btn" type="button" style="width:auto">Exporter en HTML autonome</button>
+        <button class="btn-secondary-sm" id="reset-builder-btn" type="button">Nouveau questionnaire vide</button>
+      </div>
+    </section>
+
+    <!-- Panneau Import / Collage JSON -->
+    <section id="panel-import" class="hidden" role="tabpanel">
+      <div class="qm-grid">
+        <div>
+          <label style="display:block;margin-bottom:5px;font-weight:700;color:var(--quiz-text)">Charger un fichier JSON :</label>
+          <div class="file-upload-wrapper">
+            <div class="btn-file-custom"><span>Sélectionner un JSON</span></div>
+            <input type="file" id="file-input" accept=".json" />
+          </div>
+        </div>
+        <div>
+          <label for="json-paste" style="display:block;margin-bottom:5px;font-weight:700;color:var(--quiz-text)">Coller ou modifier le JSON :</label>
+          <div style="display:flex;gap:5px">
+            <textarea id="json-paste" placeholder="Collez le code ici..." style="height:42px;flex-grow:1"></textarea>
+            <button class="btn-load" id="load-paste" type="button" style="height:42px;width:auto">Charger</button>
+            <button id="export-btn" class="btn-load export-button" type="button" style="height:42px;width:auto;display:none">Exporter</button>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <div id="export-modal" class="export-overlay hidden">
       <div class="export-modal">
@@ -195,119 +559,470 @@
       </div>
     </div>
 
-    <label class="preview-label">Aperçu (moteur réel de quiz.html) :</label>
+    <label class="preview-label">Aperçu en direct (moteur réel de quiz.html) :</label>
     <div id="preview-placeholder" class="preview-placeholder">
-      Importez un JSON pour voir l'aperçu avec le moteur du site.
+      Ajoutez une question QCM ou importez un JSON pour voir l'aperçu avec le moteur du site.
     </div>
     <iframe id="preview-frame" class="preview-frame hidden" title="Aperçu du quiz"></iframe>
   </div>
 
   <script>
     var loadedQuiz = null;
+    var rawSkillMarkdown = "";
+    var skillSourceLabel = "";
+    var editingQuestionIndex = -1;
+    var previewTimer = null;
+
+    var builderState = {
+      subject: "anglais",
+      title: "Mon nouveau QCM",
+      description: "Questionnaire à choix multiples généré avec QuizMaster.",
+      categories: [
+        { category: "1. Questions générales", notepad: false, questions: [] }
+      ]
+    };
+
+    var JSON_WRAPPER_HEADER = [
+      "=== CONSIGNE DE SORTIE POUR QUIZMASTER ===",
+      "Applique rigoureusement toutes les règles du fichier SKILL.md ci-dessous",
+      "(notamment : \"correct\" = entier 0-based, longueur homogène des options,",
+      "autonomie stricte de chaque question, zéro spoiler dans les SVG, champ \"solution\" obligatoire).",
+      "IMPORTANT : Au lieu d'écrire un script Python, produis DIRECTEMENT le fichier JSON final complet,",
+      "prêt à être collé dans QuizMaster (aucun texte hors JSON, aucune balise markdown).",
+      "",
+      "PARAMÈTRES À COMPLÉTER :",
+      "- Matière (id) : [ex: anglais, francais, ses, svt, mathematiques...]",
+      "- Thème / Cours : [COLLER LE COURS OU LE THÈME ICI]",
+      "- Nombre de questions souhaité : [ex: 30]",
+      "",
+      "=== CONTENU DU SKILL OFFICIEL (.md) ==="
+    ].join("\n");
 
     function byId(id) { return document.getElementById(id); }
 
-    var GENERATION_PROMPT = [
-      "Tu es professeur et generateur de questionnaires scolaires pour une application",
-      "web. Produis LE FICHIER JSON COMPLET d'un questionnaire, pret a etre enregistre.",
-      "Reponds UNIQUEMENT avec le JSON : aucun texte, aucune balise markdown.",
-      "",
-      "=== COMMENT LE MOTEUR LIT CE FICHIER (a respecter a la lettre) ===",
-      "Le fichier decrit un questionnaire divise en categories. Chaque question est",
-      "soit un QCM (\"mcq\"), soit une reponse libre (\"text\"). Le moteur interprete :",
-      "- \"type\": \"mcq\"  -> boutons ; \"options\" = liste des choix ;",
-      "                    \"correct\" = INDEX de la bonne reponse (0 = 1er choix).",
-      "- \"type\": \"text\" -> champ de saisie ; \"accepted\" = TOUTES les reponses acceptees",
-      "                    (majuscules, espaces et virgules sont ignores).",
-      "- \"solution\"     -> explication affichee a l'eleve apres sa reponse.",
-      "- \"image\"        -> (facultatif) URL ou base64 affichee au-dessus des reponses.",
-      "",
-      "=== STRUCTURE EXACTE (memes cles, memes niveaux) ===",
-      "{",
-      "  \"subject\": \"[MATIERE]\",",
-      "  \"title\": \"[TITRE DU QUESTIONNAIRE]\",",
-      "  \"description\": \"[COURTE DESCRIPTION]\",",
-      "  \"css\": \"[CSS PERSONNALISE FACULTATIF, ex : .important{color:#f59e0b;font-weight:900;}]\",",
-      "  \"categories\": [",
-      "    {",
-      "      \"category\": \"1. [NOM DE LA CATEGORIE]\",",
-      "      \"questions\": [",
-      "        {",
-      "          \"text\": \"Question a choix multiple ?\",",
-      "          \"type\": \"mcq\",",
-      "          \"image\": \"[FACULTATIF : URL, chemin, ou data:image/png;base64,...]\",",
-      "          \"options\": [\"Choix A\", \"Choix B\", \"Choix C\"],",
-      "          \"correct\": 0,",
-      "          \"solution\": \"Explication claire de la bonne reponse.\"",
-      "        },",
-      "        {",
-      "          \"text\": \"Question a reponse libre ? (tu peux aussi mettre <img src='...'> dans le texte)\",",
-      "          \"type\": \"text\",",
-      "          \"accepted\": [\"reponse attendue\", \"variante acceptee\"],",
-      "          \"solution\": \"Explication detaillee.\"",
-      "        }",
-      "      ]",
-      "    }",
-      "  ]",
-      "}",
-      "",
-      "=== PARAMETRES DE CE QUESTIONNAIRE ===",
-      "- Matiere : [MATIERE]                 (ex : Italien)",
-      "- Niveau : [NIVEAU]                   (ex : Seconde)",
-      "- Theme : [SUJET DETAILLE]",
-      "- Nombre de categories : [N]          (ex : 5)",
-      "- Questions par categorie : entre [X] et [Y]",
-      "- Total minimum : [TOTAL]",
-      "- Langue des intitules et explications : [LANGUE]",
-      "",
-      "=== REGLES STRICTES ===",
-      "1. Reponds UNIQUEMENT par le fichier JSON (pas de texte, pas de balises).",
-      "2. Utilise EXACTEMENT ces cles : subject, title, description, css (facultatif),",
-      "   categories, category, questions, text, type, image (facultatif), options,",
-      "   correct, accepted, solution.",
-      "3. \"correct\" est un NOMBRE (index) pour \"mcq\" : n'y mets jamais du texte.",
-      "4. \"accepted\" est une LISTE de chaines pour \"text\".",
-      "5. Dans les chaines : guillemets simples (') pour le HTML, guillemets francais",
-      "   « » pour citer. Jamais de guillemets doubles non echappes.",
-      "6. Aucun retour a la ligne reel dans une chaine : utilise <br> ou <p>.",
-      "7. Aucun LaTeX. Puissances : x<sup>2</sup>. Multiplication : ×.",
-      "8. Tu peux utiliser du HTML/des classes dans \"text\" et definir les styles dans",
-      "   \"css\" (ex : <span class='important'>mot</span>). Classes fournies :",
-      "   couleur-qui-change, clignotant, anim-border-fade.",
-      "9. IMAGES : tu peux ajouter une image a une question avec le champ \"image\"",
-      "   (URL, chemin, ou data-URI base64 : \"data:image/png;base64,....\") OU une balise",
-      "   <img src='...'> dans le \"text\". Si j'ai fourni le base64, recopie-le tel quel.",
-      "10. Varie les questions (vocabulaire, comprehension, application, production) et",
-      "    les distracteurs. Accorde correctement genre et nombre.",
-      "11. Verifie que le JSON est valide (virgules, accolades, crochets) avant de repondre.",
-      "",
-      "THEME A TRAITER : [SUJET DETAILLE]"
-    ].join("\n");
+    function fetchText(url) {
+      return fetch(url, { cache: "no-store" }).then(function (res) {
+        if (!res.ok) throw new Error("Impossible de charger " + url);
+        return res.text();
+      });
+    }
+
+    /* ---------------------------------------------------------
+       1. Synchronisation du fichier .md (SKILL.md)
+       --------------------------------------------------------- */
+    function renderPromptBox() {
+      var useWrapper = byId("prompt-json-wrapper").checked;
+      var text = rawSkillMarkdown || "";
+      if (useWrapper && text) {
+        byId("prompt-text").value = JSON_WRAPPER_HEADER + "\n\n" + text;
+      } else {
+        byId("prompt-text").value = text;
+      }
+      byId("skill-status").textContent = skillSourceLabel || "SKILL.md synchronisé";
+    }
+
+    function loadOfficialSkillMd(forceRefresh) {
+      if (!forceRefresh) {
+        try {
+          var customMd = localStorage.getItem("qm_custom_skill_md");
+          var customName = localStorage.getItem("qm_custom_skill_name");
+          if (customMd) {
+            rawSkillMarkdown = customMd;
+            skillSourceLabel = "Importé : " + (customName || "fichier.md");
+            renderPromptBox();
+            return;
+          }
+        } catch (e) {}
+      } else {
+        try {
+          localStorage.removeItem("qm_custom_skill_md");
+          localStorage.removeItem("qm_custom_skill_name");
+        } catch (e) {}
+      }
+
+      byId("skill-status").textContent = "Synchronisation...";
+      fetchText(".agents/skills/creer-questionnaire/SKILL.md")
+        .catch(function () { return fetchText("assets/creer-questionnaire.md"); })
+        .then(function (md) {
+          rawSkillMarkdown = md;
+          skillSourceLabel = "Synchronisé avec SKILL.md";
+          renderPromptBox();
+        })
+        .catch(function () {
+          rawSkillMarkdown = "Impossible de charger SKILL.md automatiquement (mode fichier local ?). Utilisez le bouton « Importer un .md » pour charger .agents/skills/creer-questionnaire/SKILL.md.";
+          skillSourceLabel = "Hors-ligne — import .md manuel";
+          renderPromptBox();
+        });
+    }
+
+    function handleSkillMdUpload(event) {
+      var file = event.target.files[0];
+      if (!file) return;
+      var reader = new FileReader();
+      reader.onload = function (e) {
+        rawSkillMarkdown = e.target.result;
+        skillSourceLabel = "Importé : " + file.name;
+        try {
+          localStorage.setItem("qm_custom_skill_md", rawSkillMarkdown);
+          localStorage.setItem("qm_custom_skill_name", file.name);
+        } catch (err) {}
+        renderPromptBox();
+      };
+      reader.readAsText(file, "UTF-8");
+    }
 
     function copyPrompt() {
       var btn = byId("copy-btn");
-      navigator.clipboard.writeText(GENERATION_PROMPT).then(function () {
+      navigator.clipboard.writeText(byId("prompt-text").value).then(function () {
         btn.textContent = "Copié !";
         btn.classList.add("success");
         setTimeout(function () { btn.textContent = "Copier le prompt"; btn.classList.remove("success"); }, 2000);
       });
     }
 
-    function updateExportButtonVisibility() {
-      var exportBtn = byId("export-btn");
-      if (exportBtn) exportBtn.style.display = loadedQuiz ? "inline-flex" : "none";
+    /* ---------------------------------------------------------
+       2. Constructeur de QCM (Créer / Éditer)
+       --------------------------------------------------------- */
+    function loadSubjectsFromConfig() {
+      fetchText("data/config.json").then(function (txt) {
+        var cfg = JSON.parse(txt);
+        if (!cfg || !Array.isArray(cfg.subjects)) return;
+        var sel = byId("builder-subject");
+        var current = sel.value;
+        sel.innerHTML = "";
+        cfg.subjects.forEach(function (sub) {
+          var opt = document.createElement("option");
+          opt.value = sub.id;
+          opt.textContent = (sub.icon ? sub.icon + " " : "") + sub.name;
+          sel.appendChild(opt);
+        });
+        if (current) sel.value = current;
+      }).catch(function () {});
+    }
+
+    function renderOptionInputs(options, correctIdx) {
+      var list = byId("q-options-list");
+      list.innerHTML = "";
+      var opts = (options && options.length >= 2) ? options : ["", "", "", ""];
+      var corr = typeof correctIdx === "number" ? correctIdx : 0;
+      if (corr < 0 || corr >= opts.length) corr = 0;
+
+      opts.forEach(function (val, idx) {
+        var row = document.createElement("div");
+        row.className = "option-row";
+
+        var radio = document.createElement("input");
+        radio.type = "radio";
+        radio.name = "q-mcq-correct";
+        radio.value = String(idx);
+        radio.checked = (idx === corr);
+        radio.title = "Bonne réponse";
+        radio.setAttribute("aria-label", "Marquer le choix " + (idx + 1) + " comme bonne réponse");
+
+        var input = document.createElement("input");
+        input.type = "text";
+        input.className = "qm-input q-opt-input";
+        input.placeholder = "Choix " + (idx + 1);
+        input.value = val;
+
+        row.appendChild(radio);
+        row.appendChild(input);
+
+        if (opts.length > 2) {
+          var del = document.createElement("button");
+          del.type = "button";
+          del.className = "btn-icon-del";
+          del.textContent = "×";
+          del.title = "Retirer ce choix";
+          del.onclick = function () {
+            var currentOpts = collectMcqOptions();
+            var currentCorr = collectMcqCorrect();
+            currentOpts.splice(idx, 1);
+            if (currentCorr >= currentOpts.length) currentCorr = 0;
+            renderOptionInputs(currentOpts, currentCorr);
+          };
+          row.appendChild(del);
+        }
+        list.appendChild(row);
+      });
+    }
+
+    function collectMcqOptions() {
+      var inputs = document.querySelectorAll("#q-options-list .q-opt-input");
+      var out = [];
+      inputs.forEach(function (inp) { out.push(inp.value); });
+      return out;
+    }
+
+    function collectMcqCorrect() {
+      var checked = document.querySelector("#q-options-list input[name='q-mcq-correct']:checked");
+      return checked ? parseInt(checked.value, 10) : 0;
+    }
+
+    function updateQuestionTypeBoxes() {
+      var type = byId("q-type").value;
+      byId("q-mcq-box").classList.toggle("hidden", type !== "mcq");
+      byId("q-vf-box").classList.toggle("hidden", type !== "vf");
+      byId("q-txt-box").classList.toggle("hidden", type !== "text");
+    }
+
+    function renderCategoriesSelect(selectedIdx) {
+      var sel = byId("builder-cat-select");
+      var idxToKeep = typeof selectedIdx === "number" ? selectedIdx : (sel.selectedIndex >= 0 ? sel.selectedIndex : 0);
+      sel.innerHTML = "";
+      builderState.categories.forEach(function (cat, i) {
+        var opt = document.createElement("option");
+        opt.value = String(i);
+        opt.textContent = cat.category + " (" + cat.questions.length + " q.)" + (cat.notepad ? " [brouillon]" : "");
+        sel.appendChild(opt);
+      });
+      if (idxToKeep >= 0 && idxToKeep < builderState.categories.length) {
+        sel.selectedIndex = idxToKeep;
+      }
+      renderQuestionList();
+    }
+
+    function getActiveCategory() {
+      var idx = parseInt(byId("builder-cat-select").value || "0", 10);
+      return builderState.categories[idx] || builderState.categories[0];
+    }
+
+    function renderQuestionList() {
+      var container = byId("q-list-container");
+      var cat = getActiveCategory();
+      container.innerHTML = "";
+      if (!cat || !cat.questions.length) {
+        container.innerHTML = "<p style='opacity:0.75;font-size:0.85rem;margin:8px 0 0'>Aucune question dans cette catégorie pour l'instant.</p>";
+        return;
+      }
+      cat.questions.forEach(function (q, idx) {
+        var item = document.createElement("div");
+        item.className = "q-item";
+
+        var info = document.createElement("div");
+        info.className = "q-item-info";
+
+        var title = document.createElement("div");
+        title.className = "q-item-title";
+        title.textContent = (idx + 1) + ". " + q.text.replace(/<[^>]+>/g, "");
+
+        var meta = document.createElement("div");
+        meta.className = "q-item-meta";
+        if (q.type === "text") {
+          meta.textContent = "Réponse libre • " + (q.accepted || []).join(", ");
+        } else {
+          var ans = (q.options && q.options[q.correct] !== undefined) ? q.options[q.correct] : "";
+          meta.textContent = "QCM (" + (q.options ? q.options.length : 0) + " choix) • Réponse : " + ans;
+        }
+
+        info.appendChild(title);
+        info.appendChild(meta);
+
+        var actions = document.createElement("div");
+        actions.className = "q-item-actions";
+
+        var editBtn = document.createElement("button");
+        editBtn.type = "button";
+        editBtn.className = "btn-secondary-sm";
+        editBtn.textContent = "Éditer";
+        editBtn.onclick = function () { startEditQuestion(idx); };
+
+        var delBtn = document.createElement("button");
+        delBtn.type = "button";
+        delBtn.className = "btn-icon-del";
+        delBtn.textContent = "×";
+        delBtn.title = "Supprimer cette question";
+        delBtn.onclick = function () {
+          cat.questions.splice(idx, 1);
+          if (editingQuestionIndex === idx) resetQuestionForm();
+          renderCategoriesSelect(parseInt(byId("builder-cat-select").value || "0", 10));
+          syncQuizFromBuilder(true);
+        };
+
+        actions.appendChild(editBtn);
+        actions.appendChild(delBtn);
+
+        item.appendChild(info);
+        item.appendChild(actions);
+        container.appendChild(item);
+      });
+    }
+
+    function startEditQuestion(idx) {
+      var cat = getActiveCategory();
+      var q = cat.questions[idx];
+      if (!q) return;
+      editingQuestionIndex = idx;
+      byId("q-form-heading").textContent = "Modifier la question #" + (idx + 1);
+      byId("save-q-btn").textContent = "Enregistrer la modification";
+      byId("cancel-edit-btn").classList.remove("hidden");
+
+      byId("q-text").value = q.text || "";
+      byId("q-solution").value = q.solution || "";
+      byId("q-image").value = q.image || "";
+
+      if (q.type === "text") {
+        byId("q-type").value = "text";
+        byId("q-accepted").value = (q.accepted || []).join(", ");
+      } else if (q.options && q.options.length === 2 && q.options[0] === "Vrai" && q.options[1] === "Faux") {
+        byId("q-type").value = "vf";
+        var vfRadio = document.querySelector("input[name='q-vf-val'][value='" + q.correct + "']");
+        if (vfRadio) vfRadio.checked = true;
+      } else {
+        byId("q-type").value = "mcq";
+        renderOptionInputs(q.options || ["", "", "", ""], q.correct || 0);
+      }
+      updateQuestionTypeBoxes();
+      byId("q-text").focus();
+    }
+
+    function resetQuestionForm() {
+      editingQuestionIndex = -1;
+      byId("q-form-heading").textContent = "3. Ajouter une question (QCM / Vrai-Faux / Libre)";
+      byId("save-q-btn").textContent = "+ Ajouter la question au QCM";
+      byId("cancel-edit-btn").classList.add("hidden");
+      byId("q-text").value = "";
+      byId("q-solution").value = "";
+      byId("q-image").value = "";
+      byId("q-accepted").value = "";
+      byId("q-type").value = "mcq";
+      renderOptionInputs(["", "", "", ""], 0);
+      updateQuestionTypeBoxes();
+    }
+
+    function saveQuestionFromForm() {
+      var text = byId("q-text").value.trim();
+      var solution = byId("q-solution").value.trim();
+      var image = byId("q-image").value.trim();
+      var qType = byId("q-type").value;
+
+      if (!text) { alert("Entrez l'énoncé de la question."); return; }
+      if (!solution) { alert("Entrez une explication (champ solution obligatoire)."); return; }
+
+      var questionObj;
+      if (qType === "mcq") {
+        var rawOpts = collectMcqOptions();
+        var correctIdx = collectMcqCorrect();
+        var cleanOpts = [];
+        var mappedCorrect = 0;
+        rawOpts.forEach(function (o, i) {
+          var t = o.trim();
+          if (t) {
+            if (i === correctIdx) mappedCorrect = cleanOpts.length;
+            cleanOpts.push(t);
+          }
+        });
+        if (cleanOpts.length < 2) { alert("Entrez au moins 2 choix non vides pour le QCM."); return; }
+        if (new Set(cleanOpts).size !== cleanOpts.length) { alert("Les choix du QCM ne doivent pas contenir de doublons."); return; }
+        questionObj = {
+          text: text,
+          type: "mcq",
+          options: cleanOpts,
+          correct: mappedCorrect,
+          solution: solution
+        };
+      } else if (qType === "vf") {
+        var vfChecked = document.querySelector("input[name='q-vf-val']:checked");
+        questionObj = {
+          text: text,
+          type: "mcq",
+          options: ["Vrai", "Faux"],
+          correct: vfChecked ? parseInt(vfChecked.value, 10) : 0,
+          solution: solution
+        };
+      } else {
+        var accepted = byId("q-accepted").value.split(",").map(function (s) { return s.trim(); }).filter(Boolean);
+        if (!accepted.length) { alert("Entrez au moins une réponse acceptée."); return; }
+        questionObj = {
+          text: text,
+          type: "text",
+          options: [],
+          correct: 0,
+          accepted: accepted,
+          solution: solution
+        };
+      }
+
+      if (image) questionObj.image = image;
+
+      var cat = getActiveCategory();
+      if (editingQuestionIndex >= 0) {
+        cat.questions[editingQuestionIndex] = questionObj;
+      } else {
+        cat.questions.push(questionObj);
+      }
+
+      resetQuestionForm();
+      renderCategoriesSelect(parseInt(byId("builder-cat-select").value || "0", 10));
+      syncQuizFromBuilder(true);
+    }
+
+    function buildQuizPayloadFromBuilder() {
+      builderState.title = byId("builder-title").value.trim() || "Mon nouveau QCM";
+      builderState.subject = byId("builder-subject").value || "anglais";
+      builderState.description = byId("builder-description").value.trim() || "Questionnaire généré avec QuizMaster.";
+
+      var nonEmptyCats = builderState.categories.filter(function (c) { return c.questions.length > 0; });
+      if (!nonEmptyCats.length) return null;
+
+      return {
+        subject: builderState.subject,
+        title: builderState.title,
+        description: builderState.description,
+        categories: nonEmptyCats.map(function (c) {
+          var out = { category: c.category, questions: c.questions };
+          if (c.notepad) out.notepad = true;
+          return out;
+        })
+      };
+    }
+
+    function syncQuizFromBuilder(refreshPreview) {
+      var payload = buildQuizPayloadFromBuilder();
+      if (!payload) {
+        loadedQuiz = null;
+        updateExportButtonVisibility();
+        return;
+      }
+      loadedQuiz = payload;
+      byId("json-paste").value = JSON.stringify(payload, null, 2);
+      updateExportButtonVisibility();
+      if (refreshPreview) {
+        clearTimeout(previewTimer);
+        previewTimer = setTimeout(function () { mountPreview(payload); }, 150);
+      }
+    }
+
+    function syncBuilderFromQuiz(parsed) {
+      if (!parsed || typeof parsed !== "object" || !Array.isArray(parsed.categories) || !parsed.categories.length) return;
+      builderState.subject = parsed.subject || "anglais";
+      builderState.title = parsed.title || "Quiz importé";
+      builderState.description = parsed.description || "";
+      builderState.categories = parsed.categories.map(function (c) {
+        return {
+          category: c.category || "Catégorie",
+          notepad: !!c.notepad,
+          questions: Array.isArray(c.questions) ? c.questions.slice() : []
+        };
+      });
+      byId("builder-title").value = builderState.title;
+      byId("builder-subject").value = builderState.subject;
+      byId("builder-description").value = builderState.description;
+      renderCategoriesSelect(0);
+    }
+
+    function downloadJsonQuiz() {
+      var payload = buildQuizPayloadFromBuilder();
+      if (!payload) { alert("Ajoutez au moins une question avant de télécharger le JSON."); return; }
+      downloadFile(sanitizeFileName(payload.title) + ".json", JSON.stringify(payload, null, 2), "application/json;charset=utf-8");
     }
 
     /* ---------------------------------------------------------
-       Chargement des vrais fichiers du site (moteur + styles).
-       => QuizMaster se met a jour automatiquement quand quiz.html,
-          quiz.js ou quiz.css changent.
+       3. Moteur d'aperçu & export HTML autonome (quiz.html + quiz.js)
        --------------------------------------------------------- */
-    function fetchText(url) {
-      return fetch(url, { cache: "no-store" }).then(function (res) {
-        if (!res.ok) throw new Error("Impossible de charger " + url);
-        return res.text();
-      });
+    function updateExportButtonVisibility() {
+      var exportBtn = byId("export-btn");
+      if (exportBtn) exportBtn.style.display = loadedQuiz ? "inline-flex" : "none";
     }
 
     function loadAssets() {
@@ -378,6 +1093,8 @@
         return;
       }
       loadedQuiz = parsed;
+      byId("json-paste").value = JSON.stringify(parsed, null, 2);
+      syncBuilderFromQuiz(parsed);
       updateExportButtonVisibility();
       mountPreview(parsed);
     }
@@ -396,7 +1113,7 @@
     }
 
     function openExportModal() {
-      if (!loadedQuiz) { alert("Chargez d'abord un questionnaire JSON avant d'exporter."); return; }
+      if (!loadedQuiz) { alert("Ajoutez au moins une question ou chargez un JSON avant d'exporter."); return; }
       byId("export-title").value = (loadedQuiz && loadedQuiz.title) || "";
       byId("export-modal").classList.remove("hidden");
       byId("export-title").focus();
@@ -412,7 +1129,7 @@
       btn.textContent = "Préparation...";
       loadAssets().then(function (assets) {
         var doc = buildStandalone(loadedQuiz, title, assets);
-        downloadFile(sanitizeFileName(title) + ".html", doc);
+        downloadFile(sanitizeFileName(title) + ".html", doc, "text/html;charset=utf-8");
       }).catch(function (err) {
         alert("Erreur lors de l'export : " + err.message);
       }).then(function () {
@@ -426,8 +1143,8 @@
       return (name.replace(/[<>:"/\\|?*\x00-\x1F]/g, "").trim().replace(/\s+/g, "_") || "quiz");
     }
 
-    function downloadFile(filename, content) {
-      var blob = new Blob([content], { type: "text/html;charset=utf-8" });
+    function downloadFile(filename, content, mimeType) {
+      var blob = new Blob([content], { type: mimeType || "text/html;charset=utf-8" });
       var url = URL.createObjectURL(blob);
       var link = document.createElement("a");
       link.href = url; link.download = filename;
@@ -435,13 +1152,101 @@
       document.body.removeChild(link); URL.revokeObjectURL(url);
     }
 
-    byId("prompt-text").value = GENERATION_PROMPT;
+    function switchTab(tabName) {
+      var isBuilder = tabName === "builder";
+      byId("tab-builder").classList.toggle("active", isBuilder);
+      byId("tab-builder").setAttribute("aria-selected", String(isBuilder));
+      byId("tab-import").classList.toggle("active", !isBuilder);
+      byId("tab-import").setAttribute("aria-selected", String(!isBuilder));
+      byId("panel-builder").classList.toggle("hidden", !isBuilder);
+      byId("panel-import").classList.toggle("hidden", isBuilder);
+    }
+
+    /* Initialisation */
     byId("copy-btn").onclick = copyPrompt;
+    byId("skill-file-input").addEventListener("change", handleSkillMdUpload);
+    byId("sync-skill-btn").onclick = function () { loadOfficialSkillMd(true); };
+    byId("prompt-json-wrapper").addEventListener("change", renderPromptBox);
+
+    byId("tab-builder").onclick = function () { switchTab("builder"); };
+    byId("tab-import").onclick = function () { switchTab("import"); };
+
+    byId("q-type").addEventListener("change", updateQuestionTypeBoxes);
+    byId("add-option-btn").onclick = function () {
+      var opts = collectMcqOptions();
+      if (opts.length >= 6) { alert("Maximum 6 choix par question QCM."); return; }
+      opts.push("");
+      renderOptionInputs(opts, collectMcqCorrect());
+    };
+    byId("save-q-btn").onclick = saveQuestionFromForm;
+    byId("cancel-edit-btn").onclick = resetQuestionForm;
+
+    byId("builder-cat-select").addEventListener("change", function () {
+      resetQuestionForm();
+      renderQuestionList();
+    });
+    byId("add-cat-btn").onclick = function () {
+      var name = byId("new-cat-name").value.trim();
+      if (!name) { alert("Entrez un nom pour la nouvelle catégorie."); return; }
+      if (builderState.categories.some(function (c) { return c.category === name; })) {
+        alert("Cette catégorie existe déjà.");
+        return;
+      }
+      builderState.categories.push({
+        category: name,
+        notepad: byId("new-cat-notepad").checked,
+        questions: []
+      });
+      byId("new-cat-name").value = "";
+      byId("new-cat-notepad").checked = false;
+      renderCategoriesSelect(builderState.categories.length - 1);
+      syncQuizFromBuilder(false);
+    };
+    byId("del-cat-btn").onclick = function () {
+      if (builderState.categories.length <= 1) { alert("Il faut conserver au moins une catégorie."); return; }
+      var idx = parseInt(byId("builder-cat-select").value || "0", 10);
+      builderState.categories.splice(idx, 1);
+      resetQuestionForm();
+      renderCategoriesSelect(0);
+      syncQuizFromBuilder(true);
+    };
+
+    byId("builder-title").value = builderState.title;
+    byId("builder-description").value = builderState.description;
+    byId("builder-title").addEventListener("input", function () { syncQuizFromBuilder(true); });
+    byId("builder-subject").addEventListener("change", function () { syncQuizFromBuilder(true); });
+    byId("builder-description").addEventListener("input", function () { syncQuizFromBuilder(true); });
+
+    byId("download-json-btn").onclick = downloadJsonQuiz;
+    byId("builder-export-btn").onclick = openExportModal;
+    byId("reset-builder-btn").onclick = function () {
+      builderState = {
+        subject: byId("builder-subject").value || "anglais",
+        title: "Mon nouveau QCM",
+        description: "Questionnaire à choix multiples généré avec QuizMaster.",
+        categories: [{ category: "1. Questions générales", notepad: false, questions: [] }]
+      };
+      byId("builder-title").value = builderState.title;
+      byId("builder-description").value = builderState.description;
+      resetQuestionForm();
+      renderCategoriesSelect(0);
+      loadedQuiz = null;
+      byId("json-paste").value = "";
+      updateExportButtonVisibility();
+      byId("preview-placeholder").classList.remove("hidden");
+      byId("preview-frame").classList.add("hidden");
+    };
+
     byId("load-paste").onclick = loadPastedJson;
     byId("export-btn").onclick = openExportModal;
     byId("export-confirm").onclick = confirmExport;
     byId("export-cancel").onclick = closeExportModal;
     byId("file-input").addEventListener("change", handleFileSelect);
+
+    loadOfficialSkillMd(false);
+    loadSubjectsFromConfig();
+    renderCategoriesSelect(0);
+    resetQuestionForm();
   </script>
   <script src="js/theme.js"></script>
 </body>

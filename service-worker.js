@@ -1,5 +1,6 @@
 // BEGIN_ASSETS
 const STATIC_ASSETS = [
+  "./assets/creer-questionnaire.md",
   "./assets/images/ses/bourdieu-formes-de-capitaux.svg",
   "./assets/images/ses/calcul-variation-coeff-multiplicateur.svg",
   "./assets/images/ses/correlation-vs-causalite.svg",
@@ -174,7 +175,7 @@ const STATIC_ASSETS = [
 // END_ASSETS
 
 const CACHE_PREFIX = "quiz-cache-";
-const CACHE_NAME = "quiz-cache-1795277205";
+const CACHE_NAME = "quiz-cache-1796077963";
 const META_KEY = "__cache-meta__";
 
 function notifyClients(msg) {
