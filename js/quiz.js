@@ -467,6 +467,10 @@
       };
       list.appendChild(btn);
     });
+    var firstCatBtn = list.querySelector("button");
+    if (firstCatBtn) {
+      setTimeout(function () { firstCatBtn.focus({ preventScroll: true }); }, 100);
+    }
   }
 
   /* ---------------------------------------------------------
@@ -789,6 +793,10 @@
         button.onclick = function () { selectAnswer(button, q.isMultiple); };
         optionsContainer.appendChild(button);
       });
+      var firstOptBtn = optionsContainer.querySelector(".answer-btn");
+      if (firstOptBtn) {
+        setTimeout(function () { firstOptBtn.focus({ preventScroll: true }); }, 120);
+      }
     }
 
     // Declenchement fiable de l'animation d'entree scale
@@ -841,16 +849,19 @@
       var selectedBtns = optionsContainer.querySelectorAll(".answer-btn.selected");
       var hint = $("multi-choice-hint");
       if (selectedBtns.length < 2) {
-        userSelection = null;
-        $("main-btn").disabled = true;
         if (hint) {
+          hint.classList.remove("ready-multi", "anim-multi-ready");
           if (selectedBtns.length === 1) {
+            userSelection = { isCorrect: false, needsMore: true };
+            $("main-btn").disabled = false;
             hint.textContent = "Question à choix multiples : sélectionnez encore au moins 1 autre réponse (minimum 2)";
             hint.classList.add("needs-more");
             hint.classList.remove("anim-multi-pulse");
             void hint.offsetWidth;
             hint.classList.add("anim-multi-pulse");
           } else {
+            userSelection = null;
+            $("main-btn").disabled = true;
             hint.textContent = "Question à choix multiples — sélectionnez au moins 2 réponses";
             hint.classList.remove("needs-more", "anim-multi-pulse");
           }
@@ -858,8 +869,15 @@
         return;
       }
       if (hint) {
+        var wasReady = hint.classList.contains("ready-multi");
         hint.textContent = "Question à choix multiples (" + selectedBtns.length + " choix sélectionnés)";
-        hint.classList.remove("needs-more");
+        hint.classList.remove("needs-more", "anim-multi-pulse");
+        hint.classList.add("ready-multi");
+        if (!wasReady) {
+          hint.classList.remove("anim-multi-ready");
+          void hint.offsetWidth;
+          hint.classList.add("anim-multi-ready");
+        }
       }
       var allButtons = optionsContainer.querySelectorAll(".answer-btn");
       var allCorrect = true;
@@ -903,25 +921,45 @@
       }
     } else {
       if (!userSelection) return;
-      isCorrect = userSelection.isCorrect;
       var card = $("current-question-card");
       var optionsContainer = card ? card.querySelector("#options-container") : $("options-container");
+      var selectedBtnsNow = optionsContainer ? optionsContainer.querySelectorAll(".answer-btn.selected") : [];
+      if (q.isMultiple && selectedBtnsNow.length < 2) {
+        var hint = $("multi-choice-hint");
+        if (hint) {
+          hint.textContent = "Question à choix multiples : sélectionnez encore au moins 1 autre réponse (minimum 2)";
+          hint.classList.add("needs-more");
+          hint.classList.remove("ready-multi", "anim-multi-ready", "anim-multi-pulse");
+          void hint.offsetWidth;
+          hint.classList.add("anim-multi-pulse");
+        }
+        return;
+      }
       var selectedParts = [];
       var correctParts = [];
+      var computedAllCorrect = true;
       if (optionsContainer) {
         optionsContainer.querySelectorAll(".answer-btn").forEach(function (b) {
           var correct = b.dataset.correct === "1";
           var wasSelected = b.classList.contains("selected");
+          if (correct !== wasSelected) computedAllCorrect = false;
           if (wasSelected) selectedParts.push(b.innerHTML);
           b.classList.remove("selected");
           if (correct) {
-            b.classList.add("correct");
+            if (q.isMultiple && !wasSelected) {
+              b.classList.add("correct-missed");
+            } else {
+              b.classList.add("correct");
+            }
             correctParts.push(b.innerHTML);
           } else if (wasSelected) {
             b.classList.add("incorrect");
+          } else {
+            b.classList.add("answer-neutral-done");
           }
         });
       }
+      isCorrect = q.isMultiple ? computedAllCorrect : userSelection.isCorrect;
       userAnswerText = selectedParts.join(" ; ");
       correctAnswerHTML = correctParts.join(" ; ");
     }
@@ -986,7 +1024,7 @@
       var correction = q.type === "text" && correctAnswerHTML
         ? "Réponse attendue : " + correctAnswerHTML
         : q.type === "mcq" && correctAnswerHTML
-          ? "Bonne réponse : " + correctAnswerHTML
+          ? (q.isMultiple ? "Bonnes réponses attendues : " : "Bonne réponse : ") + correctAnswerHTML
           : "";
       feedback.innerHTML =
         '<div class="feedback-title"><img src="assets/papicons/cross.svg" class="papicon" alt="" /> Faux.</div>' +
@@ -1005,6 +1043,7 @@
       cancelPendingAdvance();
       exitAndAdvance();
     };
+    setTimeout(function () { nextBtn.focus({ preventScroll: true }); }, 80);
 
     if (readingDelay > 0 && readingDelay < 15100) {
       pendingAdvance = setTimeout(function () {
@@ -1237,6 +1276,8 @@
     resultsDiv.classList.add("entering");
     setTimeout(function () {
       resultsDiv.scrollIntoView({ behavior: "smooth", block: "center" });
+      var restartBtn = $("restart-btn");
+      if (restartBtn) restartBtn.focus({ preventScroll: true });
     }, 100);
   }
 

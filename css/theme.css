@@ -181,9 +181,29 @@ svg {
 }
 
 :focus-visible {
-  outline: none;
+  outline: 2.5px solid var(--accent, #6366f1);
+  outline-offset: 2px;
   box-shadow: var(--ring);
-  border-radius: 6px;
+}
+
+.skip-link {
+  position: fixed;
+  top: -120px;
+  left: 12px;
+  z-index: 9999;
+  padding: 0.65rem 1.1rem;
+  border-radius: 10px;
+  background: var(--accent, #4f46e5);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  transition: top 0.18s ease;
+}
+
+.skip-link:focus-visible {
+  top: 12px;
 }
 
 /* ---------- Shared top bar ---------- */

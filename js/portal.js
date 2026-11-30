@@ -569,15 +569,32 @@
       refreshLabels();
     }
 
+    const getFocusable = () =>
+      Array.from(
+        modal.querySelectorAll(
+          'button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])'
+        )
+      ).filter((el) => el.offsetParent !== null);
+
+    let lastFocusedBeforeModal = null;
+
     function open() {
+      lastFocusedBeforeModal = document.activeElement;
       fillForm();
       modal.classList.remove("hidden");
       document.documentElement.style.overflow = "hidden";
+      const focusables = getFocusable();
+      if (focusables.length) focusables[0].focus();
     }
 
     function close() {
       modal.classList.add("hidden");
       document.documentElement.style.overflow = "";
+      if (lastFocusedBeforeModal && typeof lastFocusedBeforeModal.focus === "function") {
+        lastFocusedBeforeModal.focus();
+      } else {
+        openBtn.focus();
+      }
     }
 
     openBtn.addEventListener("click", open);
@@ -585,7 +602,27 @@
       el.addEventListener("click", close);
     });
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && !modal.classList.contains("hidden")) close();
+      if (modal.classList.contains("hidden")) return;
+      if (e.key === "Escape") {
+        e.preventDefault();
+        close();
+        return;
+      }
+      if (e.key === "Tab") {
+        const focusables = getFocusable();
+        if (!focusables.length) return;
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        if (e.shiftKey) {
+          if (document.activeElement === first || !modal.contains(document.activeElement)) {
+            e.preventDefault();
+            last.focus();
+          }
+        } else if (document.activeElement === last || !modal.contains(document.activeElement)) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
     });
 
     correctInput.addEventListener("input", refreshLabels);

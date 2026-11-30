@@ -24,6 +24,7 @@
         <link rel="stylesheet" href="css/quiz.css" />
     </head>
     <body>
+        <a class="skip-link" href="#quiz-main">Aller au questionnaire</a>
         <header class="topbar">
             <div class="topbar-inner">
                 <a class="brand" href="index.html">
@@ -37,7 +38,7 @@
             </div>
         </header>
 
-        <div class="quiz-container anim-border-fade">
+        <div id="quiz-main" class="quiz-container anim-border-fade" tabindex="-1">
             <div class="quiz-nav-bar">
                 <button id="back-btn" class="btn btn-ghost" type="button">← Retour</button>
                 <div id="offline-badge" class="offline-badge hidden">

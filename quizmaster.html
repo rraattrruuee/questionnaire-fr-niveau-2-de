@@ -384,6 +384,7 @@
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#qm-main">Aller à l'éditeur QuizMaster</a>
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="index.html">
@@ -397,7 +398,7 @@
     </div>
   </header>
 
-  <div class="qm-container anim-border-fade">
+  <div id="qm-main" class="qm-container anim-border-fade" tabindex="-1">
     <h1>
       QuizMaster Dynamique <span class="couleur-qui-change">:</span>
       <span class="clignotant">Éditeur Visuel &amp; Générateur</span>
@@ -1279,14 +1280,49 @@
       if (text.trim()) applyNewQuestions(text);
     }
 
+    var lastFocusedBeforeExport = null;
+
     function openExportModal() {
       if (!loadedQuiz) { alert("Ajoutez au moins une question ou chargez un JSON avant d'exporter."); return; }
+      lastFocusedBeforeExport = document.activeElement;
       byId("export-title").value = (loadedQuiz && loadedQuiz.title) || "";
       byId("export-modal").classList.remove("hidden");
       byId("export-title").focus();
     }
 
-    function closeExportModal() { byId("export-modal").classList.add("hidden"); }
+    function closeExportModal() {
+      byId("export-modal").classList.add("hidden");
+      if (lastFocusedBeforeExport && typeof lastFocusedBeforeExport.focus === "function") {
+        lastFocusedBeforeExport.focus();
+      }
+    }
+
+    document.addEventListener("keydown", function (e) {
+      var modal = byId("export-modal");
+      if (!modal || modal.classList.contains("hidden")) return;
+      if (e.key === "Escape") {
+        e.preventDefault();
+        closeExportModal();
+        return;
+      }
+      if (e.key === "Tab") {
+        var focusables = Array.prototype.slice.call(
+          modal.querySelectorAll('button:not([disabled]), input:not([disabled]), [tabindex]:not([tabindex="-1"])')
+        );
+        if (!focusables.length) return;
+        var first = focusables[0];
+        var last = focusables[focusables.length - 1];
+        if (e.shiftKey) {
+          if (document.activeElement === first || !modal.contains(document.activeElement)) {
+            e.preventDefault();
+            last.focus();
+          }
+        } else if (document.activeElement === last || !modal.contains(document.activeElement)) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
+    });
 
     function confirmExport() {
       var title = byId("export-title").value.trim();
