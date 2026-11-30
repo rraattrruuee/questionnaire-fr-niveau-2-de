@@ -1189,25 +1189,24 @@ body {
 /* Card base */
 .performed-card {
   position: relative;
+  flex-shrink: 0;
   padding: 1.25rem 1.4rem;
   border-radius: 16px;
-  border: 1px solid var(--quiz-border, rgba(148, 163, 184, 0.2));
+  border: 1px solid var(--quiz-border, rgba(148, 163, 184, 0.22));
   border-left-width: 4px;
-  background: var(--quiz-card-bg, #131b2e);
+  background: rgba(15, 23, 42, 0.92);
   color: var(--quiz-text, #f1f5f9);
   font-size: 0.94rem;
   line-height: 1.55;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
-  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
   transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
   animation: performedCardSlideIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
   text-align: left;
-  overflow: hidden;
 }
 
 .performed-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.34);
 }
 
 @keyframes performedCardSlideIn {
@@ -1221,24 +1220,24 @@ body {
   }
 }
 
-/* Card states — sobre, lisible et élégant */
+/* Card states — sobre, opaque, lisible et élégant */
 .performed-card.correct {
-  border-color: color-mix(in srgb, #10b981 32%, var(--quiz-border, #26324d));
+  border-color: rgba(16, 185, 129, 0.38);
   border-left-color: #10b981;
   background: linear-gradient(
     135deg,
-    color-mix(in srgb, #10b981 9%, var(--quiz-card-bg, #131b2e)) 0%,
-    var(--quiz-card-bg, #131b2e) 55%
+    rgba(16, 48, 44, 0.95) 0%,
+    rgba(15, 23, 42, 0.95) 55%
   );
 }
 
 .performed-card.incorrect {
-  border-color: color-mix(in srgb, #ef4444 32%, var(--quiz-border, #26324d));
+  border-color: rgba(239, 68, 68, 0.38);
   border-left-color: #ef4444;
   background: linear-gradient(
     135deg,
-    color-mix(in srgb, #ef4444 9%, var(--quiz-card-bg, #131b2e)) 0%,
-    var(--quiz-card-bg, #131b2e) 55%
+    rgba(48, 20, 30, 0.95) 0%,
+    rgba(15, 23, 42, 0.95) 55%
   );
 }
 
