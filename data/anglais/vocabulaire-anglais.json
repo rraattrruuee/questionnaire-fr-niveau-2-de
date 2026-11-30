@@ -3320,6 +3320,168 @@
           "solution": "« Twice » signifie « deux fois »."
         }
       ]
+    },
+    {
+      "category": "Questions à choix multiples (QCM multi-réponses)",
+      "questions": [
+        {
+          "text": "Parmi ces expressions anglaises, lesquelles signifient « en fait / en effet / en réalité » ?",
+          "type": "multi",
+          "options": [
+            "Indeed",
+            "In fact",
+            "Despite",
+            "Actually"
+          ],
+          "correct": [
+            0,
+            1,
+            3
+          ],
+          "solution": "« Indeed » (en effet), « In fact » (en fait) et « Actually » (en fait / en réalité) confirment ou précisent la réalité. « Despite » signifie « en dépit de »."
+        },
+        {
+          "text": "Parmi ces éléments typographiques, lesquels désignent des styles ou casses de lettres ?",
+          "type": "multi",
+          "options": [
+            "Bold characters (caractères en gras)",
+            "Italics (caractères en italique)",
+            "Brackets (parenthèses / crochets)",
+            "Capital letters (majuscules)"
+          ],
+          "correct": [
+            0,
+            1,
+            3
+          ],
+          "solution": "Les caractères en gras (bold), l'italique (italics) et les majuscules (capital letters) concernent le style/la casse des lettres, contrairement aux parenthèses/crochets (brackets)."
+        },
+        {
+          "text": "Quels mots suivants sont liés aux phénomènes climatiques ou aux risques environnementaux vus dans le cours ?",
+          "type": "multi",
+          "options": [
+            "Flooding (inondation)",
+            "Drought (sécheresse)",
+            "Greenhouse effect (effet de serre)",
+            "Brackets (crochets)"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "solution": "« Flooding », « Drought » et « Greenhouse effect » font partie du lexique climatique et environnemental."
+        },
+        {
+          "text": "Parmi ces mots anglais, lesquels appartiennent au champ lexical du contraste ou de la concession ?",
+          "type": "multi",
+          "options": [
+            "Despite (en dépit de)",
+            "Even though (même si)",
+            "However (cependant)",
+            "Because (parce que)"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "solution": "« Despite », « Even though » et « However » marquent le contraste ou la concession, alors que « Because » exprime la cause."
+        },
+        {
+          "text": "Quels déterminants possessifs s'accordent avec un possesseur au SINGULIER ?",
+          "type": "multi",
+          "options": [
+            "his (à lui)",
+            "her (à elle)",
+            "its (pour une chose / un animal)",
+            "their (à eux / à elles)"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "solution": "« His », « her » et « its » renvoient à un possesseur singulier ; « their » renvoie à un possesseur pluriel."
+        },
+        {
+          "text": "Quels quantifieurs s'emploient exclusivement avec des noms INDÉNOMBRABLES (au singulier) ?",
+          "type": "multi",
+          "options": [
+            "much (beaucoup de)",
+            "a little (un peu de)",
+            "many (beaucoup de)",
+            "a few (quelques)"
+          ],
+          "correct": [
+            0,
+            1
+          ],
+          "solution": "« Much » et « a little » s'emploient avec des noms indénombrables (*much time*, *a little hope*). « Many » et « a few » s'emploient avec des dénombrables pluriels."
+        },
+        {
+          "text": "Quels quantifieurs s'emploient avec des noms DÉNOMBRABLES au pluriel ?",
+          "type": "multi",
+          "options": [
+            "many (beaucoup de)",
+            "a few (quelques)",
+            "few (peu de)",
+            "a little (un peu de)"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "solution": "« Many », « a few » et « few » s'utilisent avec des noms dénombrables au pluriel (*many islands*, *a few people*, *few people*)."
+        },
+        {
+          "text": "Parmi ces pronoms personnels, lesquels sont des pronoms COMPLÉMENTS (et non sujets) ?",
+          "type": "multi",
+          "options": [
+            "him",
+            "us",
+            "them",
+            "they"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "solution": "Les pronoms compléments sont « him » (he), « us » (we) et « them » (they). « They » est un pronom sujet."
+        },
+        {
+          "text": "Quels verbes modaux servent à exprimer une probabilité incertaine (25 % à 50 %) ?",
+          "type": "multi",
+          "options": [
+            "may (≈ 50 %)",
+            "might (≈ 25 %)",
+            "must (≈ 90–95 %)",
+            "twice (2 fois)"
+          ],
+          "correct": [
+            0,
+            1
+          ],
+          "solution": "« May » (50 %, *il se peut*) et « might » (25 %, *il se pourrait*) expriment une possibilité incertaine, tandis que « must » indique une quasi-certitude (90–95 %)."
+        },
+        {
+          "text": "Quels verbes ou expressions signifient « s'attaquer à / traiter un problème » ?",
+          "type": "multi",
+          "options": [
+            "to deal with an issue",
+            "to tackle an issue",
+            "to shrink an issue",
+            "to scatter an issue"
+          ],
+          "correct": [
+            0,
+            1
+          ],
+          "solution": "« To deal with » (traiter / s'occuper de) et « to tackle » (s'attaquer à) s'emploient avec « an issue » (un problème)."
+        }
+      ]
     }
   ]
 }

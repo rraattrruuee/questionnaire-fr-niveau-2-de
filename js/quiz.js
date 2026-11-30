@@ -217,7 +217,15 @@
         : Array.isArray(raw.answers)
           ? raw.answers.slice()
           : [];
-      var correctIndex = typeof raw.correct === "number" ? raw.correct : -1;
+      var correctIndices = [];
+      if (Array.isArray(raw.correct)) {
+        correctIndices = raw.correct
+          .filter(function (n) { return typeof n === "number" && Number.isInteger(n); });
+      } else if (typeof raw.correct === "number") {
+        correctIndices = [raw.correct];
+      }
+      var isMultiple = raw.type === "multi" || raw.multiple === true || Array.isArray(raw.correct);
+      var correctIndex = correctIndices.length ? correctIndices[0] : -1;
       var accepted = Array.isArray(raw.accepted)
         ? raw.accepted.map(String)
         : typeof raw.correct === "string"
@@ -227,8 +235,10 @@
       return {
         text: raw.text || raw.q || "",
         type: type,
+        isMultiple: isMultiple && type !== "text",
         options: options,
         correctIndex: correctIndex,
+        correctIndices: correctIndices,
         accepted: accepted,
         solution: raw.solution || raw.explanation || "",
         image: raw.image || "",
@@ -742,6 +752,9 @@
         '<div class="input-area"><input type="text" id="text-answer" class="text-answer" ' +
         'placeholder="Ta réponse..." autocomplete="off" spellcheck="false"></div>';
     } else {
+      if (q.isMultiple) {
+        html += '<p id="multi-choice-hint" class="multi-choice-hint">Question à choix multiples — sélectionnez au moins 2 réponses</p>';
+      }
       html += '<div id="options-container" class="options-container"></div>';
     }
 
@@ -761,8 +774,9 @@
       setTimeout(function () { input.focus(); }, 120);
     } else {
       var optionsContainer = card.querySelector("#options-container");
+      var correctSet = q.correctIndices && q.correctIndices.length ? q.correctIndices : [q.correctIndex];
       var opts = q.options.map(function (text, i) {
-        return { text: text, isCorrect: i === q.correctIndex };
+        return { text: text, isCorrect: correctSet.indexOf(i) !== -1 };
       });
       opts = shuffle(opts);
       opts.forEach(function (opt, i) {
@@ -772,7 +786,7 @@
         button.style.setProperty("--i", i);
         button.innerHTML = opt.text;
         button.dataset.correct = opt.isCorrect ? "1" : "0";
-        button.onclick = function () { selectAnswer(button); };
+        button.onclick = function () { selectAnswer(button, q.isMultiple); };
         optionsContainer.appendChild(button);
       });
     }
@@ -816,17 +830,54 @@
     }
   }
 
-  function selectAnswer(clickedButton) {
+  function selectAnswer(clickedButton, isMultiple) {
     if (!quizInProgress) return;
     var card = $("current-question-card");
     var optionsContainer = card ? card.querySelector("#options-container") : $("options-container");
     if (!optionsContainer) return;
-    optionsContainer.querySelectorAll(".answer-btn").forEach(function (b) {
-      b.classList.remove("selected");
-    });
-    clickedButton.classList.add("selected");
-    userSelection = { isCorrect: clickedButton.dataset.correct === "1" };
-    $("main-btn").disabled = false;
+
+    if (isMultiple) {
+      clickedButton.classList.toggle("selected");
+      var selectedBtns = optionsContainer.querySelectorAll(".answer-btn.selected");
+      var hint = $("multi-choice-hint");
+      if (selectedBtns.length < 2) {
+        userSelection = null;
+        $("main-btn").disabled = true;
+        if (hint) {
+          if (selectedBtns.length === 1) {
+            hint.textContent = "Question à choix multiples : sélectionnez encore au moins 1 autre réponse (minimum 2)";
+            hint.classList.add("needs-more");
+            hint.classList.remove("anim-multi-pulse");
+            void hint.offsetWidth;
+            hint.classList.add("anim-multi-pulse");
+          } else {
+            hint.textContent = "Question à choix multiples — sélectionnez au moins 2 réponses";
+            hint.classList.remove("needs-more", "anim-multi-pulse");
+          }
+        }
+        return;
+      }
+      if (hint) {
+        hint.textContent = "Question à choix multiples (" + selectedBtns.length + " choix sélectionnés)";
+        hint.classList.remove("needs-more");
+      }
+      var allButtons = optionsContainer.querySelectorAll(".answer-btn");
+      var allCorrect = true;
+      allButtons.forEach(function (b) {
+        var shouldBe = b.dataset.correct === "1";
+        var isSel = b.classList.contains("selected");
+        if (shouldBe !== isSel) allCorrect = false;
+      });
+      userSelection = { isCorrect: allCorrect };
+      $("main-btn").disabled = false;
+    } else {
+      optionsContainer.querySelectorAll(".answer-btn").forEach(function (b) {
+        b.classList.remove("selected");
+      });
+      clickedButton.classList.add("selected");
+      userSelection = { isCorrect: clickedButton.dataset.correct === "1" };
+      $("main-btn").disabled = false;
+    }
   }
 
   function checkAnswerAndProceed() {
@@ -855,22 +906,24 @@
       isCorrect = userSelection.isCorrect;
       var card = $("current-question-card");
       var optionsContainer = card ? card.querySelector("#options-container") : $("options-container");
+      var selectedParts = [];
+      var correctParts = [];
       if (optionsContainer) {
         optionsContainer.querySelectorAll(".answer-btn").forEach(function (b) {
           var correct = b.dataset.correct === "1";
           var wasSelected = b.classList.contains("selected");
-          if (wasSelected) {
-            userAnswerText = b.innerHTML;
-          }
+          if (wasSelected) selectedParts.push(b.innerHTML);
           b.classList.remove("selected");
           if (correct) {
             b.classList.add("correct");
-            if (!correctAnswerHTML) correctAnswerHTML = b.innerHTML;
+            correctParts.push(b.innerHTML);
           } else if (wasSelected) {
             b.classList.add("incorrect");
           }
         });
       }
+      userAnswerText = selectedParts.join(" ; ");
+      correctAnswerHTML = correctParts.join(" ; ");
     }
 
     quizInProgress = false;

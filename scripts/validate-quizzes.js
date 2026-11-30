@@ -117,12 +117,12 @@ function validateQuizSchema(file, data) {
         err(f, `${at}: champ "solution" manquant ou vide (obligatoire)`);
 
       const type = q.type === undefined ? "mcq" : q.type;
-      if (type !== "mcq" && type !== "text") {
-        err(f, `${at}: type inconnu "${q.type}" (attendu "mcq" ou "text")`);
+      if (type !== "mcq" && type !== "multi" && type !== "text") {
+        err(f, `${at}: type inconnu "${q.type}" (attendu "mcq", "multi" ou "text")`);
         return;
       }
 
-      if (type === "mcq") {
+      if (type === "mcq" || type === "multi") {
         if (!Array.isArray(q.options) || q.options.length < 2) {
           err(f, `${at}: "options" doit être un tableau d'au moins 2 choix`);
           return;
@@ -137,10 +137,27 @@ function validateQuizSchema(file, data) {
         if (dup.length)
           err(f, `${at}: options en doublon [${dup.map((d) => `"${d}"`).join(", ")}]`);
 
-        if (typeof q.correct !== "number" || !Number.isInteger(q.correct)) {
+        if (Array.isArray(q.correct)) {
+          if (q.correct.length === 0) {
+            err(f, `${at}: "correct" tableau ne peut pas être vide`);
+          } else {
+            const seenIdx = new Set();
+            q.correct.forEach((idx) => {
+              if (typeof idx !== "number" || !Number.isInteger(idx)) {
+                err(f, `${at}: chaque index de "correct" doit être un entier (reçu: ${JSON.stringify(idx)})`);
+              } else if (idx < 0 || idx >= q.options.length) {
+                err(f, `${at}: index "correct"=${idx} hors bornes [0..${q.options.length - 1}]`);
+              } else if (seenIdx.has(idx)) {
+                err(f, `${at}: index "correct"=${idx} en doublon`);
+              } else {
+                seenIdx.add(idx);
+              }
+            });
+          }
+        } else if (typeof q.correct !== "number" || !Number.isInteger(q.correct)) {
           err(
             f,
-            `${at}: "correct" doit être un ENTIER = index 0-based dans "options" (reçu: ${JSON.stringify(q.correct)})` +
+            `${at}: "correct" doit être un ENTIER (ou tableau d'entiers) = index 0-based dans "options" (reçu: ${JSON.stringify(q.correct)})` +
               ` → correction auto : node scripts/fix-quiz-format.js`
           );
         } else if (q.correct < 0 || q.correct >= q.options.length) {

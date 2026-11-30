@@ -45,6 +45,18 @@ function rel(p) {
 }
 
 function resolveCorrect(options, correct) {
+  if (Array.isArray(correct)) {
+    if (correct.length === 0) return { error: "tableau correct vide" };
+    const resolved = [];
+    let anyConverted = false;
+    for (const item of correct) {
+      const r = resolveCorrect(options, item);
+      if (r.error) return r;
+      if (r.converted) anyConverted = true;
+      resolved.push(r.value);
+    }
+    return { value: resolved, converted: anyConverted };
+  }
   if (typeof correct === "number" && Number.isInteger(correct)) {
     return Number.isInteger(correct) && correct >= 0 && correct < options.length
       ? { value: correct }

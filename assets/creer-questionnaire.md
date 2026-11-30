@@ -55,6 +55,13 @@ description: Créer ou étendre un questionnaire dans ce projet PWA (questionnai
           "image": "optionnel : chemin image"
         },
         {
+          "text": "Énoncé QCM à choix multiples (plusieurs bonnes réponses)",
+          "type": "multi",
+          "options": ["choix 1", "choix 2", "choix 3", "choix 4"],
+          "correct": [0, 2],
+          "solution": "Explication des bonnes réponses (au moins 2 index)"
+        },
+        {
           "text": "Question à réponse libre",
           "type": "text",
           "options": [],
@@ -72,11 +79,11 @@ description: Créer ou étendre un questionnaire dans ce projet PWA (questionnai
 
 | Règle | Détail |
 |---|---|
-| **`correct` = entier index 0-based** | JAMAIS un string dans le JSON final. `correct: 0` = premier élément de `options`. Erreur historique réelle du projet. Avec `quiz_lib.Q()`, on peut passer le **texte** de la bonne réponse : il est converti automatiquement en index. Réparation : `node scripts/fix-quiz-format.js`. |
+| **`correct` = entier index 0-based (ou tableau pour choix multiples)** | JAMAIS un string dans le JSON final. `correct: 0` = premier élément de `options`. Pour un QCM à **plusieurs bonnes réponses** (`"type": "multi"` ou `"type": "mcq"`), utiliser un tableau d'au moins 2 index entiers (ex. `"correct": [0, 2]`) : le moteur interdit à l'élève de ne cocher qu'une seule case et anime l'indication tant qu'au moins 2 choix ne sont pas sélectionnés. Avec `quiz_lib.Q()`, on peut passer le **texte** de la bonne réponse : il est converti automatiquement en index. Réparation : `node scripts/fix-quiz-format.js`. |
 | **`options` sans doublon** | `new Set(options).size === options.length`. Une option dupliquée = ambiguïté. |
 | **≥ 2 options** pour mcq | 4 recommandé (2 accepté par le validateur). |
 | **`solution` obligatoire** | String non vide, sur TOUTES les questions. |
-| **`type`** | `"mcq"` ou `"text"` (défaut mcq). |
+| **`type`** | `"mcq"` (choix unique ou tableau `correct`), `"multi"` (choix multiples, ≥ 2 bonnes réponses) ou `"text"` (défaut mcq). |
 | **`accepted`** | Obligatoire si `type: "text"` : tableau de strings non vide. Comparaison insensible à la casse/espaces/virgules. |
 | **Texte en doublon interdit** | Deux questions ne peuvent pas avoir le même `text` dans un quiz. |
 | **`category` unique** | Pas de doublon de nom de catégorie dans un quiz. |

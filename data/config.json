@@ -84,7 +84,12 @@
       "file": "data/francais/outils-analyse-litteraire.json",
       "questionsCount": 195,
       "description": "Registres, niveaux de langue, figures de style, phrase et subordination, texte narratif, genres et courants litteraires (195 questions).",
-      "tags": ["francais", "litterature", "analyse", "figures-de-style"],
+      "tags": [
+        "francais",
+        "litterature",
+        "analyse",
+        "figures-de-style"
+      ],
       "added": "2026-09-13"
     },
     {
@@ -94,7 +99,11 @@
       "file": "data/italien/presentare-una-persona.json",
       "questionsCount": 84,
       "description": "Descrivere una persona in italiano (84 questions) : aspetto fisico, abbigliamento, strutture di frase.",
-      "tags": ["italien", "descrizione", "vocabolario"],
+      "tags": [
+        "italien",
+        "descrizione",
+        "vocabolario"
+      ],
       "added": "2026-09-12"
     },
     {
@@ -104,7 +113,12 @@
       "file": "data/histoire-geo/vocabulaire-essentiel.json",
       "questionsCount": 38,
       "description": "Vocabulaire fondamental : cite, citoyen, deme, meteque, isonomie, democratie directe, Ecclésia, Boule, Heliée, ostracisme, Ligue de Delos, thalassocratie (38 questions).",
-      "tags": ["histoire", "vocabulaire", "athenes", "democratie"],
+      "tags": [
+        "histoire",
+        "vocabulaire",
+        "athenes",
+        "democratie"
+      ],
       "added": "2026-09-26"
     },
     {
@@ -114,7 +128,13 @@
       "file": "data/histoire-geo/periodes-athenes.json",
       "questionsCount": 46,
       "description": "Les periodes historiques, Jack Goody et le vol de l'histoire, le monde grec, Pericles, l'empire maritime et les limites de la democratie (46 questions).",
-      "tags": ["histoire", "periodisation", "goody", "athenes", "pericles"],
+      "tags": [
+        "histoire",
+        "periodisation",
+        "goody",
+        "athenes",
+        "pericles"
+      ],
       "added": "2026-09-26"
     },
     {
@@ -124,7 +144,13 @@
       "file": "data/italien/stile-presente.json",
       "questionsCount": 92,
       "description": "Style vestimentaire et justification (La persona fa parte dello stile... perché...), present de l'indicatif : verbes reguliers et irreguliers (92 questions autonomes).",
-      "tags": ["italien", "stile", "presente", "grammatica", "giustificazione"],
+      "tags": [
+        "italien",
+        "stile",
+        "presente",
+        "grammatica",
+        "giustificazione"
+      ],
       "added": "2026-09-26"
     },
     {
@@ -134,7 +160,13 @@
       "file": "data/italien/carattere-hobby-segni.json",
       "questionsCount": 67,
       "description": "Vocabulaire italien : adjectifs de caractere et personnalite (13 definitions), passe-temps et activites, signes du zodiaque (67 questions autonomes).",
-      "tags": ["italien", "carattere", "hobby", "segni-zodiacali", "vocabolario"],
+      "tags": [
+        "italien",
+        "carattere",
+        "hobby",
+        "segni-zodiacali",
+        "vocabolario"
+      ],
       "added": "2026-09-20"
     },
     {
@@ -144,7 +176,12 @@
       "file": "data/italien/esprimere-gusti-frequenza.json",
       "questionsCount": 42,
       "description": "Grammaire italienne : exprimer les gouts (mi piace, adoro, odiare, detestare) et adverbes de frequence (sempre, spesso, a volte, mai...) (42 questions autonomes).",
-      "tags": ["italien", "gusti", "frequenza", "grammatica"],
+      "tags": [
+        "italien",
+        "gusti",
+        "frequenza",
+        "grammatica"
+      ],
       "added": "2026-09-20"
     },
     {
@@ -154,7 +191,13 @@
       "file": "data/mathematiques/calcul-litteral-numerique.json",
       "questionsCount": 121,
       "description": "Fractions, puissances, racines carrees et developpement d'expression litterale (121 questions).",
-      "tags": ["mathematiques", "fractions", "puissances", "racines-carrees", "distributivite"],
+      "tags": [
+        "mathematiques",
+        "fractions",
+        "puissances",
+        "racines-carrees",
+        "distributivite"
+      ],
       "added": "2026-09-23"
     },
     {
@@ -164,7 +207,13 @@
       "file": "data/mathematiques/calcul-litteral-avance-pieges.json",
       "questionsCount": 133,
       "description": "Fractions algébriques, puissances à exposants négatifs, racines carrées, développement, factorisation et pièges classiques (133 questions).",
-      "tags": ["mathematiques", "calcul-litteral", "fractions-algebriques", "factorisation", "pieges"],
+      "tags": [
+        "mathematiques",
+        "calcul-litteral",
+        "fractions-algebriques",
+        "factorisation",
+        "pieges"
+      ],
       "added": "2026-10-08"
     },
     {
@@ -174,7 +223,14 @@
       "file": "data/histoire-geo/mediterranee-medievale.json",
       "questionsCount": 125,
       "description": "Sous-thème 3 : les trois civilisations méditerranéennes (Byzance, monde musulman, Occident chrétien), croisades, Reconquista, Jérusalem, deuxième croisade, Venise et échanges (125 questions).",
-      "tags": ["histoire-geo", "moyen-age", "mediterranee", "croisades", "byzance", "islam"],
+      "tags": [
+        "histoire-geo",
+        "moyen-age",
+        "mediterranee",
+        "croisades",
+        "byzance",
+        "islam"
+      ],
       "added": "2026-11-04"
     },
     {
@@ -184,7 +240,13 @@
       "file": "data/ses/introduction-chapitre1-eco1.json",
       "questionsCount": 60,
       "description": "Cours de SES de Karine CHAKIR : les trois disciplines, ressources rares, enquêtes et données, corrélation et causalité (60 questions).",
-      "tags": ["ses", "economie", "sociologie", "science-politique", "eco1"],
+      "tags": [
+        "ses",
+        "economie",
+        "sociologie",
+        "science-politique",
+        "eco1"
+      ],
       "added": "2026-09-16"
     },
     {
@@ -192,9 +254,17 @@
       "title": "Vocabulaire anglais — Cours complet, climat, grammaire & phonétique",
       "subject": "anglais",
       "file": "data/anglais/vocabulaire-anglais.json",
-      "questionsCount": 271,
-      "description": "Traductions EN/FR, vocabulaire, antonymes, synonymes, climat, article de presse, typographie, phonetique RP, comprehension, grammaire (possessifs, pronoms, quantifieurs, modaux must/may/might, since/for) (271 questions).",
-      "tags": ["anglais", "vocabulaire", "climat", "presse", "phonetique", "determinants", "modaux"],
+      "questionsCount": 281,
+      "description": "Traductions EN/FR, vocabulaire, antonymes, synonymes, climat, article de presse, typographie, phonetique RP, comprehension, grammaire (possessifs, pronoms, quantifieurs, modaux, since/for) et QCM multi-réponses (281 questions).",
+      "tags": [
+        "anglais",
+        "vocabulaire",
+        "climat",
+        "presse",
+        "phonetique",
+        "determinants",
+        "modaux"
+      ],
       "added": "2026-11-30"
     },
     {
@@ -204,7 +274,13 @@
       "file": "data/physique-chimie/noyau-atome-config-electronique.json",
       "questionsCount": 253,
       "description": "Particules fondamentales, representation A/Z/N, isotopes, tailles et masses, histoire de l'atome, couches et configuration electronique, familles et ions + 30 exercices pratiques (253 questions).",
-      "tags": ["physique-chimie", "atome", "noyau", "isotopes", "configuration-electronique"],
+      "tags": [
+        "physique-chimie",
+        "atome",
+        "noyau",
+        "isotopes",
+        "configuration-electronique"
+      ],
       "added": "2026-09-26"
     },
     {
@@ -214,7 +290,14 @@
       "file": "data/physique-chimie/atomes-molecules.json",
       "questionsCount": 189,
       "description": "Toute la partie atomes et molécules : noyau et symbole A/Z/N, isotopes, tailles et masses, histoire de l'atome, configuration electronique et Klechkowski, ions, liaisons covalentes et schema de Lewis (189 questions).",
-      "tags": ["physique-chimie", "atome", "noyau", "configuration-electronique", "molecules", "lewis"],
+      "tags": [
+        "physique-chimie",
+        "atome",
+        "noyau",
+        "configuration-electronique",
+        "molecules",
+        "lewis"
+      ],
       "added": "2026-10-11"
     },
     {
@@ -224,7 +307,12 @@
       "file": "data/anglais/verbes-irreguliers.json",
       "questionsCount": 110,
       "description": "Tous les verbes irréguliers courants classés par groupe : formes identiques, formes en D, T, GHT, et les trois formes différentes (110 questions).",
-      "tags": ["anglais", "verbes", "irreguliers", "grammaire"],
+      "tags": [
+        "anglais",
+        "verbes",
+        "irreguliers",
+        "grammaire"
+      ],
       "added": "2026-09-17"
     },
     {
@@ -234,7 +322,13 @@
       "file": "data/svt/organes-microscope-matrice-extracellulaire.json",
       "questionsCount": 109,
       "description": "Observations au microscope optique (epiderme de poireau, peau de mammifere), TP4 matrice extracellulaire et cellulase, echelles de l'organisme pluricellulaire et bilan (109 questions).",
-      "tags": ["svt", "biologie", "microscope", "tissus", "matrice-extracellulaire"],
+      "tags": [
+        "svt",
+        "biologie",
+        "microscope",
+        "tissus",
+        "matrice-extracellulaire"
+      ],
       "added": "2026-10-03"
     },
     {
@@ -244,7 +338,13 @@
       "file": "data/francais/versification-formes-fixes.json",
       "questionsCount": 148,
       "description": "Le vers et sa mesure, césure et enjambement, strophes, rimes, sonnet, ballade, rondeau, villanelle et versification moderne (148 questions).",
-      "tags": ["francais", "poesie", "versification", "sonnet", "formes-fixes"],
+      "tags": [
+        "francais",
+        "poesie",
+        "versification",
+        "sonnet",
+        "formes-fixes"
+      ],
       "added": "2026-10-03"
     },
     {
@@ -254,7 +354,13 @@
       "file": "data/francais/methodologie-commentaire.json",
       "questionsCount": 136,
       "description": "Méthodologie du commentaire composé : lectures et repérages, problématique, tableau d'analyse, plan, introduction, conclusion et mise en page (136 questions).",
-      "tags": ["francais", "commentaire-compose", "methode", "bac", "plan"],
+      "tags": [
+        "francais",
+        "commentaire-compose",
+        "methode",
+        "bac",
+        "plan"
+      ],
       "added": "2026-10-11"
     },
     {
@@ -264,7 +370,14 @@
       "file": "data/histoire-geo/mediterranee-reperes-chronologiques.json",
       "questionsCount": 70,
       "description": "Entraînement 100% orienté dates et repères chronologiques : naissances d'empires, schisme de 1054, croisades, chutes de Jérusalem et Byzance, transferts culturels (70 questions).",
-      "tags": ["histoire-geo", "dates", "chronologie", "reperes", "mediterranee", "croisades"],
+      "tags": [
+        "histoire-geo",
+        "dates",
+        "chronologie",
+        "reperes",
+        "mediterranee",
+        "croisades"
+      ],
       "added": "2026-11-05"
     },
     {
@@ -274,7 +387,15 @@
       "file": "data/histoire-geo/empire-romain-brassage-cultures.json",
       "questionsCount": 58,
       "description": "Crise de la République, Octave-Auguste et le principat, romanisation, édit de Caracalla (212), essor et officialisation du christianisme (313-395).",
-      "tags": ["histoire", "rome", "empire-romain", "republique", "auguste", "christianisme", "caracalla"],
+      "tags": [
+        "histoire",
+        "rome",
+        "empire-romain",
+        "republique",
+        "auguste",
+        "christianisme",
+        "caracalla"
+      ],
       "added": "2026-11-06"
     },
     {
@@ -284,7 +405,14 @@
       "file": "data/svt/adn-support-information-genetique.json",
       "questionsCount": 41,
       "description": "Structure en double hélice, nucléotides (A, T, C, G), universalité du code, gènes et spécialisation cellulaire (SVT Seconde).",
-      "tags": ["svt", "adn", "genetique", "nucleotides", "transgenese", "cellule"],
+      "tags": [
+        "svt",
+        "adn",
+        "genetique",
+        "nucleotides",
+        "transgenese",
+        "cellule"
+      ],
       "added": "2026-11-10"
     },
     {
@@ -294,7 +422,17 @@
       "file": "data/ses/socialisation-demarche-outils.json",
       "questionsCount": 58,
       "description": "Processus et instances de socialisation, capitaux de Bourdieu, genre, démarche scientifique en SES, calculs de variations, indices base 100 et vocabulaire clé (SES Seconde - Karine CHAKIR).",
-      "tags": ["ses", "socialisation", "bourdieu", "demarche-scientifique", "correlation", "causalite", "coefficient-multiplicateur", "indices", "vocabulaire"],
+      "tags": [
+        "ses",
+        "socialisation",
+        "bourdieu",
+        "demarche-scientifique",
+        "correlation",
+        "causalite",
+        "coefficient-multiplicateur",
+        "indices",
+        "vocabulaire"
+      ],
       "added": "2026-11-12"
     },
     {
@@ -304,7 +442,16 @@
       "file": "data/anglais/vampire-contraste-opposition.json",
       "questionsCount": 125,
       "description": "Vocabulaire du cours sur les vampires (mots clés, sens multiples, portrait et atmosphère), marqueurs de comparaison/similitude, connecteurs de contraste/opposition, exercices en contexte et traductions FR ↔ EN (125 questions).",
-      "tags": ["anglais", "vocabulaire", "vampire", "contraste", "opposition", "comparaison", "connecteurs", "traduction"],
+      "tags": [
+        "anglais",
+        "vocabulaire",
+        "vampire",
+        "contraste",
+        "opposition",
+        "comparaison",
+        "connecteurs",
+        "traduction"
+      ],
       "added": "2026-11-30"
     },
     {
@@ -314,7 +461,15 @@
       "file": "data/francais/natures-fonctions-neologie.json",
       "questionsCount": 106,
       "description": "Classes grammaticales (natures), fonctions dans la phrase et formation du lexique : mots simples, dérivation (préfixes latins/grecs, suffixes), composition populaire/savante, radicaux et conversion (106 questions).",
-      "tags": ["francais", "grammaire", "natures", "fonctions", "neologie", "lexique", "etymologie"],
+      "tags": [
+        "francais",
+        "grammaire",
+        "natures",
+        "fonctions",
+        "neologie",
+        "lexique",
+        "etymologie"
+      ],
       "added": "2026-11-21"
     }
   ],

@@ -1407,4 +1407,35 @@ body {
   color: var(--text);
   font-weight: 500;
 }
+
+.multi-choice-hint {
+  display: inline-block;
+  margin: 0 0 10px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--quiz-btn-text);
+  background: color-mix(in srgb, var(--quiz-main-btn) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--quiz-main-btn) 40%, transparent);
+  transition: color 0.2s, border-color 0.2s, background-color 0.2s;
+}
+
+.multi-choice-hint.needs-more {
+  color: #f59e0b;
+  background: color-mix(in srgb, #f59e0b 15%, transparent);
+  border-color: color-mix(in srgb, #f59e0b 55%, transparent);
+}
+
+@keyframes multiHintPulse {
+  0% { transform: scale(1); }
+  25% { transform: scale(1.06) translateX(-3px); }
+  50% { transform: scale(1.06) translateX(3px); }
+  75% { transform: scale(1.03) translateX(-2px); }
+  100% { transform: scale(1); }
+}
+
+.multi-choice-hint.anim-multi-pulse {
+  animation: multiHintPulse 0.48s ease;
+}
 }
