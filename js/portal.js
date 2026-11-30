@@ -510,7 +510,7 @@
   const SETTINGS_KEY = "quiz-display-settings";
   const SETTINGS_DEFAULTS = { correctDelay: 1100, wrongDelay: 3200 };
   const DELAY_MIN_MS = 0;
-  const DELAY_MAX_MS = 15000;
+  const DELAY_MAX_MS = 15100;
 
   function loadDisplaySettings() {
     try {
@@ -551,8 +551,11 @@
     const saveBtn = document.getElementById("settings-save");
     const resetBtn = document.getElementById("settings-reset");
 
-    const formatDelay = (ms) =>
-      ms <= 0 ? "Manuel" : (ms / 1000).toFixed(1).replace(".", ",") + " s";
+    const formatDelay = (ms) => {
+      if (ms <= 0) return "Manuel";
+      if (ms >= DELAY_MAX_MS) return "Indéfini";
+      return (ms / 1000).toFixed(1).replace(".", ",") + " s";
+    };
 
     function refreshLabels() {
       correctValue.textContent = formatDelay(Math.round(parseFloat(correctInput.value) * 1000));

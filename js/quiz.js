@@ -161,11 +161,11 @@
       var wrong = Number(raw.wrongDelay);
       return {
         correctDelay:
-          Number.isFinite(correct) && correct >= 0 && correct <= 15000
+          Number.isFinite(correct) && correct >= 0 && correct <= 15100
             ? correct
             : DEFAULT_DISPLAY_SETTINGS.correctDelay,
         wrongDelay:
-          Number.isFinite(wrong) && wrong >= 0 && wrong <= 15000
+          Number.isFinite(wrong) && wrong >= 0 && wrong <= 15100
             ? wrong
             : DEFAULT_DISPLAY_SETTINGS.wrongDelay
       };
@@ -1006,7 +1006,7 @@
       exitAndAdvance();
     };
 
-    if (readingDelay > 0) {
+    if (readingDelay > 0 && readingDelay < 15100) {
       pendingAdvance = setTimeout(function () {
         pendingAdvance = null;
         exitAndAdvance();
