@@ -188,14 +188,14 @@
       "added": "2026-09-16"
     },
     {
-      "id": "anglais-warriors-pacific",
-      "title": "Warriors of the Pacific — vocabulaire et phonetique",
+      "id": "anglais-vocabulaire-anglais",
+      "title": "Vocabulaire anglais — Cours complet, climat, grammaire & phonétique",
       "subject": "anglais",
-      "file": "data/anglais/warriors-pacific.json",
-      "questionsCount": 235,
-      "description": "Traductions EN/FR, vocabulaire, antonymes, synonymes, climat, article de presse, typographie, phonetique RP, comprehension et grammaire (235 questions).",
-      "tags": ["anglais", "vocabulaire", "climat", "presse", "phonetique"],
-      "added": "2026-09-26"
+      "file": "data/anglais/vocabulaire-anglais.json",
+      "questionsCount": 271,
+      "description": "Traductions EN/FR, vocabulaire, antonymes, synonymes, climat, article de presse, typographie, phonetique RP, comprehension, grammaire (possessifs, pronoms, quantifieurs, modaux must/may/might, since/for) (271 questions).",
+      "tags": ["anglais", "vocabulaire", "climat", "presse", "phonetique", "determinants", "modaux"],
+      "added": "2026-11-30"
     },
     {
       "id": "physique-chimie-noyau-atome-config",
@@ -302,10 +302,10 @@
       "title": "Vampires, contraste et opposition — Vocabulaire & Grammaire",
       "subject": "anglais",
       "file": "data/anglais/vampire-contraste-opposition.json",
-      "questionsCount": 122,
-      "description": "Vocabulaire du cours sur les vampires (mots clés, sens multiples, portrait et atmosphère), marqueurs de comparaison/similitude, connecteurs de contraste/opposition, exercices en contexte et traductions FR ↔ EN (122 questions).",
+      "questionsCount": 125,
+      "description": "Vocabulaire du cours sur les vampires (mots clés, sens multiples, portrait et atmosphère), marqueurs de comparaison/similitude, connecteurs de contraste/opposition, exercices en contexte et traductions FR ↔ EN (125 questions).",
       "tags": ["anglais", "vocabulaire", "vampire", "contraste", "opposition", "comparaison", "connecteurs", "traduction"],
-      "added": "2026-11-21"
+      "added": "2026-11-30"
     },
     {
       "id": "francais-natures-fonctions-neologie",

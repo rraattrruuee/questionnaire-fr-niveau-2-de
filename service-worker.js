@@ -128,7 +128,7 @@ const STATIC_ASSETS = [
   "./css/theme.css",
   "./data/anglais/vampire-contraste-opposition.json",
   "./data/anglais/verbes-irreguliers.json",
-  "./data/anglais/warriors-pacific.json",
+  "./data/anglais/vocabulaire-anglais.json",
   "./data/config.json",
   "./data/francais/methodologie-commentaire.json",
   "./data/francais/natures-fonctions-neologie.json",
@@ -175,7 +175,7 @@ const STATIC_ASSETS = [
 // END_ASSETS
 
 const CACHE_PREFIX = "quiz-cache-";
-const CACHE_NAME = "quiz-cache-1796077963";
+const CACHE_NAME = "quiz-cache-1796078497";
 const META_KEY = "__cache-meta__";
 
 function notifyClients(msg) {

@@ -579,6 +579,42 @@
           ],
           "correct": 0,
           "solution": "Faux ! « Blood » (sang) + « thirsty » (assoiffé) = « assoiffé de sang / sanguinaire »."
+        },
+        {
+          "text": "Quelle est la différence entre « to see » et « to watch » ?",
+          "type": "mcq",
+          "options": [
+            "« To see » = voir ; « to watch » = regarder (ce qui bouge / dure)",
+            "« To see » = regarder un écran ; « to watch » = apercevoir vite",
+            "« To see » = chercher ; « to watch » = oublier",
+            "« To see » = entendre ; « to watch » = écouter"
+          ],
+          "correct": 0,
+          "solution": "Ex. : « I saw him yesterday » (Je l'ai vu hier) vs « We watched a film last night » (Nous avons regardé un film hier soir)."
+        },
+        {
+          "text": "Dans la phrase « \"Dracula never dies — he just bites the dust\" is a pun », que signifie « a pun » ?",
+          "type": "mcq",
+          "options": [
+            "Un jeu de mots / un calembour",
+            "Une menace mortelle",
+            "Une légende ancienne",
+            "Une robe de soirée"
+          ],
+          "correct": 0,
+          "solution": "« A pun » signifie « un jeu de mots / un calembour »."
+        },
+        {
+          "text": "Que signifie le mot anglais « gown » dans « She wore a long white gown » ?",
+          "type": "mcq",
+          "options": [
+            "Une robe de soirée ou de cérémonie",
+            "Une cape sombre de vampire",
+            "Une paire de gants blancs",
+            "Une couronne d'argent"
+          ],
+          "correct": 0,
+          "solution": "« Gown » désigne une robe habillée (robe de soirée, de bal ou de cérémonie)."
         }
       ]
     },

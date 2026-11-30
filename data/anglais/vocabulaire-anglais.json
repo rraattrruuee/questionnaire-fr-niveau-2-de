@@ -1,7 +1,7 @@
 {
   "subject": "anglais",
-  "title": "Warriors of the Pacific — vocabulaire et phonetique",
-  "description": "Traductions EN/FR, vocabulaire climat, elements d'un article de presse, typographie et phonetique (82 questions).",
+  "title": "Vocabulaire anglais — Cours complet, climat, grammaire & phonétique",
+  "description": "Traductions EN/FR, vocabulaire, antonymes, synonymes, climat, article de presse, typographie, phonetique RP, comprehension, grammaire (possessifs, pronoms, quantifieurs, modaux must/may/might, since/for) (271 questions).",
   "categories": [
     {
       "category": "Traduction — English to French",
@@ -2887,6 +2887,437 @@
           ],
           "correct": 0,
           "solution": "Mitigation = attenuation"
+        }
+      ]
+    },
+    {
+      "category": "Déterminants possessifs & pronoms personnels",
+      "questions": [
+        {
+          "text": "En anglais, avec quoi s'accorde un déterminant possessif (his, her, its...) ?",
+          "type": "mcq",
+          "options": [
+            "Avec le possesseur, jamais avec l'objet possédé",
+            "Avec l'objet possédé, comme en français",
+            "Avec le nombre d'objets possédés au pluriel",
+            "Avec le temps du verbe principal de la phrase"
+          ],
+          "correct": 0,
+          "solution": "Règle clé : en anglais, le possessif s'accorde avec le possesseur (ex. : *his car* = sa voiture à lui ; *her car* = sa voiture à elle), contrairement au français."
+        },
+        {
+          "text": "Comment traduit-on « sa couleur » en parlant d'un objet ou d'un animal ?",
+          "type": "mcq",
+          "options": [
+            "its colour",
+            "his colour",
+            "her colour",
+            "their colour"
+          ],
+          "correct": 0,
+          "solution": "Pour une chose ou un animal (neutre singulier), on utilise « its » (sans apostrophe ! *it's* = *it is*)."
+        },
+        {
+          "text": "Comment traduit-on « sa voiture » lorsqu'elle appartient à un homme (à lui) ?",
+          "type": "mcq",
+          "options": [
+            "his car",
+            "her car",
+            "its car",
+            "our car"
+          ],
+          "correct": 0,
+          "solution": "Le possesseur est masculin singulier (he) → « his car »."
+        },
+        {
+          "text": "Comment traduit-on « sa voiture » lorsqu'elle appartient à une femme (à elle) ?",
+          "type": "mcq",
+          "options": [
+            "her car",
+            "his car",
+            "its car",
+            "your car"
+          ],
+          "correct": 0,
+          "solution": "Le possesseur est féminin singulier (she) → « her car »."
+        },
+        {
+          "text": "Comment traduit-on « leur maison » / « leurs maisons » en anglais ?",
+          "type": "mcq",
+          "options": [
+            "their house / their houses",
+            "there house / there houses",
+            "they house / they houses",
+            "our house / our houses"
+          ],
+          "correct": 0,
+          "solution": "« Their » correspond à la 3e personne du pluriel (they) et reste invariable devant un nom singulier ou pluriel."
+        },
+        {
+          "text": "Quels sont les pronoms personnels compléments correspondant à « I », « he », « she », « we », « they » ?",
+          "type": "mcq",
+          "options": [
+            "me, him, her, us, them",
+            "my, his, her, our, their",
+            "mine, him, hers, ours, theirs",
+            "me, his, she, we, them"
+          ],
+          "correct": 0,
+          "solution": "Tableau des pronoms compléments : I → me, you → you, he → him, she → her, it → it, we → us, they → them."
+        },
+        {
+          "text": "Complétez : « Tom is talking to Sarah. Look at ______! » (= Regarde-la !)",
+          "type": "mcq",
+          "options": [
+            "her",
+            "she",
+            "him",
+            "hers"
+          ],
+          "correct": 0,
+          "solution": "Après la préposition « at », il faut le pronom complément féminin singulier : « her » (she → her)."
+        },
+        {
+          "text": "Complétez : « Our friends arrived early; we went to meet ______ at the station. »",
+          "type": "mcq",
+          "options": [
+            "them",
+            "they",
+            "their",
+            "us"
+          ],
+          "correct": 0,
+          "solution": "« Our friends » = they → pronom complément « them »."
+        },
+        {
+          "text": "Complétez : « We are lost! Can you help ______ find the lagoon? »",
+          "type": "mcq",
+          "options": [
+            "us",
+            "we",
+            "our",
+            "them"
+          ],
+          "correct": 0,
+          "solution": "« We » en position de complément d'objet devient « us »."
+        },
+        {
+          "text": "En anglais, les déterminants possessifs « my », « your » et « our » changent d'orthographe quand le nom qui suit est au pluriel.",
+          "type": "mcq",
+          "options": [
+            "Faux",
+            "Vrai"
+          ],
+          "correct": 0,
+          "solution": "Faux ! Les déterminants possessifs anglais sont invariables en nombre (*my book*, *my books*)."
+        },
+        {
+          "text": "Complétez avec le pronom personnel complément de « he » : « I saw ______ yesterday. » (1 mot)",
+          "type": "text",
+          "options": [],
+          "correct": 0,
+          "accepted": [
+            "him"
+          ],
+          "solution": "« He » devient « him » en fonction complément."
+        },
+        {
+          "text": "Traduisez en anglais : « notre maison » (2 mots).",
+          "type": "text",
+          "options": [],
+          "correct": 0,
+          "accepted": [
+            "our house"
+          ],
+          "solution": "« Notre / nos » se traduit par « our » → « our house »."
+        }
+      ]
+    },
+    {
+      "category": "Déterminants quantifieurs (some, any, few, little, many, much)",
+      "questions": [
+        {
+          "text": "Quelle est la règle générale d'emploi entre « some » et « any » ?",
+          "type": "mcq",
+          "options": [
+            "« Some » dans les phrases affirmatives ; « any » dans les négatives et interrogatives",
+            "« Some » avec les dénombrables ; « any » avec les indénombrables uniquement",
+            "« Some » au passé simple ; « any » au présent ou au futur",
+            "« Some » pour un singulier ; « any » exclusivement pour un pluriel"
+          ],
+          "correct": 0,
+          "solution": "« Some » exprime une quantité indéterminée à la forme affirmative ; « any » s'emploie dans les phrases négatives et interrogatives."
+        },
+        {
+          "text": "Quelle nuance oppose « a few people » et « few people » ?",
+          "type": "mcq",
+          "options": [
+            "« A few » = quelques personnes (positif) ; « few » = peu de personnes (insuffisant)",
+            "« A few » = beaucoup de personnes ; « few » = aucune personne du tout",
+            "« A few » s'emploie au singulier ; « few » s'emploie avec les indénombrables",
+            "« A few » est négatif ; « few » est toujours positif et encourageant"
+          ],
+          "correct": 0,
+          "solution": "« A few » a un sens positif (« quelques ») ; « few » sans article a un sens restrictif/négatif (« peu de, pas assez »)."
+        },
+        {
+          "text": "Avec quel type de nom emploie-t-on « a little » et « much » ?",
+          "type": "mcq",
+          "options": [
+            "Avec les noms indénombrables (ex. : water, time, money)",
+            "Avec les noms dénombrables au pluriel (ex. : books, islands)",
+            "Uniquement avec les noms propres de pays ou de personnes",
+            "Uniquement devant les adjectifs qualificatifs courts"
+          ],
+          "correct": 0,
+          "solution": "« A little » (un peu de) et « much » (beaucoup de) s'emploient avec les noms indénombrables (singulier)."
+        },
+        {
+          "text": "Avec quel type de nom emploie-t-on « many » et « a few » ?",
+          "type": "mcq",
+          "options": [
+            "Avec les noms dénombrables au pluriel (ex. : activists, lagoons)",
+            "Avec les noms indénombrables au singulier (ex. : rain, erosion)",
+            "Uniquement dans les phrases négatives sans verbe",
+            "Uniquement pour exprimer une durée avec « since »"
+          ],
+          "correct": 0,
+          "solution": "« Many » (beaucoup de) et « a few » (quelques) s'utilisent avec des noms dénombrables au pluriel."
+        },
+        {
+          "text": "Complétez : « Are there ______ cyclones in this region? »",
+          "type": "mcq",
+          "options": [
+            "any",
+            "some",
+            "much",
+            "a little"
+          ],
+          "correct": 0,
+          "solution": "Dans une question, on utilise « any » devant le pluriel « cyclones »."
+        },
+        {
+          "text": "Complétez : « We don't have ______ time left before the storm arrives. »",
+          "type": "mcq",
+          "options": [
+            "much",
+            "many",
+            "a few",
+            "few"
+          ],
+          "correct": 0,
+          "solution": "« Time » est indénombrable et la phrase est négative : on emploie « much »."
+        },
+        {
+          "text": "Complétez : « There is still ______ hope to save the coastal villages. »",
+          "type": "mcq",
+          "options": [
+            "a little",
+            "a few",
+            "many",
+            "few"
+          ],
+          "correct": 0,
+          "solution": "« Hope » (l'espoir) est un nom indénombrable → « a little hope » (un peu d'espoir)."
+        },
+        {
+          "text": "Complétez : « ______ islands are threatened by sea level rise. » (= Beaucoup d'îles)",
+          "type": "mcq",
+          "options": [
+            "Many",
+            "Much",
+            "A little",
+            "Any"
+          ],
+          "correct": 0,
+          "solution": "« Islands » est un nom dénombrable au pluriel → « Many islands »."
+        },
+        {
+          "text": "On peut écrire « much people » en anglais correct pour dire « beaucoup de gens ».",
+          "type": "mcq",
+          "options": [
+            "Faux",
+            "Vrai"
+          ],
+          "correct": 0,
+          "solution": "Faux ! « People » est un nom dénombrable pluriel : il faut dire « many people » (ou « a lot of people »)."
+        },
+        {
+          "text": "Complétez avec le quantifieur adapté (indénombrable) : « I have ______ money, enough to buy a dish. » (= un peu d'argent, 2 mots)",
+          "type": "text",
+          "options": [],
+          "correct": 0,
+          "accepted": [
+            "a little"
+          ],
+          "solution": "Devant l'indénombrable « money » avec un sens positif (« un peu de »), on emploie « a little »."
+        }
+      ]
+    },
+    {
+      "category": "Modaux (must, may, might), temps (since/for) & lexique",
+      "questions": [
+        {
+          "text": "Quelle est la différence de degré de probabilité entre « must », « may » et « might » ?",
+          "type": "mcq",
+          "options": [
+            "must ≈ 90–95 %, may ≈ 50 %, might ≈ 25 %",
+            "might ≈ 95 %, may ≈ 50 %, must ≈ 25 %",
+            "may ≈ 95 %, must ≈ 50 %, might ≈ 10 %",
+            "Les trois expriment exactement une certitude de 100 %"
+          ],
+          "correct": 0,
+          "solution": "En probabilité : « must » indique une quasi-certitude (90–95 %), « may » une possibilité moyenne (50 %, *il se peut*), et « might » une faible éventualité (25 %, *il se pourrait*)."
+        },
+        {
+          "text": "Outre la forte probabilité (90–95 %), quel autre sens majeur exprime le modal « must » ?",
+          "type": "mcq",
+          "options": [
+            "L'obligation",
+            "L'autorisation polie",
+            "L'habitude passée",
+            "Le souhait irréel"
+          ],
+          "correct": 0,
+          "solution": "« Must » exprime soit l'obligation (ex. : *We must tackle climate change*), soit une quasi-certitude (90–95 %)."
+        },
+        {
+          "text": "Comment traduit-on « She may be late » en français ?",
+          "type": "mcq",
+          "options": [
+            "Il se peut qu'elle soit en retard",
+            "Il est interdit qu'elle soit en retard",
+            "Elle est certainement déjà arrivée",
+            "Elle avait l'habitude d'être en retard"
+          ],
+          "correct": 0,
+          "solution": "« May » exprime une probabilité d'environ 50 % (« il se peut que »). Avec « might » (*she might*), on traduit plutôt par « il se pourrait que » (25 %)."
+        },
+        {
+          "text": "Quelle est la différence entre « since » et « for » pour traduire « depuis » ?",
+          "type": "mcq",
+          "options": [
+            "« Since » + point de départ ; « for » + durée",
+            "« Since » + durée ; « for » + point de départ",
+            "« Since » au futur ; « for » au prétérit simple",
+            "« Since » devant un verbe ; « for » devant un adjectif"
+          ],
+          "correct": 0,
+          "solution": "On utilise « since » avec un point de départ précis (*since 2015*) et « for » avec une durée (*for ten years*)."
+        },
+        {
+          "text": "En dehors du sens temporel « depuis », que signifie également « since » en anglais ?",
+          "type": "mcq",
+          "options": [
+            "Puisque / car (la cause)",
+            "Malgré / en dépit de",
+            "Pendant que / tandis que",
+            "Au lieu de / à la place"
+          ],
+          "correct": 0,
+          "solution": "« Since » peut introduire la cause : « puisque / car » (ex. : *Since the sea is rising, they must relocate*)."
+        },
+        {
+          "text": "Comment traduit-on en anglais « une fois », « deux fois » et « trois fois » ?",
+          "type": "mcq",
+          "options": [
+            "once, twice, three times",
+            "one time, two time, three time",
+            "first, second, third",
+            "single, double, triple"
+          ],
+          "correct": 0,
+          "solution": "1 fois = « once » (qui veut aussi dire *auparavant*), 2 fois = « twice », à partir de 3 fois = « three times », « four times »..."
+        },
+        {
+          "text": "Que signifie le nom anglais « a dish » ?",
+          "type": "mcq",
+          "options": [
+            "Un plat (culinaire) ou la vaisselle",
+            "Un poisson (marin) ou un crustacé",
+            "Un souhait (cher) ou un espoir",
+            "Une plage (côtière) ou un lagon"
+          ],
+          "correct": 0,
+          "solution": "« A dish » signifie « un plat » (ex. : *a traditional Tuvaluan dish*). Au pluriel, *the dishes* désigne la vaisselle."
+        },
+        {
+          "text": "Quel est l'antonyme (contraire) de l'adjectif « light » (léger) donné dans le cours ?",
+          "type": "mcq",
+          "options": [
+            "heavy (lourd)",
+            "dark (sombre)",
+            "coastal (côtier)",
+            "spooky (effrayant)"
+          ],
+          "correct": 0,
+          "solution": "Au sens de poids, le contraire de « light » (léger) est « heavy » (lourd). Au sens de lumière, le contraire est « dark »."
+        },
+        {
+          "text": "Quelle est la nuance entre « to see » et « to watch » en anglais ?",
+          "type": "mcq",
+          "options": [
+            "« See » = voir (percevoir) ; « watch » = regarder attentivement ce qui bouge/dure",
+            "« See » = regarder un film ; « watch » = apercevoir par hasard",
+            "« See » = chercher un objet ; « watch » = craindre quelqu'un",
+            "« See » s'emploie uniquement au présent ; « watch » uniquement au passé"
+          ],
+          "correct": 0,
+          "solution": "Exemples : « I saw him yesterday » (je l'ai vu hier) vs « We watched a film last night » (nous avons regardé un film hier soir)."
+        },
+        {
+          "text": "Que désigne l'expression anglaise « a pun » ?",
+          "type": "mcq",
+          "options": [
+            "Un jeu de mots ou un calembour",
+            "Une punition ou une sanction",
+            "Une tempête ou un cyclone",
+            "Une robe de cérémonie"
+          ],
+          "correct": 0,
+          "solution": "« A pun » signifie « un jeu de mots / un calembour » (ex. : *« Dracula never dies — he just bites the dust » is a pun*)."
+        },
+        {
+          "text": "Que signifie le mot anglais « gown » dans « She wore a long white gown » ?",
+          "type": "mcq",
+          "options": [
+            "Une robe (de soirée ou de cérémonie)",
+            "Une cape (noire de vampire)",
+            "Une couronne (dorée ou argentée)",
+            "Une ville (côtière ou insulaire)"
+          ],
+          "correct": 0,
+          "solution": "« A gown » désigne une robe longue, une robe de soirée ou de cérémonie."
+        },
+        {
+          "text": "Complétez avec « since » ou « for » : « They have lived in Tuvalu ______ 2010. » (1 mot)",
+          "type": "text",
+          "options": [],
+          "correct": 0,
+          "accepted": [
+            "since"
+          ],
+          "solution": "2010 est un point de départ précis → « since »."
+        },
+        {
+          "text": "Complétez avec « since » ou « for » : « They have lived in Tuvalu ______ ten years. » (1 mot)",
+          "type": "text",
+          "options": [],
+          "correct": 0,
+          "accepted": [
+            "for"
+          ],
+          "solution": "« Ten years » est une durée → « for »."
+        },
+        {
+          "text": "Traduisez en anglais : « deux fois » (1 mot).",
+          "type": "text",
+          "options": [],
+          "correct": 0,
+          "accepted": [
+            "twice"
+          ],
+          "solution": "« Twice » signifie « deux fois »."
         }
       ]
     }
