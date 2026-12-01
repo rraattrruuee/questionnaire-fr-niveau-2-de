@@ -1,0 +1,673 @@
+{
+  "subject": "svt",
+  "title": "Le métabolisme des cellules (Chapitre 3)",
+  "description": "Unité fonctionnelle, métabolisme énergétique (respiration vs fermentations), autotrophie et hétérotrophie, voies métaboliques, enzymes, glucose « plaque tournante » et complémentarités (SVT Seconde).",
+  "categories": [
+    {
+      "category": "1. La cellule, unité fonctionnelle et métabolisme",
+      "questions": [
+        {
+          "text": "Quelle définition correspond exactement au métabolisme d'une cellule ?",
+          "type": "mcq",
+          "options": [
+            "L'ensemble des milliers de transformations biochimiques nécessaires à son fonctionnement",
+            "L'ensemble des divisions cellulaires assurant uniquement la croissance de l'organisme",
+            "Le transport passif de l'eau à travers la membrane plasmique sans réaction chimique",
+            "La compaction de l'ADN en chromosomes visibles lors de la division cellulaire"
+          ],
+          "correct": 0,
+          "solution": "Le métabolisme désigne l'ensemble des milliers de transformations biochimiques qui se déroulent dans une cellule pour assurer ses besoins fonctionnels."
+        },
+        {
+          "text": "Où se déroulent les réactions biochimiques du métabolisme au sein d'une cellule ?",
+          "type": "mcq",
+          "options": [
+            "Dans le cytoplasme et dans les organites spécialisés",
+            "Uniquement à l'extérieur de la membrane plasmique",
+            "Exclusivement à l'intérieur du noyau cellulaire",
+            "Uniquement dans la paroi rigide des cellules végétales"
+          ],
+          "correct": 0,
+          "solution": "Les réactions du métabolisme se déroulent à la fois dans le cytoplasme (ex. fermentations) et dans des organites spécialisés (mitochondries, chloroplastes)."
+        },
+        {
+          "text": "Quels sont les deux grands types de transformations complémentaires qui caractérisent tout métabolisme ?",
+          "type": "mcq",
+          "options": [
+            "Les synthèses de nouvelles molécules et les dégradations de molécules",
+            "La division du noyau et l'éclatement de la membrane plasmique",
+            "L'absorption passive de lumière et l'évaporation directe de l'eau",
+            "La réplication de l'ADN et l'expulsion des organites hors de la cellule"
+          ],
+          "correct": 0,
+          "solution": "Le métabolisme associe des synthèses (fabrication de nouvelles molécules) et des dégradations (obtention d'énergie), deux aspects nécessaires et complémentaires."
+        },
+        {
+          "text": "Quel est le résultat d'une réaction de synthèse dans la cellule ?",
+          "type": "mcq",
+          "options": [
+            "La fabrication ou la production d'une nouvelle molécule",
+            "La destruction complète du glucose en dioxyde de carbone",
+            "La libération immédiate de déchets minéraux sans valeur énergétique",
+            "La disparition définitive des organites du cytoplasme"
+          ],
+          "correct": 0,
+          "solution": "Une synthèse est une transformation biochimique dont le résultat est la fabrication, la production d'une nouvelle molécule."
+        },
+        {
+          "text": "Quel est le rôle principal des réactions de dégradation de molécules dans le métabolisme ?",
+          "type": "mcq",
+          "options": [
+            "Fournir l'énergie nécessaire au fonctionnement cellulaire",
+            "Fabriquer directement les chromosomes avant la mitose",
+            "Empêcher le dioxygène de pénétrer dans les mitochondries",
+            "Remplacer le cytoplasme par des molécules minérales"
+          ],
+          "correct": 0,
+          "solution": "La dégradation de molécules organiques permet à la cellule d'obtenir l'énergie nécessaire à son fonctionnement."
+        },
+        {
+          "text": "À l'échelle d'un organisme pluricellulaire, de quoi résulte le métabolisme de l'organisme ?",
+          "type": "mcq",
+          "options": [
+            "Du métabolisme de l'ensemble de ses cellules",
+            "Uniquement du métabolisme des cellules du foie",
+            "Seulement des réactions chimiques du tube digestif",
+            "Uniquement de la respiration effectuée par les poumons"
+          ],
+          "correct": 0,
+          "solution": "Le métabolisme peut aussi se définir à l'échelle de l'organisme : il résulte alors du métabolisme de l'ensemble de ses cellules."
+        },
+        {
+          "text": "Pourquoi dit-on que la cellule est à la fois l'unité structurale et fonctionnelle des êtres vivants ?",
+          "type": "mcq",
+          "options": [
+            "Elle constitue leur structure de base et assure les réactions nécessaires à la vie",
+            "Elle possède toujours la même forme géométrique et ne se divise jamais",
+            "Elle fonctionne de manière totalement isolée sans aucun échange avec le milieu",
+            "Elle contient uniquement de l'eau et ne réalise aucune synthèse chimique"
+          ],
+          "correct": 0,
+          "solution": "La cellule est l'unité de structure constitutive des êtres vivants, mais aussi leur unité fonctionnelle car s'y déroulent les transformations du métabolisme."
+        },
+        {
+          "text": "Les réactions de synthèse et les réactions de dégradation sont indépendantes et une cellule peut se passer définitivement de l'une d'elles.",
+          "type": "mcq",
+          "options": [
+            "Faux",
+            "Vrai"
+          ],
+          "correct": 0,
+          "solution": "Faux ! Ces deux aspects qui caractérisent tout métabolisme sont nécessaires et complémentaires."
+        },
+        {
+          "text": "La notion de métabolisme s'applique aussi bien à l'échelle de la cellule qu'à celle de l'organisme entier.",
+          "type": "mcq",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correct": 0,
+          "solution": "Vrai ! À l'échelle de l'organisme, le métabolisme résulte de celui de l'ensemble de ses cellules."
+        },
+        {
+          "text": "Comment nomme-t-on l'ensemble des transformations biochimiques qui se déroulent dans une cellule pour assurer son fonctionnement ?",
+          "type": "text",
+          "options": [],
+          "correct": 0,
+          "accepted": [
+            "métabolisme",
+            "le métabolisme",
+            "metabolisme",
+            "le metabolisme"
+          ],
+          "solution": "Il s'agit du métabolisme cellulaire."
+        }
+      ]
+    },
+    {
+      "category": "2. Le métabolisme énergétique : respiration et fermentations",
+      "questions": [
+        {
+          "text": "Qu'est-ce qu'une molécule organique dans le contexte du métabolisme énergétique ?",
+          "type": "mcq",
+          "options": [
+            "Une molécule comportant du carbone et susceptible de fournir de l'énergie",
+            "Une molécule minérale dépourvue de carbone comme l'eau ou le dioxygène",
+            "Un organite cellulaire spécialisé dans la capture de l'énergie lumineuse",
+            "Un gaz rejeté en fin de respiration qui ne contient plus aucune énergie"
+          ],
+          "correct": 0,
+          "solution": "Les molécules organiques comportent du carbone et sont susceptibles de fournir de l'énergie, comme le glucose (C₆H₁₂O₆)."
+        },
+        {
+          "text": "Quelle est la formule chimique du glucose, métabolite organique de référence du cours ?",
+          "type": "mcq",
+          "options": [
+            "C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>",
+            "CO<sub>2</sub>",
+            "H<sub>2</sub>O",
+            "C<sub>2</sub>H<sub>6</sub>O"
+          ],
+          "correct": 0,
+          "solution": "Le glucose a pour formule C₆H₁₂O₆ (6 atomes de carbone, 12 d'hydrogène, 6 d'oxygène)."
+        },
+        {
+          "text": "Comment se caractérise la dégradation d'une molécule organique lors de la respiration cellulaire ?",
+          "type": "mcq",
+          "options": [
+            "Elle est totale et produit de l'eau (H<sub>2</sub>O) et du dioxyde de carbone (CO<sub>2</sub>)",
+            "Elle est incomplète et produit une molécule riche en énergie comme l'alcool",
+            "Elle se déroule sans aucun réactif gazeux et sans libération d'énergie",
+            "Elle transforme le dioxyde de carbone et l'eau en glucose grâce à la lumière"
+          ],
+          "correct": 0,
+          "solution": "La respiration cellulaire dégrade totalement la molécule organique avec du O₂ pour former H₂O et CO₂, produits sans valeur énergétique."
+        },
+        {
+          "text": "Quel gaz est indispensable à la réaction chimique de la respiration cellulaire ?",
+          "type": "mcq",
+          "options": [
+            "Le dioxygène (O<sub>2</sub>)",
+            "Le dioxyde de carbone (CO<sub>2</sub>)",
+            "Le diazote (N<sub>2</sub>)",
+            "Le méthane (CH<sub>4</sub>)"
+          ],
+          "correct": 0,
+          "solution": "La respiration cellulaire nécessite une réaction chimique de la molécule organique avec le dioxygène (O₂)."
+        },
+        {
+          "text": "Dans quel organite spécialisé se déroule l'essentiel des réactions de la respiration cellulaire ?",
+          "type": "mcq",
+          "options": [
+            "La mitochondrie",
+            "Le chloroplaste",
+            "Le noyau",
+            "La vacuole"
+          ],
+          "correct": 0,
+          "solution": "L'essentiel des réactions du métabolisme de la respiration se déroule dans des organites spécialisés : les mitochondries."
+        },
+        {
+          "text": "Pourquoi la respiration cellulaire permet-elle de tirer le maximum d'énergie d'un métabolite organique ?",
+          "type": "mcq",
+          "options": [
+            "Parce que les produits finaux (H<sub>2</sub>O et CO<sub>2</sub>) n'ont plus aucune valeur énergétique",
+            "Parce qu'elle produit de l'alcool qui libère de l'énergie supplémentaire",
+            "Parce qu'elle n'utilise aucune enzyme et se fait instantanément dans le noyau",
+            "Parce qu'elle capte directement les rayons lumineux du soleil dans les crêtes"
+          ],
+          "correct": 0,
+          "solution": "Toute l'énergie chimique utilisable du métabolite organique est extraite puisque les déchets formés (H₂O et CO₂) sont minéraux et sans valeur énergétique."
+        },
+        {
+          "text": "Dans quel compartiment cellulaire se déroule une fermentation ?",
+          "type": "mcq",
+          "options": [
+            "Dans le cytoplasme, sans organite spécialisé",
+            "À l'intérieur des mitochondries uniquement",
+            "Dans les chloroplastes sous l'effet de la lumière",
+            "Dans l'enveloppe nucléaire autour des chromosomes"
+          ],
+          "correct": 0,
+          "solution": "Une fermentation se déroule dans le cytoplasme et ne nécessite donc pas d'organite spécialisé."
+        },
+        {
+          "text": "Quelle affirmation décrit exactement les produits et le bilan d'une fermentation ?",
+          "type": "mcq",
+          "options": [
+            "La dégradation est toujours incomplète et forme un produit contenant encore de l'énergie",
+            "La dégradation est toujours totale et ne forme que de l'eau et du dioxyde de carbone",
+            "La fermentation libère plus d'énergie par molécule de glucose que la respiration",
+            "La fermentation exige obligatoirement la présence de chloroplastes et de lumière"
+          ],
+          "correct": 0,
+          "solution": "Lors d'une fermentation, la dégradation du métabolite organique est toujours incomplète : le produit formé (ex. alcool) contient encore de l'énergie utilisable."
+        },
+        {
+          "text": "Quel exemple de produit issu d'une fermentation est cité dans le cours comme contenant encore de l'énergie utilisable ?",
+          "type": "mcq",
+          "options": [
+            "L'alcool (fermentation alcoolique)",
+            "Le dioxygène (O<sub>2</sub>)",
+            "L'eau pure (H<sub>2</sub>O)",
+            "Les sels minéraux"
+          ],
+          "correct": 0,
+          "solution": "L'alcool formé lors de la fermentation alcoolique est une molécule organique qui contient encore de l'énergie chimique utilisable."
+        },
+        {
+          "text": "Qu'en est-il du besoin en dioxygène (O<sub>2</sub>) lors des fermentations ?",
+          "type": "mcq",
+          "options": [
+            "Certaines fermentations ne nécessitent pas de réaction avec le dioxygène",
+            "Toutes les fermentations consomment davantage de dioxygène que la respiration",
+            "Aucune fermentation ne peut se produire dans une cellule vivante",
+            "Les fermentations produisent du dioxygène en dégradant du dioxyde de carbone"
+          ],
+          "correct": 0,
+          "solution": "Contrairement à la respiration cellulaire qui requiert du O₂, certaines fermentations ne nécessitent pas de réaction avec le dioxygène."
+        },
+        {
+          "text": "Le dioxyde de carbone (CO₂) et l'eau (H₂O) produits par la respiration cellulaire conservent une grande valeur énergétique pour la cellule.",
+          "type": "mcq",
+          "options": [
+            "Faux",
+            "Vrai"
+          ],
+          "correct": 0,
+          "solution": "Faux ! H₂O et CO₂ sont des produits minéraux sans aucune valeur énergétique utilisable par la cellule."
+        },
+        {
+          "text": "Une fermentation nécessite des organites spécialisés comparables aux mitochondries.",
+          "type": "mcq",
+          "options": [
+            "Faux",
+            "Vrai"
+          ],
+          "correct": 0,
+          "solution": "Faux ! Une fermentation se déroule dans le cytoplasme et ne nécessite pas d'organite spécialisé."
+        },
+        {
+          "text": "Quel organite cellulaire est le siège principal de la respiration cellulaire ? (au singulier)",
+          "type": "text",
+          "options": [],
+          "correct": 0,
+          "accepted": [
+            "mitochondrie",
+            "la mitochondrie"
+          ],
+          "solution": "La mitochondrie est l'organite spécialisé où se déroule l'essentiel des réactions de la respiration cellulaire."
+        }
+      ]
+    },
+    {
+      "category": "3. Hétérotrophie, autotrophie et photosynthèse",
+      "questions": [
+        {
+          "text": "En observant le schéma ci-dessous, comment qualifie-t-on la Cellule A qui doit prélever du glucose dans son milieu ?",
+          "type": "mcq",
+          "options": [
+            "Une cellule hétérotrophe",
+            "Une cellule autotrophe",
+            "Une cellule chlorophyllienne",
+            "Une cellule photosynthétique"
+          ],
+          "correct": 0,
+          "solution": "La Cellule A ne possède pas d'organite vert (chloroplaste) et doit trouver des molécules organiques (glucose) dans son milieu : elle est hétérotrophe.",
+          "image": "assets/images/svt/metabolisme-cellule-autotrophe-heterotrophe.svg"
+        },
+        {
+          "text": "Sur le schéma ci-dessous, quel organite correspond à l'« Organite 1 » présent dans les deux cellules (A et B) ?",
+          "type": "mcq",
+          "options": [
+            "Une mitochondrie (siège de la respiration)",
+            "Un chloroplaste (siège de la photosynthèse)",
+            "Un noyau (siège de l'information génétique)",
+            "Une vacuole (réserve d'eau et de sels minéraux)"
+          ],
+          "correct": 0,
+          "solution": "L'Organite 1 est une mitochondrie : les cellules chlorophylliennes (Cellule B) possèdent aussi des mitochondries et respirent, tout comme les cellules hétérotrophes (Cellule A).",
+          "image": "assets/images/svt/metabolisme-cellule-autotrophe-heterotrophe.svg"
+        },
+        {
+          "text": "Sur le schéma ci-dessous, quel organite correspond à l'« Organite 2 » présent uniquement dans la Cellule B ?",
+          "type": "mcq",
+          "options": [
+            "Un chloroplaste",
+            "Une mitochondrie",
+            "Un ribosome",
+            "Un chromosome"
+          ],
+          "correct": 0,
+          "solution": "L'Organite 2 est un chloroplaste : il capte l'énergie lumineuse pour synthétiser du glucose à partir de CO₂ et d'eau (photosynthèse).",
+          "image": "assets/images/svt/metabolisme-cellule-autotrophe-heterotrophe.svg"
+        },
+        {
+          "text": "Qu'est-ce qui caractérise une cellule hétérotrophe ?",
+          "type": "mcq",
+          "options": [
+            "Elle est non chlorophyllienne et doit trouver des molécules organiques dans son milieu",
+            "Elle fabrique son propre glucose uniquement à partir de CO<sub>2</sub>, d'eau et de lumière",
+            "Elle ne possède pas de mitochondries et ne réalise jamais la respiration cellulaire",
+            "Elle a des besoins nutritifs limités exclusivement à de simples molécules minérales"
+          ],
+          "correct": 0,
+          "solution": "Les cellules des organismes non chlorophylliens doivent obligatoirement trouver dans leur milieu les éléments nutritifs, notamment les molécules organiques : elles sont hétérotrophes."
+        },
+        {
+          "text": "À partir de quels éléments une cellule autotrophe réalise-t-elle la synthèse du glucose lors de la photosynthèse ?",
+          "type": "mcq",
+          "options": [
+            "Dioxyde de carbone (CO<sub>2</sub>), eau (H<sub>2</sub>O) et énergie lumineuse",
+            "Dioxygène (O<sub>2</sub>), alcool et énergie chimique des lipides",
+            "Amidon, glycogène et protéines prélevés dans le milieu extérieur",
+            "Uniquement du dioxygène (O<sub>2</sub>) et des sels minéraux dans l'obscurité"
+          ],
+          "correct": 0,
+          "solution": "Dans les chloroplastes, grâce à l'énergie lumineuse, les cellules chlorophylliennes synthétisent du glucose à partir de CO₂ et d'eau (H₂O)."
+        },
+        {
+          "text": "À quoi sont limités les besoins nutritifs d'une cellule végétale autotrophe ?",
+          "type": "mcq",
+          "options": [
+            "À de simples molécules minérales (eau, CO<sub>2</sub>, sels minéraux)",
+            "À des molécules organiques complexes comme le glucose ou les protéines",
+            "À des produits de fermentation comme l'alcool ou l'acide lactique",
+            "À la consommation d'autres cellules animales ou bactériennes"
+          ],
+          "correct": 0,
+          "solution": "Puisqu'elles produisent elles-mêmes leurs molécules organiques par photosynthèse, les cellules autotrophes ont des besoins nutritifs limités à de simples molécules minérales."
+        },
+        {
+          "text": "Une cellule végétale chlorophyllienne réalise-t-elle aussi la respiration cellulaire ?",
+          "type": "mcq",
+          "options": [
+            "Oui, car elle possède des mitochondries en plus de ses chloroplastes",
+            "Non, la photosynthèse remplace totalement la respiration chez les plantes",
+            "Oui, mais uniquement lorsqu'elle est plongée dans le noir pendant plusieurs mois",
+            "Non, les cellules végétales ne possèdent ni mitochondries ni cytoplasme"
+          ],
+          "correct": 0,
+          "solution": "Comme les cellules animales, les cellules chlorophylliennes possèdent des mitochondries et respirent en dégradant le glucose qu'elles ont synthétisé."
+        },
+        {
+          "text": "Les cellules chlorophylliennes possèdent des chloroplastes mais ne possèdent jamais de mitochondries.",
+          "type": "mcq",
+          "options": [
+            "Faux",
+            "Vrai"
+          ],
+          "correct": 0,
+          "solution": "Faux ! Les cellules chlorophylliennes possèdent à la fois des chloroplastes (pour la photosynthèse) et des mitochondries (pour la respiration)."
+        },
+        {
+          "text": "La photosynthèse permet de produire toutes les molécules organiques nécessaires à la vie des organismes autotrophes.",
+          "type": "mcq",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correct": 0,
+          "solution": "Vrai ! Le glucose produit par photosynthèse sert ensuite de matière première pour synthétiser les autres molécules organiques."
+        },
+        {
+          "text": "Comment qualifie-t-on une cellule (ou un organisme) capable de produire ses propres molécules organiques à partir de molécules minérales et de lumière ?",
+          "type": "text",
+          "options": [],
+          "correct": 0,
+          "accepted": [
+            "autotrophe",
+            "autotrophes",
+            "cellule autotrophe"
+          ],
+          "solution": "Une telle cellule est dite autotrophe."
+        },
+        {
+          "text": "Comment nomme-t-on l'organite végétal qui réalise la photosynthèse ? (au singulier)",
+          "type": "text",
+          "options": [],
+          "correct": 0,
+          "accepted": [
+            "chloroplaste",
+            "le chloroplaste"
+          ],
+          "solution": "Le chloroplaste est l'organite spécialisé de la photosynthèse chez les cellules chlorophylliennes."
+        }
+      ]
+    },
+    {
+      "category": "4. Voies métaboliques, enzymes et interdépendances",
+      "questions": [
+        {
+          "text": "D'après le schéma ci-dessous (Tyrosine → Mélanine), qu'est-ce qu'une « voie métabolique » ?",
+          "type": "mcq",
+          "options": [
+            "Une succession de réactions biochimiques qui s'enchaînent étape par étape",
+            "Une réaction unique et isolée qui détruit immédiatement toute la cellule",
+            "Un simple déplacement physique du noyau dans le cytoplasme",
+            "Un échange de gaz uniquement entre deux organites sans transformation chimique"
+          ],
+          "correct": 0,
+          "solution": "Une voie métabolique est une succession de réactions biochimiques qui s'enchaînent : le produit d'une réaction est transformé à son tour lors de la réaction suivante.",
+          "image": "assets/images/svt/metabolisme-voies-enzymes-glucose.svg"
+        },
+        {
+          "text": "Sur le schéma (Tyrosine → Mélanine), que représentent E<sub>1</sub>, E<sub>2</sub> et E<sub>3</sub> ?",
+          "type": "mcq",
+          "options": [
+            "Des enzymes, macromolécules qui catalysent chaque réaction chimique",
+            "Des molécules d'eau et de dioxyde de carbone rejetées en déchet",
+            "Des organites spécialisés comme les mitochondries et chloroplastes",
+            "Des glucides de réserve comme l'amidon ou le glycogène"
+          ],
+          "correct": 0,
+          "solution": "Chaque réaction d'une voie métabolique nécessite l'intervention d'une enzyme spécifique (E₁, E₂, E₃) qui catalyse la réaction.",
+          "image": "assets/images/svt/metabolisme-voies-enzymes-glucose.svg"
+        },
+        {
+          "text": "Que signifie le fait qu'une enzyme « catalyse » une réaction chimique ?",
+          "type": "mcq",
+          "options": [
+            "Elle permet à la réaction de s'accomplir rapidement dans les conditions de la cellule",
+            "Elle bloque définitivement la réaction pour économiser le glucose",
+            "Elle remplace les réactifs initiaux par de la lumière solaire",
+            "Elle détruit le gène responsable de la synthèse de la mélanine"
+          ],
+          "correct": 0,
+          "solution": "Catalyser une réaction signifie permettre qu'elle s'accomplisse rapidement et dans les conditions douces de température/pH qui sont celles de la cellule."
+        },
+        {
+          "text": "Pourquoi le métabolisme diffère-t-il selon les types de cellules et selon les organismes ?",
+          "type": "mcq",
+          "options": [
+            "Parce que les enzymes sont produites par l'expression des gènes, propre à chaque cellule",
+            "Parce que seules les cellules animales possèdent de l'ADN dans leur noyau",
+            "Parce que les enzymes proviennent directement de la lumière absorbée par la peau",
+            "Parce que les cellules d'un même organisme n'ont pas les mêmes gènes"
+          ],
+          "correct": 0,
+          "solution": "Les enzymes sont des produits de l'expression des gènes : le métabolisme dépend donc de l'équipement enzymatique spécialisé de chaque cellule."
+        },
+        {
+          "text": "Pourquoi qualifie-t-on le glucose de « plaque tournante » du métabolisme ?",
+          "type": "mcq",
+          "options": [
+            "Parce qu'il est impliqué dans plusieurs voies métaboliques et les interconnecte",
+            "Parce qu'il tourne mécaniquement autour du noyau dans le cytoplasme",
+            "Parce qu'il est le seul déchet minéral rejeté lors de la respiration",
+            "Parce qu'il empêche les réactions enzymatiques de se dérouler"
+          ],
+          "correct": 0,
+          "solution": "Certaines molécules comme le glucose interviennent dans de nombreuses voies (respiration, fermentation, stockage, synthèses) : ce sont des « plaques tournantes » interconnectant les voies."
+        },
+        {
+          "text": "Quelles macromolécules une plante peut-elle synthétiser à partir du glucose produit par photosynthèse ?",
+          "type": "mcq",
+          "options": [
+            "De l'amidon (stockage) et de la cellulose (constituant de la plante)",
+            "Du glycogène (stockage animal) et du dioxygène gazeux",
+            "Uniquement de l'eau et du dioxyde de carbone sans carbone",
+            "Des mitochondries complètes et des noyaux cellulaires"
+          ],
+          "correct": 0,
+          "solution": "Chez la plante, le glucose sert au stockage (amidon, acides gras) ou à la synthèse de constituants structuraux comme la cellulose."
+        },
+        {
+          "text": "Sous quelle forme glucidique les organismes hétérotrophes (comme les animaux) stockent-ils le glucose ?",
+          "type": "mcq",
+          "options": [
+            "Sous forme de glycogène (et d'acides gras)",
+            "Sous forme d'amidon et de cellulose",
+            "Sous forme de chlorophylle dans les muscles",
+            "Sous forme de dioxyde de carbone dissous"
+          ],
+          "correct": 0,
+          "solution": "Les hétérotrophes utilisent le glucose pour la respiration/fermentation ou le stockent sous forme de glycogène et d'acides gras."
+        },
+        {
+          "text": "Pourquoi dit-on que les métabolismes des plantes et des animaux sont complémentaires ?",
+          "type": "mcq",
+          "options": [
+            "La respiration des êtres vivants serait impossible sans la photosynthèse des plantes",
+            "Les plantes n'ont pas besoin de respirer et ne consomment jamais de glucose",
+            "Les animaux fournissent de l'énergie lumineuse aux chloroplastes des plantes",
+            "Il n'existe aucun échange de matière entre les différents êtres vivants"
+          ],
+          "correct": 0,
+          "solution": "La photosynthèse produit le glucose et le dioxygène indispensables à la respiration, et les êtres vivants échangent ainsi matière et énergie avec leur milieu et entre eux."
+        },
+        {
+          "text": "Les enzymes sont des macromolécules produites grâce à l'expression des gènes.",
+          "type": "mcq",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correct": 0,
+          "solution": "Vrai ! C'est pourquoi l'équipement enzymatique, et donc le métabolisme, dépend de l'expression génétique de la cellule."
+        },
+        {
+          "text": "L'amidon, le glycogène et la cellulose sont des macromolécules qui peuvent être synthétisées en utilisant le glucose comme matière première.",
+          "type": "mcq",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correct": 0,
+          "solution": "Vrai ! Le glucose est la matière première de ces polyosides (amidon et cellulose chez les plantes, glycogène chez les hétérotrophes), ainsi que d'autres lipides et protéines."
+        },
+        {
+          "text": "Comment appelle-t-on une macromolécule qui catalyse une réaction biochimique dans la cellule ? (au singulier)",
+          "type": "text",
+          "options": [],
+          "correct": 0,
+          "accepted": [
+            "enzyme",
+            "une enzyme",
+            "l'enzyme"
+          ],
+          "solution": "Une enzyme catalyse les réactions biochimiques d'une voie métabolique."
+        }
+      ]
+    },
+    {
+      "category": "5. Bilan & Questions à choix multiples (QCM multi-réponses)",
+      "notepad": true,
+      "questions": [
+        {
+          "text": "Parmi ces affirmations sur le métabolisme cellulaire, lesquelles sont EXACTES ?",
+          "type": "multi",
+          "options": [
+            "Il regroupe les synthèses et les dégradations de molécules",
+            "Il se déroule dans le cytoplasme et les organites",
+            "Il est totalement identique dans toutes les cellules d'un organisme",
+            "Il nécessite des enzymes issues de l'expression des gènes"
+          ],
+          "correct": [
+            0,
+            1,
+            3
+          ],
+          "solution": "Le métabolisme associe synthèses et dégradations dans le cytoplasme et les organites, grâce à des enzymes issues de l'expression des gènes (il diffère donc selon les cellules spécialisées)."
+        },
+        {
+          "text": "Quelles propositions caractérisent la respiration cellulaire ?",
+          "type": "multi",
+          "options": [
+            "Dégradation totale d'une molécule organique (ex. glucose)",
+            "Consommation de dioxygène (O<sub>2</sub>)",
+            "Production d'alcool contenant encore de l'énergie",
+            "Rôle central des mitochondries"
+          ],
+          "correct": [
+            0,
+            1,
+            3
+          ],
+          "solution": "La respiration cellulaire dégrade totalement le glucose avec du O₂ dans les mitochondries. La production d'alcool caractérise la fermentation alcoolique."
+        },
+        {
+          "text": "Quelles propositions caractérisent les fermentations ?",
+          "type": "multi",
+          "options": [
+            "Dégradation toujours incomplète du métabolite organique",
+            "Déroulement dans le cytoplasme sans organite spécialisé",
+            "Formation de produits sans aucune valeur énergétique",
+            "Certaines n'utilisent pas de dioxygène (O<sub>2</sub>)"
+          ],
+          "correct": [
+            0,
+            1,
+            3
+          ],
+          "solution": "Les fermentations ont lieu dans le cytoplasme, effectuent une dégradation incomplète (le produit garde de l'énergie) et certaines ne nécessitent pas de O₂."
+        },
+        {
+          "text": "Quels éléments sont indispensables à une cellule végétale chlorophyllienne pour réaliser la photosynthèse ?",
+          "type": "multi",
+          "options": [
+            "Des chloroplastes",
+            "Du dioxyde de carbone (CO<sub>2</sub>) et de l'eau (H<sub>2</sub>O)",
+            "De l'énergie lumineuse",
+            "Du glucose prélevé obligatoirement dans le sol"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "solution": "La photosynthèse a lieu dans les chloroplastes grâce à l'énergie lumineuse, à partir de CO₂ et d'eau (molécules minérales), pour fabriquer du glucose."
+        },
+        {
+          "text": "Parmi ces molécules, lesquelles peuvent être synthétisées à partir du glucose dans les cellules ?",
+          "type": "multi",
+          "options": [
+            "L'amidon et la cellulose (chez la plante)",
+            "Le glycogène (chez les hétérotrophes)",
+            "Les acides gras (lipides) et des protéines",
+            "Le dioxygène (O<sub>2</sub>) lors de la respiration"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "solution": "Le glucose sert de matière première pour synthétiser amidon, cellulose, glycogène, lipides (acides gras) et protéines. La respiration consomme du O₂, elle n'en produit pas."
+        },
+        {
+          "text": "En observant le schéma comparatif des cellules A et B, quelles affirmations sont vraies pour la Cellule B ?",
+          "type": "multi",
+          "options": [
+            "Elle possède à la fois des chloroplastes et des mitochondries",
+            "Ses besoins nutritifs se limitent à des molécules minérales",
+            "Elle est hétérotrophe et incapable de fabriquer du glucose",
+            "Elle réalise la photosynthèse et la respiration"
+          ],
+          "correct": [
+            0,
+            1,
+            3
+          ],
+          "solution": "La Cellule B est une cellule végétale autotrophe : elle possède chloroplastes et mitochondries, réalise photosynthèse et respiration, et n'a besoin que de minéraux.",
+          "image": "assets/images/svt/metabolisme-cellule-autotrophe-heterotrophe.svg"
+        },
+        {
+          "text": "Quels sont les produits finaux minéraux rejetés lors de la respiration cellulaire du glucose ?",
+          "type": "multi",
+          "options": [
+            "L'eau (H<sub>2</sub>O)",
+            "Le dioxyde de carbone (CO<sub>2</sub>)",
+            "Le dioxygène (O<sub>2</sub>)",
+            "L'alcool éthylique"
+          ],
+          "correct": [
+            0,
+            1
+          ],
+          "solution": "La respiration cellulaire rejette de l'eau (H₂O) et du dioxyde de carbone (CO₂), sans valeur énergétique."
+        }
+      ]
+    }
+  ]
+}

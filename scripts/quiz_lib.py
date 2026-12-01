@@ -149,18 +149,28 @@ def finalize(quiz):
             seen_texts.add(key)
 
             typ = q.get("type", "mcq")
-            if typ == "mcq":
+            if typ in ("mcq", "multi"):
                 opts = q.get("options")
                 if not isinstance(opts, list) or len(opts) < 2:
                     raise ValueError("%s.options < 2" % at)
                 if len(set(opts)) != len(opts):
                     raise ValueError("%s.options en doublon" % at)
                 corr = q.get("correct")
-                if not isinstance(corr, int) or isinstance(corr, bool):
+                if isinstance(corr, list):
+                    if not corr:
+                        raise ValueError("%s.correct liste vide" % at)
+                    if len(set(corr)) != len(corr):
+                        raise ValueError("%s.correct contient des doublons" % at)
+                    for idx in corr:
+                        if not isinstance(idx, int) or isinstance(idx, bool):
+                            raise ValueError("%s.correct doit contenir des entiers (reçu %r)" % (at, idx))
+                        if not (0 <= idx < len(opts)):
+                            raise ValueError("%s.correct=%d hors bornes" % (at, idx))
+                elif not isinstance(corr, int) or isinstance(corr, bool):
                     raise ValueError(
-                        "%s.correct doit être un ENTIER (reçu %r)" % (at, corr)
+                        "%s.correct doit être un ENTIER ou une liste d'entiers (reçu %r)" % (at, corr)
                     )
-                if not (0 <= corr < len(opts)):
+                elif not (0 <= corr < len(opts)):
                     raise ValueError("%s.correct hors bornes" % at)
             elif typ == "text":
                 acc = q.get("accepted")

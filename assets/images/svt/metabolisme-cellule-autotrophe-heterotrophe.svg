@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="metBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1329" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+  </defs>
+
+  <rect width="760" height="400" rx="16" fill="url(#metBg)" stroke="#334155" stroke-width="2" />
+
+  <!-- Titre neutre -->
+  <text x="380" y="34" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold">
+    Comparaison des échanges cellulaires de matière et d'énergie
+  </text>
+  <text x="380" y="54" text-anchor="middle" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12">
+    Observez les organites présents et les molécules entrantes/sortantes dans chaque cellule
+  </text>
+
+  <!-- Cellule A -->
+  <g transform="translate(30, 75)">
+    <rect width="335" height="295" rx="12" fill="#1e293b" stroke="#64748b" stroke-width="1.3" />
+    <text x="167" y="26" text-anchor="middle" fill="#facc15" font-family="system-ui, sans-serif" font-size="14" font-weight="bold">Cellule A</text>
+
+    <!-- Membrane et cytoplasme -->
+    <ellipse cx="167" cy="155" rx="95" ry="72" fill="#fef08a" fill-opacity="0.16" stroke="#eab308" stroke-width="2.5" />
+    <!-- Noyau -->
+    <circle cx="122" cy="132" r="22" fill="#eab308" fill-opacity="0.35" stroke="#ca8a04" stroke-width="1.5" />
+    <text x="122" y="136" text-anchor="middle" fill="#fef08a" font-family="system-ui, sans-serif" font-size="10">Noyau</text>
+
+    <!-- Organite rouge (1) -->
+    <g transform="translate(175, 145) rotate(-18)">
+      <ellipse cx="28" cy="16" rx="28" ry="15" fill="#dc2626" stroke="#fca5a5" stroke-width="1.5" />
+      <path d="M 8,16 Q 15,8 22,16 Q 29,24 36,16 Q 43,8 48,16" fill="none" stroke="#fecaca" stroke-width="1.5" />
+    </g>
+    <text x="208" y="190" text-anchor="middle" fill="#fca5a5" font-family="system-ui, sans-serif" font-size="10" font-weight="bold">Organite 1</text>
+
+    <!-- Flux entrants -->
+    <path d="M 30,130 L 82,145" stroke="#4ade80" stroke-width="2.5" />
+    <polygon points="82,145 73,140 76,149" fill="#4ade80" />
+    <text x="20" y="118" fill="#86efac" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">Glucose (C₆H₁₂O₆)</text>
+
+    <path d="M 275,215 L 228,175" stroke="#38bdf8" stroke-width="2.5" />
+    <polygon points="228,175 232,184 238,177" fill="#38bdf8" />
+    <text x="282" y="226" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">O₂</text>
+
+    <!-- Flux sortants -->
+    <path d="M 210,135 L 245,88" stroke="#f87171" stroke-width="2.5" />
+    <polygon points="245,88 237,92 244,97" fill="#f87171" />
+    <text x="260" y="84" fill="#fca5a5" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">CO₂ + H₂O</text>
+
+    <!-- Energie -->
+    <rect x="75" y="246" width="185" height="30" rx="8" fill="#0f172a" stroke="#f59e0b" stroke-width="1" />
+    <text x="167" y="265" text-anchor="middle" fill="#facc15" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">⚡ Libération d'énergie</text>
+  </g>
+
+  <!-- Cellule B -->
+  <g transform="translate(395, 75)">
+    <rect width="335" height="295" rx="12" fill="#1e293b" stroke="#64748b" stroke-width="1.3" />
+    <text x="167" y="26" text-anchor="middle" fill="#4ade80" font-family="system-ui, sans-serif" font-size="14" font-weight="bold">Cellule B</text>
+
+    <!-- Paroi végétale polygonale -->
+    <polygon points="80,82 254,82 285,155 254,228 80,228 49,155" fill="#22c55e" fill-opacity="0.12" stroke="#4ade80" stroke-width="2.5" />
+
+    <!-- Noyau -->
+    <circle cx="167" cy="108" r="18" fill="#eab308" fill-opacity="0.35" stroke="#ca8a04" stroke-width="1.5" />
+    <text x="167" y="112" text-anchor="middle" fill="#fef08a" font-family="system-ui, sans-serif" font-size="10">Noyau</text>
+
+    <!-- Organite vert (2) -->
+    <g transform="translate(82, 142)">
+      <ellipse cx="32" cy="18" rx="32" ry="17" fill="#16a34a" stroke="#86efac" stroke-width="1.5" />
+      <line x1="16" y1="12" x2="26" y2="12" stroke="#bbf7d0" stroke-width="2" />
+      <line x1="16" y1="18" x2="26" y2="18" stroke="#bbf7d0" stroke-width="2" />
+      <line x1="36" y1="14" x2="46" y2="14" stroke="#bbf7d0" stroke-width="2" />
+      <line x1="36" y1="20" x2="46" y2="20" stroke="#bbf7d0" stroke-width="2" />
+    </g>
+    <text x="114" y="194" text-anchor="middle" fill="#86efac" font-family="system-ui, sans-serif" font-size="10" font-weight="bold">Organite 2</text>
+
+    <!-- Organite rouge (1) -->
+    <g transform="translate(198, 145) rotate(-18)">
+      <ellipse cx="26" cy="15" rx="26" ry="14" fill="#dc2626" stroke="#fca5a5" stroke-width="1.5" />
+      <path d="M 8,15 Q 14,8 20,15 Q 26,22 32,15 Q 38,8 44,15" fill="none" stroke="#fecaca" stroke-width="1.5" />
+    </g>
+    <text x="228" y="190" text-anchor="middle" fill="#fca5a5" font-family="system-ui, sans-serif" font-size="10" font-weight="bold">Organite 1</text>
+
+    <!-- Lumière -->
+    <path d="M 18,125 L 78,150" stroke="#facc15" stroke-width="2.5" stroke-dasharray="4,2" />
+    <polygon points="78,150 69,143 72,152" fill="#facc15" />
+    <text x="14" y="114" fill="#fde047" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">☀️ Lumière</text>
+
+    <!-- CO2 + H2O entrants -->
+    <path d="M 35,232 L 88,180" stroke="#38bdf8" stroke-width="2.5" />
+    <polygon points="88,180 79,183 85,189" fill="#38bdf8" />
+    <text x="16" y="246" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">CO₂ + H₂O</text>
+
+    <!-- Flèche interne glucose vers Organite 1 -->
+    <path d="M 148,160 L 195,160" stroke="#86efac" stroke-width="2" />
+    <polygon points="195,160 187,156 187,164" fill="#86efac" />
+    <text x="171" y="150" text-anchor="middle" fill="#bbf7d0" font-family="system-ui, sans-serif" font-size="9" font-weight="bold">Glucose</text>
+
+    <!-- Bas -->
+    <rect x="65" y="252" width="205" height="30" rx="8" fill="#0f172a" stroke="#4ade80" stroke-width="1" />
+    <text x="167" y="271" text-anchor="middle" fill="#86efac" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">Besoins nutritifs : minéraux seuls</text>
+  </g>
+</svg>

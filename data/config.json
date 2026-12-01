@@ -471,6 +471,25 @@
         "etymologie"
       ],
       "added": "2026-11-21"
+    },
+    {
+      "id": "svt-metabolisme-des-cellules",
+      "title": "Le métabolisme des cellules (Chapitre 3)",
+      "subject": "svt",
+      "file": "data/svt/metabolisme-des-cellules.json",
+      "questionsCount": 52,
+      "description": "Unité fonctionnelle, métabolisme énergétique (respiration vs fermentations), autotrophie et hétérotrophie, voies métaboliques, enzymes, glucose « plaque tournante » et complémentarités (52 questions, SVT Seconde).",
+      "tags": [
+        "svt",
+        "metabolisme",
+        "respiration",
+        "fermentation",
+        "photosynthese",
+        "autotrophie",
+        "heterotrophie",
+        "enzymes"
+      ],
+      "added": "2026-12-01"
     }
   ],
   "tools": [
