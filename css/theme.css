@@ -358,7 +358,8 @@ img.papicon {
 
 .btn .papicon,
 .bouton-lien .papicon,
-.label-button .papicon {
+.label-button .papicon,
+.menu-title .papicon {
   margin-right: 0.35rem;
   vertical-align: -0.18em;
 }

@@ -729,7 +729,8 @@
           cfg.subjects.forEach(function (sub) {
             var opt = document.createElement("option");
             opt.value = sub.id;
-            opt.textContent = (sub.icon ? sub.icon + " " : "") + sub.name;
+            var iconPrefix = (sub.icon && !/\.svg$/i.test(sub.icon)) ? sub.icon + " " : "";
+            opt.textContent = iconPrefix + sub.name;
             sel.appendChild(opt);
           });
           if (current) sel.value = current;

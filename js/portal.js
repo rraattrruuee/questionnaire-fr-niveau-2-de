@@ -134,6 +134,24 @@
     return Date.now() - t <= NEW_BADGE_DAYS * 24 * 60 * 60 * 1000;
   }
 
+  function appendIconAndText(el, icon, text) {
+    el.textContent = "";
+    if (icon) {
+      if (typeof icon === "string" && icon.endsWith(".svg")) {
+        const img = document.createElement("img");
+        img.src = icon;
+        img.className = "papicon";
+        img.alt = "";
+        el.appendChild(img);
+        el.appendChild(document.createTextNode(" " + text));
+        return;
+      }
+      el.textContent = icon + " " + text;
+      return;
+    }
+    el.textContent = text;
+  }
+
   function buildQuizRow(quiz, subject, forceBadge) {
     const wrapper = document.createElement("div");
     wrapper.className = "quiz-wrapper";
@@ -157,7 +175,7 @@
 
     const label = document.createElement("span");
     label.className = "bouton-lien-label";
-    label.textContent = (subject ? subject.icon + " " : "") + quiz.title;
+    appendIconAndText(label, subject ? subject.icon : "", quiz.title);
     link.appendChild(label);
 
     if (forceBadge || isNew(quiz)) {
@@ -233,7 +251,7 @@
       link.target = "_blank";
       link.rel = "noopener";
       link.className = "bouton-lien";
-      link.textContent = (item.icon ? item.icon + " " : "") + item.title;
+      appendIconAndText(link, item.icon, item.title);
 
       link.addEventListener("click", function () {
         if (window.__analytics) {
@@ -359,7 +377,7 @@
 
       const title = document.createElement("h2");
       title.className = "menu-title";
-      title.textContent = subject.icon + " " + subject.name;
+      appendIconAndText(title, subject.icon, subject.name);
       section.appendChild(title);
 
       const quizList = quizzes.filter((q) => q.subject === subject.id);
@@ -405,7 +423,7 @@
       const btn = document.createElement("button");
       btn.className = "label-button";
       btn.dataset.target = subject.id;
-      btn.textContent = subject.icon + " " + subject.name;
+      appendIconAndText(btn, subject.icon, subject.name);
       labelsContainer.appendChild(btn);
     });
 
