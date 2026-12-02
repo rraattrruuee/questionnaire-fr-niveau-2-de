@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /.agents/
+Disallow: /.opencode/
+Disallow: /scripts/
+
+Sitemap: https://rraattrruuee.github.io/questionnaire-fr-niveau-2-de/sitemap.xml

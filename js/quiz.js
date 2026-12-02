@@ -487,9 +487,30 @@
     }
   }
 
+  function updateQuizSeoMeta(quiz, subject) {
+    if (!quiz || window.__EMBED_QUIZ__) return;
+    var fullTitle = (quiz.title || "Questionnaire") + (subject ? " — " + subject : "") + " | Questionnaires 2nde";
+    document.title = fullTitle;
+    var desc = (quiz._data && quiz._data.description) || quiz.description || "";
+    if (desc) {
+      var metaDesc = document.querySelector('meta[name="description"]');
+      if (metaDesc) metaDesc.setAttribute("content", desc);
+      var ogDesc = document.querySelector('meta[property="og:description"]');
+      if (ogDesc) ogDesc.setAttribute("content", desc);
+    }
+    var ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) ogTitle.setAttribute("content", fullTitle);
+    var qId = getQuizIdFromURL();
+    var canonical = document.getElementById("canonical-link");
+    if (canonical && qId) {
+      canonical.setAttribute("href", "https://rraattrruuee.github.io/questionnaire-fr-niveau-2-de/quiz.html?id=" + encodeURIComponent(qId));
+    }
+  }
+
   function startQuiz(quiz, subject) {
     currentQuiz = quiz;
     subjectName = subject || "";
+    updateQuizSeoMeta(quiz, subjectName);
     applyQuizCss(quiz._data);
     categories = normalizeQuiz(quiz._data, quiz.title || "Questions");
 

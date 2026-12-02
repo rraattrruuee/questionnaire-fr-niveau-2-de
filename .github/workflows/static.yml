@@ -57,15 +57,15 @@ jobs:
           bash scripts/generate-sw.sh
           rm -f service-worker.js.tmp
 
-      - name: Commit updated service-worker.js
+      - name: Commit updated service-worker.js and sitemap.xml
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add service-worker.js
+          git add service-worker.js sitemap.xml
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else
-            git commit -m "chore: update service-worker.js assets and cache version [skip ci]"
+            git commit -m "chore: update service-worker.js and sitemap.xml [skip ci]"
             git push
           fi
 

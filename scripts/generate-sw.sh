@@ -14,6 +14,11 @@ if [ "${SKIP_VALIDATE:-0}" != "1" ]; then
     node scripts/validate-quizzes.js
 fi
 
+# 0b. Générer sitemap.xml à partir de data/config.json
+if [ -f "scripts/generate-sitemap.js" ]; then
+    node scripts/generate-sitemap.js
+fi
+
 # 1. Find all relevant files, exclude scripts/capture/.git, URL-encode filenames
 FILES=$(find . -maxdepth 4 -type f \( -name "*.html" -o -name "*.css" -o -name "*.js" -o -name "*.svg" -o -name "*.png" -o -name "*.jpg" -o -name "*.jpeg" -o -name "*.webp" -o -name "*.gif" -o -name "*.ico" -o -name "*.woff" -o -name "*.woff2" -o -name "*.json" -o -name "creer-questionnaire.md" \) \
     ! -path "./.*" \
