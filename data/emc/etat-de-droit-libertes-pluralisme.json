@@ -1,0 +1,605 @@
+{
+  "subject": "emc",
+  "title": "Axe 1 — L'État de droit, droits, libertés et pluralisme",
+  "description": "État de droit, hiérarchie des normes, bloc de constitutionnalité, QPC, laïcité, pluralisme démocratique, ordre public, proportionnalité, repères chronologiques et glossaire (EMC Seconde).",
+  "categories": [
+    {
+      "category": "1. L'État de droit, la hiérarchie des normes et les juges",
+      "questions": [
+        {
+          "text": "Quelle définition correspond exactement à la notion d'« État de droit » ?",
+          "type": "mcq",
+          "options": [
+            "Un État dans lequel les pouvoirs publics sont eux-mêmes soumis au droit, sous le contrôle de juges indépendants",
+            "Un État dans lequel le gouvernement peut modifier la Constitution par simple arrêté municipal",
+            "Un État dans lequel seuls les citoyens sont soumis aux lois, tandis que l'administration en est dispensée",
+            "Un État dans lequel une seule institution concentre les pouvoirs législatif, exécutif et judiciaire"
+          ],
+          "correct": 0,
+          "solution": "Dans un État de droit, les pouvoirs publics doivent respecter le droit (notamment les droits fondamentaux) sous le contrôle de juges indépendants."
+        },
+        {
+          "text": "De quelle triple évolution l'État de droit en France est-il le fruit ?",
+          "type": "mcq",
+          "options": [
+            "Sécularisation de la politique, affirmation des droits fondamentaux et hiérarchie des normes contrôlée par des juges",
+            "Suppression des tribunaux administratifs, fusion des cultes et abolition des règlements locaux",
+            "Centralisation des trois pouvoirs, interdiction des partis politiques et suppression du Préambule",
+            "Multiplication des décrets secrets, priorité aux arrêtés municipaux et disparition des traités"
+          ],
+          "correct": 0,
+          "solution": "Le cours souligne cette triple évolution : sécularisation (loi de 1905), droits fondamentaux (1789, 1946, 2004) et hiérarchie des normes contrôlée par des juges."
+        },
+        {
+          "text": "Sur le schéma ci-dessous, quelle norme juridique occupe le « Niveau 1 » tout au sommet de la pyramide des normes en France ?",
+          "type": "mcq",
+          "options": [
+            "La Constitution (et le bloc de constitutionnalité)",
+            "Les arrêtés municipaux et préfectoraux",
+            "Les lois ordinaires votées par le Parlement",
+            "Les décrets pris par le pouvoir exécutif"
+          ],
+          "correct": 0,
+          "solution": "La Constitution est la norme la plus élevée du droit français ; toutes les autres normes (traités, lois, règlements) lui sont subordonnées.",
+          "image": "assets/images/emc/etat-de-droit-hierarchie-normes.svg"
+        },
+        {
+          "text": "D'après le schéma et le principe de la séparation des pouvoirs, pourquoi les trois pouvoirs (législatif, exécutif, judiciaire) sont-ils confiés à des organes distincts ?",
+          "type": "mcq",
+          "options": [
+            "Afin d'éviter l'arbitraire et de garantir le contrôle mutuel des pouvoirs",
+            "Afin d'empêcher les citoyens de saisir un juge administratif ou constitutionnel",
+            "Afin de permettre au pouvoir exécutif de voter seul toutes les lois constitutionnelles",
+            "Afin de supprimer la hiérarchie des normes entre les lois et les règlements"
+          ],
+          "correct": 0,
+          "solution": "La séparation des pouvoirs répartit les pouvoirs législatif, exécutif et judiciaire entre des organes distincts pour éviter l'arbitraire.",
+          "image": "assets/images/emc/etat-de-droit-hierarchie-normes.svg"
+        },
+        {
+          "text": "Quels textes composent précisément le « bloc de constitutionnalité » en France ?",
+          "type": "mcq",
+          "options": [
+            "La Constitution de 1958, la DDHC de 1789, le Préambule de 1946 et la Charte de l'environnement de 2004",
+            "La loi de séparation de 1905, les arrêtés municipaux, le Code civil et les traités européens",
+            "Les décrets du gouvernement, les lois ordinaires, les règlements préfectoraux et le Code pénal",
+            "Uniquement le texte de la Constitution de 1958 sans aucun renvoi à d'autres textes historiques"
+          ],
+          "correct": 0,
+          "solution": "Le Préambule de la Constitution de 1958 renvoie à la DDHC de 1789, au Préambule de 1946 et à la Charte de l'environnement de 2004."
+        },
+        {
+          "text": "Quelle institution est chargée de vérifier que les lois respectent la Constitution ?",
+          "type": "mcq",
+          "options": [
+            "Le Conseil constitutionnel",
+            "Le tribunal administratif municipal",
+            "La préfecture de département",
+            "Le Parlement européen"
+          ],
+          "correct": 0,
+          "solution": "Le Conseil constitutionnel contrôle la conformité des lois à la Constitution avant leur promulgation ou après leur entrée en vigueur (via une QPC)."
+        },
+        {
+          "text": "Qu'est-ce que la QPC (Question prioritaire de constitutionnalité), entrée en vigueur en 2010 ?",
+          "type": "mcq",
+          "options": [
+            "Le droit pour tout justiciable partie à un procès de contester une loi en vigueur jugée contraire aux droits et libertés constitutionnels",
+            "L'obligation pour le maire de consulter le Conseil d'État avant de prendre un arrêté municipal",
+            "La possibilité pour le pouvoir exécutif d'annuler une décision du Conseil constitutionnel",
+            "Un examen réservé aux magistrats pour valider les traités internationaux de l'Union européenne"
+          ],
+          "correct": 0,
+          "solution": "Depuis 2010, tout justiciable peut soutenir lors d'un procès qu'une loi en vigueur porte atteinte aux droits et libertés garantis par la Constitution."
+        },
+        {
+          "text": "Quelle juridiction est compétente pour trancher un litige entre un citoyen et l'administration (par exemple contre un arrêté municipal) ?",
+          "type": "mcq",
+          "options": [
+            "Le juge administratif (tribunaux administratifs, cours administratives d'appel, Conseil d'État)",
+            "Le Conseil constitutionnel saisi directement par lettre simple sans procès préalable",
+            "Le pouvoir législatif réuni en commission parlementaire extraordinaire",
+            "Le préfet du département en tant que représentant du pouvoir exécutif"
+          ],
+          "correct": 0,
+          "solution": "Le juge administratif tranche les litiges entre les personnes et l'administration (ex. recours contre un arrêté municipal)."
+        },
+        {
+          "text": "Dans la hiérarchie des normes, à quel niveau se situent les règlements (décrets, arrêtés d'un ministre, d'un préfet ou d'un maire) ?",
+          "type": "mcq",
+          "options": [
+            "En dessous de la loi, qu'ils doivent obligatoirement respecter",
+            "Au-dessus de la Constitution et des traités internationaux",
+            "À égalité avec le bloc de constitutionnalité de 1958",
+            "En dehors de toute hiérarchie des normes et sans contrôle du juge"
+          ],
+          "correct": 0,
+          "solution": "Un règlement est une règle générale prise par le pouvoir exécutif ou une autorité administrative ; il doit respecter la loi et les normes supérieures."
+        },
+        {
+          "text": "Le Conseil constitutionnel ne peut contrôler une loi qu'avant sa promulgation, jamais après son entrée en vigueur.",
+          "type": "mcq",
+          "options": [
+            "Faux",
+            "Vrai"
+          ],
+          "correct": 0,
+          "solution": "Faux ! Depuis l'entrée en vigueur de la QPC en 2010, le Conseil constitutionnel peut aussi contrôler une loi déjà en vigueur."
+        },
+        {
+          "text": "Donnez le sigle en 3 lettres du mécanisme créé en 2008 et entré en vigueur en 2010 permettant à un justiciable de contester la constitutionnalité d'une loi.",
+          "type": "text",
+          "options": [],
+          "correct": 0,
+          "accepted": [
+            "QPC",
+            "qpc",
+            "la QPC"
+          ],
+          "solution": "La Question prioritaire de constitutionnalité (QPC)."
+        }
+      ]
+    },
+    {
+      "category": "2. La laïcité, la liberté de conscience et le pluralisme",
+      "questions": [
+        {
+          "text": "Que signifie la « sécularisation » de la vie politique ?",
+          "type": "mcq",
+          "options": [
+            "Le processus par lequel la religion cesse d'encadrer la vie politique et sociale",
+            "L'obligation pour tous les citoyens de pratiquer une religion officielle d'État",
+            "Le financement public des lieux de culte par les collectivités territoriales",
+            "L'interdiction totale pour les citoyens d'exprimer une croyance dans l'espace privé"
+          ],
+          "correct": 0,
+          "solution": "La sécularisation désigne le processus historique par lequel la religion cesse d'encadrer la vie politique et sociale (notamment avec la loi de 1905)."
+        },
+        {
+          "text": "Que dispose la loi de 1905 sur la séparation des Églises et de l'État vis-à-vis des cultes ?",
+          "type": "mcq",
+          "options": [
+            "La République ne reconnaît, ne salarie ni ne subventionne aucun culte",
+            "La République reconnaît quatre cultes officiels mais interdit tous les autres",
+            "La République salarie les ministres du culte tout en leur interdisant de voter",
+            "La République impose une religion civique unique dans les services publics"
+          ],
+          "correct": 0,
+          "solution": "La laïcité sépare l'État et les cultes : la République ne reconnaît, ne salarie ni ne subventionne aucun culte."
+        },
+        {
+          "text": "À qui s'impose l'obligation de neutralité religieuse et politique selon le principe de laïcité ?",
+          "type": "mcq",
+          "options": [
+            "À l'État et à ses agents dans l'exercice de leurs fonctions (pas aux usagers, sauf loi spécifique)",
+            "Uniquement aux usagers des services publics, tandis que les agents en sont dispensés",
+            "À l'ensemble des citoyens même dans leur vie privée et associative",
+            "Uniquement aux membres du Conseil constitutionnel lors des élections"
+          ],
+          "correct": 0,
+          "solution": "La laïcité impose la neutralité à l'État et à ses agents, mais pas aux usagers, sauf lorsqu'une loi le prévoit (comme pour les élèves des établissements publics depuis 2004)."
+        },
+        {
+          "text": "Quelle exception législative importante encadre la neutralité des usagers dans le service public d'éducation ?",
+          "type": "mcq",
+          "options": [
+            "La loi de 2004 encadrant le port de signes religieux ostensibles pour les élèves des établissements publics",
+            "La loi de 1905 interdisant aux parents d'élèves d'entrer dans les mairies",
+            "La Charte de l'environnement de 2004 interdisant les opinions politiques au lycée",
+            "L'article 2 du traité européen supprimant la liberté de conscience à l'école"
+          ],
+          "correct": 0,
+          "solution": "Les usagers ne sont pas soumis à la neutralité, sauf lorsqu'une loi le prévoit : c'est le cas des élèves des établissements publics depuis la loi de 2004."
+        },
+        {
+          "text": "Quelle définition correspond exactement à la « liberté de conscience » ?",
+          "type": "mcq",
+          "options": [
+            "La liberté de croire, de ne pas croire ou de changer de religion, et de penser librement",
+            "L'obligation pour un agent public d'afficher sa religion sur son lieu de travail",
+            "Le droit exclusif réservé aux partis politiques majoritaires de s'exprimer dans les médias",
+            "L'interdiction de critiquer une loi votée par le Parlement devant un tribunal"
+          ],
+          "correct": 0,
+          "solution": "La laïcité garantit la liberté de conscience : liberté de croire, de ne pas croire, de changer de religion et de penser librement."
+        },
+        {
+          "text": "Que garantit la Constitution concernant le pluralisme démocratique et les partis politiques ?",
+          "type": "mcq",
+          "options": [
+            "Le pluralisme des opinions et la libre activité des partis politiques, à condition qu'ils respectent la démocratie",
+            "L'existence de deux partis politiques officiels uniquement, désignés par le gouvernement",
+            "La libre activité des partis politiques même s'ils rejettent les principes démocratiques",
+            "L'interdiction de créer de nouveaux partis politiques entre deux élections présidentielles"
+          ],
+          "correct": 0,
+          "solution": "La Constitution garantit le pluralisme des croyances, des opinions et la libre activité des partis politiques, qui doivent respecter la démocratie."
+        },
+        {
+          "text": "Quel article de la Constitution de 1958 affirme que la France est une « République […] laïque » ?",
+          "type": "mcq",
+          "options": [
+            "L'article 1er",
+            "L'article 49",
+            "L'article 16",
+            "L'article 89"
+          ],
+          "correct": 0,
+          "solution": "L'article 1er de la Constitution de la Ve République (1958) proclame que la France est une « République indivisible, laïque, démocratique et sociale »."
+        },
+        {
+          "text": "La laïcité interdit aux citoyens d'exprimer leur foi ou de pratiquer une religion en dehors des services publics.",
+          "type": "mcq",
+          "options": [
+            "Faux",
+            "Vrai"
+          ],
+          "correct": 0,
+          "solution": "Faux ! La laïcité garantit au contraire la liberté de conscience et le pluralisme des croyances ; seule la sphère de l'État et de ses agents est soumise à la neutralité."
+        },
+        {
+          "text": "Dans un État laïque, le pluralisme désigne uniquement la diversité des religions et ne concerne pas les opinions politiques.",
+          "type": "mcq",
+          "options": [
+            "Faux",
+            "Vrai"
+          ],
+          "correct": 0,
+          "solution": "Faux ! Le pluralisme recouvre la coexistence libre de plusieurs opinions, croyances ET partis politiques."
+        },
+        {
+          "text": "Quel principe sépare l'État et les religions, garantit la liberté de conscience et impose la neutralité à l'État et à ses agents ?",
+          "type": "text",
+          "options": [],
+          "correct": 0,
+          "accepted": [
+            "laïcité",
+            "la laïcité",
+            "laicite",
+            "la laicite"
+          ],
+          "solution": "Il s'agit du principe de laïcité."
+        }
+      ]
+    },
+    {
+      "category": "3. Évolution des droits, Union européenne et limites aux libertés",
+      "questions": [
+        {
+          "text": "Comment l'État de droit permet-il la création de nouveaux droits et de nouvelles libertés au fil du temps ?",
+          "type": "mcq",
+          "options": [
+            "Par l'évolution de la loi et de la Constitution (ex. : mariage pour tous en 2013, IVG dans la Constitution en 2024)",
+            "En interdisant toute révision de la Constitution de 1958 et des lois votées au XIXe siècle",
+            "Par des décisions prises unilatéralement par les tribunaux administratifs sans vote",
+            "En supprimant la Déclaration des droits de l'homme et du citoyen de 1789"
+          ],
+          "correct": 0,
+          "solution": "L'État de droit permet l'évolution du droit : création de nouveaux droits (mariage ouvert aux couples de même sexe en 2013) et libertés (IVG inscrite dans la Constitution en 2024)."
+        },
+        {
+          "text": "Quel texte européen fait explicitement de l'État de droit l'une des valeurs fondatrices de l'Union européenne ?",
+          "type": "mcq",
+          "options": [
+            "L'article 2 du traité sur l'Union européenne",
+            "La Charte de l'environnement de 2004",
+            "La loi de séparation des Églises et de l'État de 1905",
+            "Le Préambule de la Constitution de 1946"
+          ],
+          "correct": 0,
+          "solution": "L'État de droit est promu par les nations démocratiques et par l'Union européenne, qui en fait une valeur fondatrice (article 2 du traité sur l'UE)."
+        },
+        {
+          "text": "Quelles sont les trois composantes classiques de l'« ordre public » que les autorités peuvent protéger en limitant certaines libertés ?",
+          "type": "mcq",
+          "options": [
+            "La sécurité, la tranquillité et la salubrité publiques",
+            "La croissance économique, l'inflation et le commerce extérieur",
+            "La laïcité, l'écologie et la souveraineté monétaire",
+            "L'éducation, la culture et la recherche scientifique"
+          ],
+          "correct": 0,
+          "solution": "L'ordre public désigne les conditions minimales de la vie en société : sécurité, tranquillité et salubrité publiques."
+        },
+        {
+          "text": "À quelles conditions strictes une autorité publique peut-elle restreindre ou priver une personne de liberté dans un État de droit ?",
+          "type": "mcq",
+          "options": [
+            "La mesure doit être prévue par le droit, nécessaire, adaptée et proportionnée, sous le contrôle d'un juge",
+            "La mesure peut être décidée librement par le maire sans base légale ni contrôle d'un juge",
+            "La mesure doit être votée par référendum local même s'il y a urgence absolue",
+            "La mesure ne peut jamais être contestée devant le Conseil d'État ou un tribunal"
+          ],
+          "correct": 0,
+          "solution": "L'État de droit n'exclut pas les limites aux libertés (ex. ordre public), mais elles doivent être prévues par le droit, nécessaires et proportionnées, et contrôlables par un juge."
+        },
+        {
+          "text": "Que signifie le principe de « proportionnalité » lorsqu'une mesure restreint une liberté ?",
+          "type": "mcq",
+          "options": [
+            "La mesure doit être adaptée, nécessaire et ne pas aller au-delà de ce qu'exige la protection de l'ordre public",
+            "La mesure doit s'appliquer de manière identique à tous les pays de l'Union européenne",
+            "La mesure doit être d'autant plus sévère que la peine prévue par le Code pénal est faible",
+            "La mesure doit être accompagnée d'une amende proportionnelle aux revenus de la commune"
+          ],
+          "correct": 0,
+          "solution": "Une restriction de liberté ne doit jamais être excessive par rapport à l'objectif de protection de l'ordre public (ex. contrôles du Conseil d'État en 2016)."
+        },
+        {
+          "text": "Quel exemple du cours illustre l'encadrement juridique d'une privation temporaire de liberté dans l'État de droit ?",
+          "type": "mcq",
+          "options": [
+            "La garde à vue encadrée par la loi depuis 2011",
+            "L'interdiction définitive de la presse écrite en 1958",
+            "La suppression de l'appel devant les juridictions administratives",
+            "La nomination des juges par arrêté municipal"
+          ],
+          "correct": 0,
+          "solution": "Le cours cite la garde à vue encadrée depuis 2011 et le contrôle des arrêtés par le Conseil d'État en 2016 comme illustrations du contrôle des limites aux libertés."
+        },
+        {
+          "text": "Dans un État de droit, il est strictement impossible de restreindre une liberté ou de priver quelqu'un de liberté, même pour protéger l'ordre public.",
+          "type": "mcq",
+          "options": [
+            "Faux",
+            "Vrai"
+          ],
+          "correct": 0,
+          "solution": "Faux ! L'État de droit n'exclut ni la restriction des libertés ni la privation de liberté, mais ces mesures doivent être prévues par le droit, nécessaires, proportionnées et contrôlées par un juge."
+        },
+        {
+          "text": "La liberté de recourir à l'interruption volontaire de grossesse (IVG) a été inscrite dans la Constitution française en 2024.",
+          "type": "mcq",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correct": 0,
+          "solution": "Vrai ! C'est l'un des repères majeurs du cours illustrant l'évolution possible du droit constitutionnel."
+        },
+        {
+          "text": "En quelle année le mariage a-t-il été ouvert aux couples de même sexe en France ?",
+          "type": "text",
+          "options": [],
+          "correct": 0,
+          "accepted": [
+            "2013"
+          ],
+          "solution": "En 2013."
+        }
+      ]
+    },
+    {
+      "category": "4. Glossaire et repères chronologiques",
+      "questions": [
+        {
+          "text": "Quel texte fondateur proclame dès 1789 les libertés et droits fondamentaux en France ?",
+          "type": "mcq",
+          "options": [
+            "La Déclaration des droits de l'homme et du citoyen (DDHC)",
+            "La Charte de l'environnement",
+            "La loi de séparation des Églises et de l'État",
+            "Le traité sur l'Union européenne"
+          ],
+          "correct": 0,
+          "solution": "1789 : Déclaration des droits de l'homme et du citoyen, intégrée au bloc de constitutionnalité."
+        },
+        {
+          "text": "À quel repère chronologique du cours correspond l'année 1905 ?",
+          "type": "mcq",
+          "options": [
+            "La loi de séparation des Églises et de l'État",
+            "La Constitution de la Ve République",
+            "L'entrée en vigueur de la QPC",
+            "L'inscription de la Charte de l'environnement"
+          ],
+          "correct": 0,
+          "solution": "1905 : loi de séparation des Églises et de l'État, texte fondateur de la laïcité en France."
+        },
+        {
+          "text": "À quel repère chronologique correspond la période 2008–2010 ?",
+          "type": "mcq",
+          "options": [
+            "La création puis l'entrée en vigueur de la Question prioritaire de constitutionnalité (QPC)",
+            "L'adoption de la Déclaration des droits de l'homme et du citoyen",
+            "L'ouverture du mariage aux couples de même sexe",
+            "L'inscription de l'IVG dans la Constitution"
+          ],
+          "correct": 0,
+          "solution": "2008 : création de la QPC lors de la révision constitutionnelle ; 2010 : entrée en vigueur effective."
+        },
+        {
+          "text": "Dans le glossaire, comment nomme-t-on « toute personne qui peut être jugée ou qui saisit la justice » ?",
+          "type": "mcq",
+          "options": [
+            "Un justiciable",
+            "Un magistrat administratif",
+            "Un législateur",
+            "Un constituant"
+          ],
+          "correct": 0,
+          "solution": "Un justiciable est toute personne qui peut être jugée ou qui saisit la justice (y compris pour poser une QPC)."
+        },
+        {
+          "text": "Dans le glossaire, comment définit-on précisément un « règlement » ?",
+          "type": "mcq",
+          "options": [
+            "Une règle générale prise par le pouvoir exécutif ou une autorité administrative (décret, arrêté), qui doit respecter la loi",
+            "Un texte voté par le Parlement qui s'impose au-dessus de la Constitution de 1958",
+            "Une décision rendue par le Conseil constitutionnel lors d'une question prioritaire de constitutionnalité",
+            "Un traité international signé par les États membres de l'Union européenne"
+          ],
+          "correct": 0,
+          "solution": "Le règlement (décret d'un ministre/président, arrêté d'un préfet ou d'un maire) émane du pouvoir exécutif/administratif et est subordonné à la loi."
+        },
+        {
+          "text": "Quelle définition correspond aux « droits fondamentaux » ?",
+          "type": "mcq",
+          "options": [
+            "Les droits essentiels reconnus à toute personne (égalité, liberté d'expression, de conscience…) et protégés par des textes supérieurs à la loi",
+            "Les règles de procédure interne réservées aux seuls fonctionnaires de l'État",
+            "Les arrêtés municipaux temporaires pris pour réguler la circulation automobile",
+            "Les programmes électoraux publiés par les partis politiques avant un scrutin"
+          ],
+          "correct": 0,
+          "solution": "Les droits fondamentaux sont protégés par des textes de valeur supérieure à la loi (bloc de constitutionnalité, traités)."
+        },
+        {
+          "text": "Qu'est-ce que la « Constitution » dans le droit français ?",
+          "type": "mcq",
+          "options": [
+            "Le texte fondamental qui organise les pouvoirs publics et garantit les droits et libertés (norme la plus élevée)",
+            "Un simple recueil de conseils sans valeur juridique contraignante pour le gouvernement",
+            "Un arrêté pris par le Conseil d'État pour encadrer la garde à vue",
+            "Une loi ordinaire pouvant être modifiée par un décret ministériel"
+          ],
+          "correct": 0,
+          "solution": "La Constitution (actuellement celle de 1958) est la norme suprême du droit français."
+        },
+        {
+          "text": "La Charte de l'environnement intégrée au bloc de constitutionnalité date de 2004.",
+          "type": "mcq",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correct": 0,
+          "solution": "Vrai ! Le bloc de constitutionnalité réunit la Constitution de 1958, la DDHC de 1789, le Préambule de 1946 et la Charte de l'environnement de 2004."
+        },
+        {
+          "text": "Un arrêté pris par un maire n'a pas besoin de respecter la loi ni la Constitution.",
+          "type": "mcq",
+          "options": [
+            "Faux",
+            "Vrai"
+          ],
+          "correct": 0,
+          "solution": "Faux ! Un arrêté municipal est un règlement : il doit respecter la loi et toutes les normes supérieures, sous le contrôle du juge administratif."
+        },
+        {
+          "text": "En quelle année la Constitution de la Ve République (affirmant que la République est laïque) a-t-elle été adoptée ?",
+          "type": "text",
+          "options": [],
+          "correct": 0,
+          "accepted": [
+            "1958"
+          ],
+          "solution": "En 1958."
+        },
+        {
+          "text": "En quelle année la liberté de recourir à l'IVG a-t-elle été inscrite dans la Constitution française ?",
+          "type": "text",
+          "options": [],
+          "correct": 0,
+          "accepted": [
+            "2024"
+          ],
+          "solution": "En 2024."
+        }
+      ]
+    },
+    {
+      "category": "5. Bilan & Questions à choix multiples (QCM multi-réponses)",
+      "notepad": true,
+      "questions": [
+        {
+          "text": "Parmi ces textes, lesquels font partie du bloc de constitutionnalité français ?",
+          "type": "multi",
+          "options": [
+            "La Constitution de 1958",
+            "La Déclaration des droits de l'homme et du citoyen de 1789",
+            "Le Préambule de 1946 et la Charte de l'environnement de 2004",
+            "Les arrêtés municipaux pris par les maires"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "solution": "Le bloc de constitutionnalité réunit la Constitution de 1958 et son Préambule, qui renvoie à la DDHC de 1789, au Préambule de 1946 et à la Charte de l'environnement de 2004."
+        },
+        {
+          "text": "Quelles propositions caractérisent exactement le principe français de laïcité ?",
+          "type": "multi",
+          "options": [
+            "La République ne reconnaît, ne salarie ni ne subventionne aucun culte",
+            "Elle impose la neutralité à l'État et à ses agents dans l'exercice de leurs fonctions",
+            "Elle garantit la liberté de conscience et le pluralisme des croyances",
+            "Elle oblige tous les usagers à cacher leurs convictions dans la rue"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "solution": "La laïcité sépare l'État et les cultes, impose la neutralité à l'État et à ses agents, et garantit la liberté de conscience aux citoyens (les usagers ne sont pas soumis à la neutralité, sauf exception légale comme la loi de 2004 à l'école publique)."
+        },
+        {
+          "text": "À quelles conditions une autorité publique peut-elle limiter une liberté pour protéger l'ordre public ?",
+          "type": "multi",
+          "options": [
+            "La limite doit être prévue par le droit",
+            "Elle doit être nécessaire et proportionnée",
+            "Elle peut être contrôlée par un juge (ex. juge administratif)",
+            "Elle doit être décidée sans aucune base légale ni recours possible"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "solution": "Dans un État de droit, toute restriction de liberté doit être prévue par le droit, nécessaire, proportionnée et contrôlable par un juge."
+        },
+        {
+          "text": "Quelles sont les trois composantes de l'ordre public mentionnées dans le glossaire ?",
+          "type": "multi",
+          "options": [
+            "La sécurité publique",
+            "La tranquillité publique",
+            "La salubrité publique",
+            "La neutralité politique des partis"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "solution": "L'ordre public recouvre la sécurité, la tranquillité et la salubrité publiques."
+        },
+        {
+          "text": "Parmi ces juridictions, lesquelles appartiennent à l'ordre administratif (juge administratif) ?",
+          "type": "multi",
+          "options": [
+            "Les tribunaux administratifs",
+            "Les cours administratives d'appel",
+            "Le Conseil d'État",
+            "Le Parlement (Assemblée nationale et Sénat)"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "solution": "Le juge administratif comprend les tribunaux administratifs, les cours administratives d'appel et le Conseil d'État."
+        },
+        {
+          "text": "Sur le schéma de la hiérarchie des normes et des pouvoirs, quelles affirmations sont exactes ?",
+          "type": "multi",
+          "options": [
+            "Les lois votées par le Parlement doivent respecter les normes supérieures",
+            "Les règlements (décrets, arrêtés) doivent respecter la loi",
+            "Tout justiciable dispose de voies de recours devant des juges indépendants",
+            "Le pouvoir exécutif cumule le vote des lois et le jugement des litiges"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "solution": "La hiérarchie des normes impose aux règlements de respecter les lois et aux lois de respecter les traités et la Constitution ; les trois pouvoirs sont séparés et contrôlés par des juges indépendants.",
+          "image": "assets/images/emc/etat-de-droit-hierarchie-normes.svg"
+        }
+      ]
+    }
+  ]
+}

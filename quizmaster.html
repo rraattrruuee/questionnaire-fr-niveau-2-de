@@ -676,8 +676,8 @@
       }
 
       byId("skill-status").textContent = "Synchronisation...";
-      fetchText(".agents/skills/creer-questionnaire/SKILL.md")
-        .catch(function () { return fetchText("assets/creer-questionnaire.md"); })
+      fetchText("assets/creer-questionnaire.md")
+        .catch(function () { return fetchText(".agents/skills/creer-questionnaire/SKILL.md"); })
         .then(function (md) {
           rawSkillMarkdown = md;
           skillSourceLabel = "Synchronisé avec SKILL.md";

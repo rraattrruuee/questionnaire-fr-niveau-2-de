@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="emcBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1329" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+  </defs>
+
+  <rect width="760" height="360" rx="16" fill="url(#emcBg)" stroke="#334155" stroke-width="2" />
+
+  <text x="380" y="34" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold">
+    Organisation des normes et séparation des pouvoirs
+  </text>
+  <text x="380" y="54" text-anchor="middle" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12">
+    Schéma d'observation de l'architecture juridique d'un État de droit
+  </text>
+
+  <!-- Pyramide à gauche -->
+  <g transform="translate(30, 76)">
+    <rect width="380" height="255" rx="12" fill="#1e293b" stroke="#a855f7" stroke-width="1.3" />
+    <text x="190" y="24" text-anchor="middle" fill="#c084fc" font-family="system-ui, sans-serif" font-size="13" font-weight="bold">
+      1. Pyramide des normes (du sommet à la base)
+    </text>
+
+    <!-- Niveau 1 (sommet) -->
+    <polygon points="190,42 130,86 250,86" fill="#7e22ce" stroke="#d8b4fe" stroke-width="1.5" />
+    <text x="190" y="76" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">Niveau 1</text>
+
+    <!-- Niveau 2 -->
+    <polygon points="126,90 254,90 278,132 102,132" fill="#1d4ed8" stroke="#93c5fd" stroke-width="1.5" />
+    <text x="190" y="116" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Traités internationaux &amp; UE</text>
+
+    <!-- Niveau 3 -->
+    <polygon points="98,136 282,136 306,178 74,178" fill="#047857" stroke="#6ee7b7" stroke-width="1.5" />
+    <text x="190" y="162" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Lois (votées par le Parlement)</text>
+
+    <!-- Niveau 4 (base) -->
+    <polygon points="70,182 310,182 336,224 44,224" fill="#b45309" stroke="#fcd34d" stroke-width="1.5" />
+    <text x="190" y="208" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Règlements (décrets, arrêtés)</text>
+
+    <text x="190" y="244" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="10">
+      Chaque règle inférieure doit respecter les normes supérieures.
+    </text>
+  </g>
+
+  <!-- Contrôles et pouvoirs à droite -->
+  <g transform="translate(430, 76)">
+    <rect width="300" height="255" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.3" />
+    <text x="150" y="24" text-anchor="middle" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="13" font-weight="bold">
+      2. Pouvoirs distincts &amp; Contrôles
+    </text>
+
+    <rect x="20" y="42" width="260" height="44" rx="8" fill="#0f172a" stroke="#64748b" />
+    <text x="150" y="61" text-anchor="middle" fill="#facc15" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Pouvoir législatif</text>
+    <text x="150" y="77" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="10">Vote les lois (Parlement)</text>
+
+    <rect x="20" y="96" width="260" height="44" rx="8" fill="#0f172a" stroke="#64748b" />
+    <text x="150" y="115" text-anchor="middle" fill="#fb923c" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Pouvoir exécutif</text>
+    <text x="150" y="131" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="10">Applique les lois et prend des règlements</text>
+
+    <rect x="20" y="150" width="260" height="44" rx="8" fill="#0f172a" stroke="#64748b" />
+    <text x="150" y="169" text-anchor="middle" fill="#4ade80" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Pouvoir judiciaire &amp; Juridictions</text>
+    <text x="150" y="185" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="10">Juges indépendants contrôlant l'État</text>
+
+    <rect x="20" y="206" width="260" height="36" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1" />
+    <text x="150" y="228" text-anchor="middle" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="11" font-weight="bold">
+      Recours possible de tout justiciable
+    </text>
+  </g>
+</svg>

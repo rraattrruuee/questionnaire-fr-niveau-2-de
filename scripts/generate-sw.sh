@@ -14,12 +14,6 @@ if [ "${SKIP_VALIDATE:-0}" != "1" ]; then
     node scripts/validate-quizzes.js
 fi
 
-# 0b. Synchroniser le fichier skill .md pour QuizMaster (accessible hors-ligne et sur GitHub Pages)
-if [ -f ".agents/skills/creer-questionnaire/SKILL.md" ]; then
-    mkdir -p assets
-    cp ".agents/skills/creer-questionnaire/SKILL.md" "assets/creer-questionnaire.md"
-fi
-
 # 1. Find all relevant files, exclude scripts/capture/.git, URL-encode filenames
 FILES=$(find . -maxdepth 4 -type f \( -name "*.html" -o -name "*.css" -o -name "*.js" -o -name "*.svg" -o -name "*.png" -o -name "*.jpg" -o -name "*.jpeg" -o -name "*.webp" -o -name "*.gif" -o -name "*.ico" -o -name "*.woff" -o -name "*.woff2" -o -name "*.json" -o -name "creer-questionnaire.md" \) \
     ! -path "./.*" \

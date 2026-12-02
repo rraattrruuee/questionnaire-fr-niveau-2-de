@@ -509,6 +509,24 @@
         "tests-identification"
       ],
       "added": "2026-12-02"
+    },
+    {
+      "id": "emc-etat-de-droit-libertes-pluralisme",
+      "title": "Axe 1 — L'État de droit, droits, libertés et pluralisme",
+      "subject": "emc",
+      "file": "data/emc/etat-de-droit-libertes-pluralisme.json",
+      "questionsCount": 47,
+      "description": "État de droit, hiérarchie des normes, bloc de constitutionnalité, QPC, laïcité, pluralisme démocratique, ordre public, proportionnalité, repères chronologiques et glossaire (47 questions, EMC Seconde).",
+      "tags": [
+        "emc",
+        "etat-de-droit",
+        "laicite",
+        "pluralisme",
+        "constitution",
+        "qpc",
+        "ordre-public"
+      ],
+      "added": "2026-12-02"
     }
   ],
   "tools": [
