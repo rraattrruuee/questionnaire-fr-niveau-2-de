@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" width="100%" height="100%">
+  <defs>
+    <linearGradient id="spBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1329" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="visGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="22%" stop-color="#2563eb" />
+      <stop offset="45%" stop-color="#10b981" />
+      <stop offset="65%" stop-color="#eab308" />
+      <stop offset="82%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#dc2626" />
+    </linearGradient>
+  </defs>
+
+  <rect width="760" height="350" rx="16" fill="url(#spBg)" stroke="#334155" stroke-width="2" />
+
+  <text x="380" y="34" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold">
+    Le spectre électromagnétique et le domaine visible
+  </text>
+  <text x="380" y="54" text-anchor="middle" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12">
+    Classement des ondes selon leur longueur d'onde λ (en nanomètres dans le vide)
+  </text>
+
+  <!-- Bande électromagnétique -->
+  <g transform="translate(35, 78)">
+    <rect x="0" y="0" width="95" height="46" fill="#312e81" stroke="#64748b" />
+    <text x="47" y="28" text-anchor="middle" fill="#e0e7ff" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Rayons γ</text>
+
+    <rect x="95" y="0" width="95" height="46" fill="#1e3a8a" stroke="#64748b" />
+    <text x="142" y="28" text-anchor="middle" fill="#dbeafe" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Rayons X</text>
+
+    <rect x="190" y="0" width="95" height="46" fill="#4c1d95" stroke="#64748b" />
+    <text x="237" y="28" text-anchor="middle" fill="#ede9fe" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">UV</text>
+
+    <rect x="285" y="0" width="120" height="46" fill="#ca8a04" fill-opacity="0.35" stroke="#facc15" stroke-width="2" />
+    <text x="345" y="28" text-anchor="middle" fill="#fef08a" font-family="system-ui, sans-serif" font-size="13" font-weight="bold">Visible</text>
+
+    <rect x="405" y="0" width="95" height="46" fill="#7f1d1d" stroke="#64748b" />
+    <text x="452" y="28" text-anchor="middle" fill="#fee2e2" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">IR</text>
+
+    <rect x="500" y="0" width="95" height="46" fill="#064e3b" stroke="#64748b" />
+    <text x="547" y="28" text-anchor="middle" fill="#d1fae5" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Micro-ondes</text>
+
+    <rect x="595" y="0" width="95" height="46" fill="#0c4a6e" stroke="#64748b" />
+    <text x="642" y="28" text-anchor="middle" fill="#e0f2fe" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Ondes radio</text>
+
+    <!-- Bornes -->
+    <text x="0" y="64" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="11">10⁻³</text>
+    <text x="95" y="64" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="11">10⁻¹</text>
+    <text x="190" y="64" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="11">10¹</text>
+    <text x="285" y="64" text-anchor="middle" fill="#facc15" font-family="sans-serif" font-size="12" font-weight="bold">400</text>
+    <text x="405" y="64" text-anchor="middle" fill="#facc15" font-family="sans-serif" font-size="12" font-weight="bold">800</text>
+    <text x="500" y="64" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="11">10⁶</text>
+    <text x="595" y="64" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="11">10⁹</text>
+    <text x="690" y="64" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="11">λ (nm)</text>
+  </g>
+
+  <!-- Zoom Visible -->
+  <g transform="translate(80, 175)">
+    <rect x="0" y="0" width="600" height="58" rx="8" fill="url(#visGrad)" stroke="#cbd5e1" stroke-width="1.5" />
+    <text x="0" y="78" text-anchor="middle" fill="#c084fc" font-family="sans-serif" font-size="12" font-weight="bold">400 nm (Violet)</text>
+    <text x="150" y="78" text-anchor="middle" fill="#60a5fa" font-family="sans-serif" font-size="12">500 nm</text>
+    <text x="300" y="78" text-anchor="middle" fill="#fde047" font-family="sans-serif" font-size="12">600 nm</text>
+    <text x="450" y="78" text-anchor="middle" fill="#fb923c" font-family="sans-serif" font-size="12">700 nm</text>
+    <text x="600" y="78" text-anchor="middle" fill="#f87171" font-family="sans-serif" font-size="12" font-weight="bold">800 nm (Rouge)</text>
+  </g>
+
+  <!-- Bandeau formule neutre -->
+  <g transform="translate(35, 280)">
+    <rect width="690" height="46" rx="10" fill="#0f172a" stroke="#64748b" stroke-width="1.2" />
+    <text x="345" y="28" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12">
+      Relation dans le vide : <tspan fill="#38bdf8" font-weight="bold">λ = c × T</tspan>   (avec c = 3,00 × 10⁸ m·s⁻¹ et 1 nm = 10⁻⁹ m)
+    </text>
+  </g>
+</svg>

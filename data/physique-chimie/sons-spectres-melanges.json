@@ -1,0 +1,774 @@
+{
+  "subject": "physique-chimie",
+  "title": "Sons, spectres lumineux et mélanges (identification)",
+  "description": "Émission et propagation du son, analyse spectrale et décibels, spectres lumineux (continu et raies), mélanges, masse volumique (protocoles), tests chimiques et chromatographie CCM.",
+  "categories": [
+    {
+      "category": "1. Sons : émission, propagation et célérité",
+      "questions": [
+        {
+          "text": "Quels sont les deux éléments indispensables qui constituent une source sonore efficace (ex. : une guitare) ?",
+          "type": "mcq",
+          "options": [
+            "Un objet vibrant (excitateur) et une caisse de résonance (résonateur)",
+            "Un prisme dispersif et un détecteur de longueur d'onde lumineuse",
+            "Une cloche à vide hermétique et une éprouvette graduée en millilitres",
+            "Un faisceau laser monochromatique et un écran de projection blanc"
+          ],
+          "correct": 0,
+          "solution": "L'excitateur (corde, lame de diapason) produit la vibration et le résonateur (caisse de résonance) amplifie le son en couplant la vibration à l'air."
+        },
+        {
+          "text": "Pourquoi une sonnette placée sous une cloche où l'on a fait le vide vibre-t-elle sans que l'on entende de son ?",
+          "type": "mcq",
+          "options": [
+            "Parce que le son est une onde mécanique qui nécessite un milieu matériel pour se propager",
+            "Parce que la lumière ambiante bloque les vibrations sonores à travers le verre",
+            "Parce que la célérité du son devient infinie dans le vide et échappe à l'oreille",
+            "Parce que la sonnette ne possède pas de caisse de résonance en bois sous la cloche"
+          ],
+          "correct": 0,
+          "solution": "Le son est une onde mécanique : il a besoin d'un milieu matériel (solide, liquide ou gaz) et ne se propage pas dans le vide."
+        },
+        {
+          "text": "Comment se transmet une vibration sonore de proche en proche dans un milieu matériel ?",
+          "type": "mcq",
+          "options": [
+            "Par une succession de zones de compression et de dilatation, sans déplacement global de matière",
+            "Par un déplacement définitif des molécules d'air de la source jusqu'à l'oreille",
+            "Par l'émission de photons jaunes qui voyagent en ligne droite dans le vide",
+            "Par une fusion chimique des molécules d'air entre la source et le récepteur"
+          ],
+          "correct": 0,
+          "solution": "Il y a transport d'énergie par compressions (molécules rapprochées) et dilatations (molécules éloignées), sans déplacement de matière : c'est une onde progressive."
+        },
+        {
+          "text": "De quoi dépend la célérité (vitesse de propagation) d'un son ?",
+          "type": "mcq",
+          "options": [
+            "Du milieu traversé (elle est plus grande dans les milieux plus denses)",
+            "Uniquement de la hauteur (fréquence) de la note jouée par l'instrument",
+            "Uniquement de l'amplitude du signal émis par la source sonore",
+            "Du timbre de l'instrument de musique utilisé pour produire le son"
+          ],
+          "correct": 0,
+          "solution": "La célérité du son est indépendante de la source et de la nature du son ; elle dépend du milieu (air < eau < verre < acier)."
+        },
+        {
+          "text": "Quelle est la valeur de la célérité du son dans l'air à 20 °C ?",
+          "type": "mcq",
+          "options": [
+            "340 m·s<sup>−1</sup>",
+            "1 500 m·s<sup>−1</sup>",
+            "5 800 m·s<sup>−1</sup>",
+            "3,00 × 10<sup>8</sup> m·s<sup>−1</sup>"
+          ],
+          "correct": 0,
+          "solution": "Dans l'air à 20 °C, le son se propage à 340 m·s⁻¹ (contre 1 500 dans l'eau, 5 300 dans le verre et 5 800 dans l'acier)."
+        },
+        {
+          "text": "Parmi ces milieux, dans lequel le son se propage-t-il le plus rapidement ?",
+          "type": "mcq",
+          "options": [
+            "L'acier (5 800 m·s<sup>−1</sup>)",
+            "Le verre (5 300 m·s<sup>−1</sup>)",
+            "L'eau liquide (1 500 m·s<sup>−1</sup>)",
+            "L'air à 20 °C (340 m·s<sup>−1</sup>)"
+          ],
+          "correct": 0,
+          "solution": "Plus le milieu est dense, plus la célérité du son est élevée : acier (5 800 m·s⁻¹) > verre (5 300) > eau (1 500) > air (340)."
+        },
+        {
+          "text": "Comment mesure-t-on expérimentalement la célérité v du son à l'aide de deux micros distants de d ?",
+          "type": "mcq",
+          "options": [
+            "On mesure le retard Δt entre les deux signaux et on calcule v = d / Δt",
+            "On multiplie la distance d par le retard Δt avec la formule v = d × Δt",
+            "On divise la fréquence f par la distance d avec la formule v = f / d",
+            "On mesure la masse volumique de l'air avec une balance et une éprouvette"
+          ],
+          "correct": 0,
+          "solution": "Les deux micros distants de d captent le même « clap » avec un retard Δt donné par l'ordinateur/oscilloscope : v = d / Δt."
+        },
+        {
+          "text": "Une onde sonore transporte de la matière de la source jusqu'au récepteur.",
+          "type": "mcq",
+          "options": [
+            "Faux",
+            "Vrai"
+          ],
+          "correct": 0,
+          "solution": "Faux ! Une onde mécanique progressive transporte de l'énergie, mais il n'y a pas de déplacement global de matière."
+        },
+        {
+          "text": "Un son aigu se propage plus vite dans l'air qu'un son grave de même intensité.",
+          "type": "mcq",
+          "options": [
+            "Faux",
+            "Vrai"
+          ],
+          "correct": 0,
+          "solution": "Faux ! La célérité du son est indépendante de la source et de la nature (fréquence/intensité) du son."
+        },
+        {
+          "text": "Comment appelle-t-on l'élément d'une source sonore qui amplifie le son en transmettant mieux la vibration à l'air (ex. : le corps de la guitare) ?",
+          "type": "text",
+          "options": [],
+          "correct": 0,
+          "accepted": [
+            "résonateur",
+            "caisse de résonance",
+            "le résonateur",
+            "la caisse de résonance"
+          ],
+          "solution": "Il s'agit du résonateur (ou caisse de résonance), qui assure le couplage avec l'air."
+        }
+      ]
+    },
+    {
+      "category": "2. Signal périodique, analyse spectrale et oreille",
+      "questions": [
+        {
+          "text": "En observant l'oscillogramme à gauche du schéma (4 motifs durent 9,0 ms), quelle est la période T du signal ?",
+          "type": "mcq",
+          "options": [
+            "T = 2,25 ms",
+            "T = 9,0 ms",
+            "T = 36,0 ms",
+            "T = 0,44 ms"
+          ],
+          "correct": 0,
+          "solution": "On divise la durée totale par le nombre de périodes : T = 9,0 ms / 4 = 2,25 ms (= 2,25 × 10⁻³ s).",
+          "image": "assets/images/physique-chimie/onde-sonore-periode-spectre.svg"
+        },
+        {
+          "text": "À partir de la période T = 2,25 ms mesurée sur l'oscillogramme, quelle est la fréquence f du son ?",
+          "type": "mcq",
+          "options": [
+            "f = 444 Hz (environ 440 Hz)",
+            "f = 225 Hz",
+            "f = 900 Hz",
+            "f = 110 Hz"
+          ],
+          "correct": 0,
+          "solution": "f = 1 / T = 1 / (2,25 × 10⁻³ s) ≈ 444 Hz (dans l'exemple du cours pour le diapason, 4T = 9,0 ms donne T = 2,25 ms et f ≈ 440 Hz).",
+          "image": "assets/images/physique-chimie/onde-sonore-periode-spectre.svg"
+        },
+        {
+          "text": "D'après le spectre en fréquence à droite du schéma (F₁ = 220 Hz), quelle relation lie la fondamentale F₁ aux harmoniques Fₙ ?",
+          "type": "mcq",
+          "options": [
+            "Fₙ = n × F₁",
+            "Fₙ = F₁ / n",
+            "Fₙ = F₁ + n",
+            "Fₙ = F₁<sup>n</sup>"
+          ],
+          "correct": 0,
+          "solution": "Les harmoniques ont des fréquences multiples entiers de la fondamentale F₁ : Fₙ = n × F₁ (220 Hz, 440 Hz, 660 Hz, 880 Hz...).",
+          "image": "assets/images/physique-chimie/onde-sonore-periode-spectre.svg"
+        },
+        {
+          "text": "Quelle est la différence spectrale entre un son pur et un son complexe ?",
+          "type": "mcq",
+          "options": [
+            "Un son pur ne contient que sa fondamentale F₁ ; un son complexe possède aussi des harmoniques",
+            "Un son pur possède une infinité d'harmoniques ; un son complexe n'a aucune fréquence",
+            "Un son pur se propage dans le vide ; un son complexe ne se propage que dans l'acier",
+            "Un son pur a une période nulle ; un son complexe a une fréquence négative"
+          ],
+          "correct": 0,
+          "solution": "Le spectre d'un son pur ne comporte qu'un seul pic (F₁), tandis que celui d'un son complexe comporte F₁ et des harmoniques F₂, F₃..."
+        },
+        {
+          "text": "À quelle grandeur physique est liée la « hauteur » d'un son (grave ou aigu) ?",
+          "type": "mcq",
+          "options": [
+            "À la fréquence de la fondamentale F₁ (plus f est grande, plus le son est aigu)",
+            "Aux harmoniques uniquement (plus il y a d'harmoniques, plus le son est fort)",
+            "À l'amplitude du signal uniquement (plus l'amplitude est grande, plus le son est aigu)",
+            "À la vitesse de propagation du son dans le milieu matériel"
+          ],
+          "correct": 0,
+          "solution": "La hauteur dépend de la fréquence fondamentale : 80 Hz correspond à un son grave et 1 320 Hz à un son aigu."
+        },
+        {
+          "text": "Deux instruments de musique jouent la même note (même hauteur). Qu'est-ce qui permet de les distinguer à l'oreille ?",
+          "type": "mcq",
+          "options": [
+            "Leur timbre, lié aux harmoniques et à la forme du signal périodique",
+            "Leur période T, qui est toujours différente pour la même note",
+            "La célérité du son dans l'air, qui varie selon l'instrument",
+            "Leur domaine de fréquences, situé uniquement dans les ultrasons"
+          ],
+          "correct": 0,
+          "solution": "Deux instruments jouant la même note ont la même période T (donc même F₁ et même hauteur), mais des formes de signal et des harmoniques différentes : c'est le timbre."
+        },
+        {
+          "text": "Quel est le domaine des fréquences audibles par l'oreille humaine ?",
+          "type": "mcq",
+          "options": [
+            "De 20 Hz à 20 kHz (20 000 Hz)",
+            "De 400 Hz à 800 Hz uniquement",
+            "De 50 kHz à 200 kHz",
+            "De 0 Hz à 20 Hz"
+          ],
+          "correct": 0,
+          "solution": "L'oreille humaine perçoit les sons entre 20 Hz et 20 kHz. En dessous de 20 Hz : infrasons (éléphants) ; au-dessus de 20 kHz : ultrasons (chauves-souris)."
+        },
+        {
+          "text": "Comment s'exprime le niveau d'intensité sonore L (en dB) en fonction de l'intensité sonore I et du seuil d'audibilité I₀ = 10⁻¹² W·m⁻² ?",
+          "type": "mcq",
+          "options": [
+            "L = 10 × log(I / I₀)",
+            "L = 10 × (I / I₀)",
+            "L = log(I × I₀)",
+            "L = I₀ / I"
+          ],
+          "correct": 0,
+          "solution": "Le niveau d'intensité sonore mesuré au sonomètre en décibels (dB) vaut L = 10 × log(I / I₀)."
+        },
+        {
+          "text": "Lorsque l'on double l'intensité sonore I d'une source (par exemple en jouant avec deux haut-parleurs identiques), de combien augmente le niveau L ?",
+          "type": "mcq",
+          "options": [
+            "De +3 dB seulement",
+            "Il est multiplié par 2 (ex. 50 dB → 100 dB)",
+            "De +10 dB",
+            "Il reste strictement identique (+0 dB)"
+          ],
+          "correct": 0,
+          "solution": "Comme L suit une échelle logarithmique, doubler l'intensité I n'ajoute que +3 dB (car 10 × log(2) ≈ 3 dB)."
+        },
+        {
+          "text": "Quelles sont les valeurs de référence du niveau sonore : seuil d'audibilité, seuil de validation écouteurs (norme UE), plafond écouteurs et seuil de douleur ?",
+          "type": "mcq",
+          "options": [
+            "0 dB (audibilité), 85 dB (validation UE), 100 dB (max écouteurs), 120 dB (douleur)",
+            "20 dB (audibilité), 50 dB (validation UE), 80 dB (max écouteurs), 200 dB (douleur)",
+            "0 dB (audibilité), 60 dB (validation UE), 120 dB (max écouteurs), 180 dB (douleur)",
+            "10 dB (audibilité), 85 dB (validation UE), 140 dB (max écouteurs), 160 dB (douleur)"
+          ],
+          "correct": 0,
+          "solution": "0 dB = seuil d'audibilité ; 85 dB = validation imposée sur les écouteurs ; 100 dB = limite UE des écouteurs ; 120 dB = seuil de douleur."
+        },
+        {
+          "text": "Le risque de perte d'audition (temporaire ou durable) augmente à la fois avec le niveau sonore et avec la durée d'exposition.",
+          "type": "mcq",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correct": 0,
+          "solution": "Vrai ! Une exposition trop forte ou trop longue endommage l'audition."
+        },
+        {
+          "text": "Comment nomme-t-on les ondes sonores de fréquence supérieure à 20 kHz (utilisées notamment par les chauves-souris) ?",
+          "type": "text",
+          "options": [],
+          "correct": 0,
+          "accepted": [
+            "ultrasons",
+            "les ultrasons",
+            "des ultrasons",
+            "ultrason"
+          ],
+          "solution": "Au-dessus de 20 kHz, ce sont les ultrasons (en dessous de 20 Hz : infrasons)."
+        }
+      ]
+    },
+    {
+      "category": "3. Spectres lumineux et propagation de la lumière",
+      "questions": [
+        {
+          "text": "Quelle est la valeur de la célérité c de la lumière dans le vide (utilisée aussi dans l'air) ?",
+          "type": "mcq",
+          "options": [
+            "c = 3,00 × 10<sup>8</sup> m·s<sup>−1</sup> (≈ 300 000 km·s<sup>−1</sup>)",
+            "c = 340 m·s<sup>−1</sup>",
+            "c = 1 500 m·s<sup>−1</sup>",
+            "c = 3,00 × 10<sup>5</sup> m·s<sup>−1</sup>"
+          ],
+          "correct": 0,
+          "solution": "La célérité de la lumière dans le vide vaut c = 3,00 × 10⁸ m·s⁻¹, soit environ un million de fois plus vite que le son (340 m·s⁻¹)."
+        },
+        {
+          "text": "Pourquoi voit-on l'éclair d'un orage avant d'entendre le tonnerre ?",
+          "type": "mcq",
+          "options": [
+            "Parce que la lumière (3,00 × 10<sup>8</sup> m·s<sup>−1</sup>) est environ un million de fois plus rapide que le son (340 m·s<sup>−1</sup>)",
+            "Parce que le son ne peut pas se propager en ligne droite dans l'atmosphère",
+            "Parce que l'éclair se produit toujours plusieurs secondes avant la formation du son",
+            "Parce que la lumière se propage uniquement grâce aux particules de brouillard"
+          ],
+          "correct": 0,
+          "solution": "La lumière et le son sont émis simultanément par la foudre, mais la lumière arrive quasi instantanément à nos yeux."
+        },
+        {
+          "text": "Quel phénomène physique provoque un prisme lorsqu'il décompose la lumière blanche en un spectre coloré ?",
+          "type": "mcq",
+          "options": [
+            "La dispersion de la lumière",
+            "La fermentation lumineuse",
+            "L'élution chromatographique",
+            "La compression mécanique"
+          ],
+          "correct": 0,
+          "solution": "Un prisme (ou un réseau) est un système dispersif qui sépare les différentes longueurs d'onde composant la lumière."
+        },
+        {
+          "text": "D'après le schéma ci-dessous, entre quelles longueurs d'onde λ (dans le vide) s'étend le domaine visible ?",
+          "type": "mcq",
+          "options": [
+            "De 400 nm (violet) à 800 nm (rouge)",
+            "De 10⁻¹ nm à 10¹ nm",
+            "De 10⁶ nm à 10⁹ nm",
+            "De 20 nm à 20 000 nm"
+          ],
+          "correct": 0,
+          "solution": "Le domaine visible s'étend environ de 400 nm (violet) à 800 nm (rouge), avec 1 nm = 10⁻⁹ m.",
+          "image": "assets/images/physique-chimie/spectre-electromagnetique-visible.svg"
+        },
+        {
+          "text": "Sur le spectre électromagnétique ci-dessous, quels domaines encadrent directement le domaine visible ?",
+          "type": "mcq",
+          "options": [
+            "Les ultraviolets (UV, λ < 400 nm) et les infrarouges (IR, λ > 800 nm)",
+            "Les rayons γ et les ondes radio uniquement",
+            "Les infrasons et les ultrasons acoustiques",
+            "Les micro-ondes et les rayons X directement"
+          ],
+          "correct": 0,
+          "solution": "Juste avant 400 nm se trouvent les UV (ultraviolets) et juste après 800 nm se trouvent les IR (infrarouges).",
+          "image": "assets/images/physique-chimie/spectre-electromagnetique-visible.svg"
+        },
+        {
+          "text": "Quelle est la différence entre une lumière monochromatique et une lumière polychromatique ?",
+          "type": "mcq",
+          "options": [
+            "Monochromatique = une seule onde lumineuse (ex. laser) ; polychromatique = plusieurs ondes (ex. Soleil)",
+            "Monochromatique = invisible à l'œil ; polychromatique = uniquement violette",
+            "Monochromatique = spectre continu ; polychromatique = une seule raie fine",
+            "Monochromatique = lampe à incandescence ; polychromatique = faisceau laser"
+          ],
+          "correct": 0,
+          "solution": "Mono = une seule longueur d'onde (laser) ; poly = plusieurs longueurs d'onde (lumière blanche ou colorée par synthèse additive)."
+        },
+        {
+          "text": "De quoi dépend principalement la couleur de la lumière émise par un corps chaud (spectre continu d'origine thermique) ?",
+          "type": "mcq",
+          "options": [
+            "De sa température de surface (plus elle augmente, plus le spectre s'enrichit vers le violet)",
+            "De sa composition chimique exacte en atomes de mercure ou d'hydrogène",
+            "De la pression atmosphérique autour du filament de la lampe",
+            "Du volume de l'ampoule mesuré à l'éprouvette graduée"
+          ],
+          "correct": 0,
+          "solution": "Un corps chaud (filament, lave, braises) émet un spectre continu : plus la température augmente, plus le spectre s'enrichit vers le bleu/violet (rouge → jaune → blanc)."
+        },
+        {
+          "text": "Comment évoluent les radiations émises par le filament d'une lampe à incandescence quand sa température augmente ?",
+          "type": "mcq",
+          "options": [
+            "Rouge (< 600 nm absent) → Jaune (jaune et vert apparaissent) → Blanc (400 à 800 nm)",
+            "Blanc (400 à 800 nm) → Rouge (seul le violet reste présent) → Noir",
+            "Violet (400 nm uniquement) → Infrarouge → Ondes radio",
+            "Vert uniquement → Bleu uniquement → Spectre de raies noires"
+          ],
+          "correct": 0,
+          "solution": "En chauffant : 1. filament rouge (pas de radiation < 600 nm) ; 2. jaune (jaune et vert apparaissent) ; 3. blanc (toutes les radiations de 400 à 800 nm)."
+        },
+        {
+          "text": "Quel type de source produit un spectre de raies d'émission (raies colorées sur fond noir) ?",
+          "type": "mcq",
+          "options": [
+            "Un gaz chaud à basse pression",
+            "Un solide ou un liquide très chaud (lave, fer chauffé)",
+            "Le filament d'une lampe à incandescence sous haute pression",
+            "Une cloche à vide sans aucune matière"
+          ],
+          "correct": 0,
+          "solution": "Un gaz chaud à basse pression émet un spectre non continu : un spectre de raies d'émission."
+        },
+        {
+          "text": "À quoi sert l'étude d'un spectre de raies d'émission ou d'absorption ?",
+          "type": "mcq",
+          "options": [
+            "À identifier l'entité chimique (atome ou ion), car les longueurs d'onde des raies sont sa signature",
+            "À mesurer la célérité du son dans le gaz étudié",
+            "À déterminer la masse volumique d'un solide par déplacement d'eau",
+            "À mesurer le niveau sonore en décibels d'une lampe"
+          ],
+          "correct": 0,
+          "solution": "Chaque entité chimique possède ses propres longueurs d'onde d'émission et d'absorption (raies noires sur fond coloré) qui forment sa signature."
+        },
+        {
+          "text": "On ne peut voir un faisceau lumineux sur le côté que si des particules (fumée, brouillard, poussière) diffusent la lumière vers nos yeux.",
+          "type": "mcq",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correct": 0,
+          "solution": "Vrai ! La lumière se propage en ligne droite et n'est visible latéralement que par diffusion sur des particules."
+        },
+        {
+          "text": "Un spectre d'absorption présente des raies colorées brillantes sur un fond entièrement noir.",
+          "type": "mcq",
+          "options": [
+            "Faux",
+            "Vrai"
+          ],
+          "correct": 0,
+          "solution": "Faux ! C'est le spectre d'émission qui a des raies colorées sur fond noir. Le spectre d'absorption présente des raies noires sur fond coloré continu."
+        },
+        {
+          "text": "Quelle est l'unité de longueur d'onde couramment utilisée pour le domaine visible (10⁻⁹ m) ? (symbole en 2 lettres)",
+          "type": "text",
+          "options": [],
+          "correct": 0,
+          "accepted": [
+            "nm",
+            "nanomètre",
+            "nanometre"
+          ],
+          "solution": "Le nanomètre (nm), tel que 1 nm = 10⁻⁹ m."
+        }
+      ]
+    },
+    {
+      "category": "4. Mélanges, masse volumique et protocoles",
+      "questions": [
+        {
+          "text": "Quelle est la différence entre un corps pur et un mélange ?",
+          "type": "mcq",
+          "options": [
+            "Un corps pur est composé d'une seule espèce chimique ; un mélange en contient plusieurs",
+            "Un corps pur est toujours liquide ; un mélange est toujours solide",
+            "Un corps pur est forcément hétérogène ; un mélange est forcément homogène",
+            "Un corps pur contient uniquement des ions ; un mélange uniquement des atomes"
+          ],
+          "correct": 0,
+          "solution": "Une espèce chimique (atomes, molécules ou ions identiques) constitue un corps pur (ex. eau H₂O seule) ; plusieurs espèces forment un mélange (ex. eau + sel)."
+        },
+        {
+          "text": "Comment distingue-t-on un mélange homogène d'un mélange hétérogène ?",
+          "type": "mcq",
+          "options": [
+            "Homogène : constituants indiscernables à l'œil nu (1 phase) ; hétérogène : plusieurs phases visibles",
+            "Homogène : deux phases séparées ; hétérogène : impossible à distinguer à l'œil nu",
+            "Homogène : uniquement solide ; hétérogène : uniquement gazeux",
+            "Homogène : masse volumique nulle ; hétérogène : masse volumique négative"
+          ],
+          "correct": 0,
+          "solution": "Exemples du cours : eau + sel = mélange homogène ; eau + huile = mélange hétérogène (phase huile + phase eau)."
+        },
+        {
+          "text": "Quelle est la formule exacte de la masse volumique ρ d'un corps de masse m et de volume V ?",
+          "type": "mcq",
+          "options": [
+            "ρ = m / V",
+            "ρ = V / m",
+            "ρ = m × V",
+            "ρ = m + V"
+          ],
+          "correct": 0,
+          "solution": "La masse volumique ρ est le rapport de la masse m par le volume V : ρ = m / V (en kg·m⁻³, g·cm⁻³ ou g·mL⁻¹)."
+        },
+        {
+          "text": "Dans le protocole expérimental pour déterminer la masse volumique d'un LIQUIDE, à quoi sert le bouton « Tare » de la balance ?",
+          "type": "mcq",
+          "options": [
+            "À remettre la balance à zéro avec l'éprouvette graduée vide posée dessus, pour lire directement la masse du liquide",
+            "À convertir automatiquement les millilitres en kilogrammes par mètre cube",
+            "À mesurer le volume du liquide versé sans utiliser les graduations de l'éprouvette",
+            "À chauffer le liquide afin d'éliminer toutes ses impuretés avant la pesée"
+          ],
+          "correct": 0,
+          "solution": "On pose l'éprouvette vide sur la balance, on appuie sur Tare (mise à 0), puis on verse le liquide : on lit à la fois sa masse m et son volume V."
+        },
+        {
+          "text": "Dans le protocole pour déterminer la masse volumique d'un SOLIDE non soluble, comment mesure-t-on son volume ?",
+          "type": "mcq",
+          "options": [
+            "Par déplacement d'eau dans une éprouvette graduée : V<sub>solide</sub> = V<sub>final</sub> − V<sub>initial</sub>",
+            "En posant le solide dans une coupelle sur la balance et en appuyant sur Tare",
+            "En dissolvant totalement le solide dans l'eau pour obtenir un mélange homogène",
+            "En mesurant la température d'ébullition de l'eau avant et après immersion"
+          ],
+          "correct": 0,
+          "solution": "On pèse le solide dans une coupelle (après tare), puis on relève le niveau d'eau V₁ avant immersion et V₂ après immersion : Vsolide = V₂ − V₁."
+        },
+        {
+          "text": "Une solution antiseptique d'alcool à 70° a un volume total de 1,00 L. Quelle est sa composition en volume ?",
+          "type": "mcq",
+          "options": [
+            "0,70 L d'éthanol (70 %) et 0,30 L d'eau (30 %)",
+            "0,70 L d'eau (70 %) et 0,30 L d'éthanol (30 %)",
+            "0,50 L d'éthanol (50 %) et 0,50 L d'eau (50 %)",
+            "1,00 L d'éthanol pur (100 %) sans aucune trace d'eau"
+          ],
+          "correct": 0,
+          "solution": "L'exemple du cours précise que l'alcool à 70° est composé en volume de 70 % d'éthanol et 30 % d'eau."
+        },
+        {
+          "text": "Lors de la mesure d'une caractéristique physique (masse volumique, température de changement d'état), que révèle une faible variation autour de la valeur attendue ?",
+          "type": "mcq",
+          "options": [
+            "La présence d'impuretés (ce n'est pas un corps parfaitement pur)",
+            "Que l'échantillon s'est transformé en onde électromagnétique",
+            "Que la balance mesure un volume au lieu d'une masse",
+            "Que l'eau et l'huile forment un mélange parfaitement homogène"
+          ],
+          "correct": 0,
+          "solution": "Toute espèce chimique pure possède des caractéristiques physiques propres ; une faible variation autour de la valeur attendue met en évidence des impuretés."
+        },
+        {
+          "text": "La masse d'un corps se mesure à l'aide d'une éprouvette graduée et son unité du Système International est le litre.",
+          "type": "mcq",
+          "options": [
+            "Faux",
+            "Vrai"
+          ],
+          "correct": 0,
+          "solution": "Faux ! La masse se mesure avec une balance (unité SI : kilogramme, kg). C'est le volume qui se mesure avec une éprouvette graduée (m³ ou L)."
+        },
+        {
+          "text": "L'eau et l'huile forment un mélange hétérogène à deux phases visibles à l'œil nu.",
+          "type": "mcq",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correct": 0,
+          "solution": "Vrai ! On distingue nettement la phase huile (au-dessus) et la phase eau (en dessous)."
+        },
+        {
+          "text": "Comment nomme-t-on chacune des différentes parties visibles à l'œil nu dans un mélange hétérogène ? (au pluriel)",
+          "type": "text",
+          "options": [],
+          "correct": 0,
+          "accepted": [
+            "phases",
+            "les phases"
+          ],
+          "solution": "Les phases sont les différentes parties d'un mélange hétérogène que l'on peut distinguer."
+        }
+      ]
+    },
+    {
+      "category": "5. Identification chimique : tests et chromatographie (CCM)",
+      "questions": [
+        {
+          "text": "Quel réactif utilise-t-on pour identifier la présence d'eau, et quel changement observe-t-on ?",
+          "type": "mcq",
+          "options": [
+            "Le sulfate de cuivre anhydre (blanc), qui bleuit au contact de l'eau",
+            "L'eau de chaux (limpide), qui se trouble en présence d'eau",
+            "Une bûchette incandescente, qui se ravive au contact de l'eau",
+            "Une flamme, qui provoque une petite détonation (« pop »)"
+          ],
+          "correct": 0,
+          "solution": "Test de l'eau : le sulfate de cuivre anhydre (poudre blanche) devient bleu au contact de l'eau."
+        },
+        {
+          "text": "Quel gaz identifie-t-on lorsqu'une flamme approchée d'un tube à essais provoque une petite détonation (« pop ») ?",
+          "type": "mcq",
+          "options": [
+            "Le dihydrogène (H<sub>2</sub>)",
+            "Le dioxygène (O<sub>2</sub>)",
+            "Le dioxyde de carbone (CO<sub>2</sub>)",
+            "La vapeur d'eau (H<sub>2</sub>O)"
+          ],
+          "correct": 0,
+          "solution": "Test du dihydrogène : le mélange air + dihydrogène produit une détonation caractéristique à l'approche d'une flamme."
+        },
+        {
+          "text": "Quel gaz trouble l'eau de chaux lorsqu'on le fait barboter dedans à l'aide d'un tube coudé ?",
+          "type": "mcq",
+          "options": [
+            "Le dioxyde de carbone (CO<sub>2</sub>)",
+            "Le dihydrogène (H<sub>2</sub>)",
+            "Le dioxygène (O<sub>2</sub>)",
+            "Le diazote (N<sub>2</sub>)"
+          ],
+          "correct": 0,
+          "solution": "Test du dioxyde de carbone (CO₂) : l'eau de chaux, initialement limpide, se trouble."
+        },
+        {
+          "text": "Quel résultat observe-t-on lors du test d'identification du dioxygène (O<sub>2</sub>) ?",
+          "type": "mcq",
+          "options": [
+            "Une bûchette incandescente se ravive dans le flacon de dioxygène",
+            "Le sulfate de cuivre anhydre passe immédiatement du blanc au bleu",
+            "L'eau de chaux forme un précipité blanc trouble au fond du tube",
+            "Une flamme s'éteint instantanément sans aucun bruit"
+          ],
+          "correct": 0,
+          "solution": "Test du dioxygène : une bûchette présentant un point incandescent se ravive (rallume sa flamme) dans le O₂."
+        },
+        {
+          "text": "Dans une chromatographie sur couche mince (CCM), quel est le rôle de l'éluant ?",
+          "type": "mcq",
+          "options": [
+            "C'est le liquide qui joue le rôle de solvant pour entraîner et séparer les espèces chimiques",
+            "C'est la poudre blanche qui bleuit au contact de l'eau sur la plaque",
+            "C'est le trait horizontal tracé tout en haut de la plaque avant de commencer",
+            "C'est l'espèce chimique de référence déposée sur le mélange inconnu"
+          ],
+          "correct": 0,
+          "solution": "L'éluant migre par capillarité sur la plaque et entraîne les espèces chimiques à des hauteurs différentes selon leur affinité avec lui."
+        },
+        {
+          "text": "Sur le schéma du dispositif de CCM ci-dessous, pourquoi la ligne de dépôt doit-elle être tracée AU-DESSUS du niveau de l'éluant ?",
+          "type": "mcq",
+          "options": [
+            "Pour que les dépôts ne se dissolvent pas directement dans le fond de la cuve avant la migration",
+            "Pour que l'éluant reste au-dessus du front d'élution pendant toute l'expérience",
+            "Pour que les taches descendent vers le bas de la plaque par gravité",
+            "Pour empêcher le mélange inconnu C de se séparer en plusieurs taches"
+          ],
+          "correct": 0,
+          "solution": "Si la ligne de dépôt trempait dans l'éluant, les espèces se dissoudraient dans la cuve au lieu de migrer sur la plaque.",
+          "image": "assets/images/physique-chimie/ccm-chromatographie.svg"
+        },
+        {
+          "text": "En observant le chromatogramme à droite du schéma (références A et B, mélange C), que peut-on conclure sur la composition de C ?",
+          "type": "mcq",
+          "options": [
+            "Le mélange C contient à la fois l'espèce A et l'espèce B",
+            "Le mélange C est un corps pur ne contenant que l'espèce A",
+            "Le mélange C ne contient ni l'espèce A ni l'espèce B",
+            "Le mélange C contient une troisième espèce inconnue absente de A et B"
+          ],
+          "correct": 0,
+          "solution": "Le dépôt C s'est séparé en deux taches situées exactement aux mêmes hauteurs que la tache de A et la tache de B : C contient donc A et B.",
+          "image": "assets/images/physique-chimie/ccm-chromatographie.svg"
+        },
+        {
+          "text": "Dans une CCM, deux espèces chimiques ayant migré exactement à la même hauteur sur une même plaque peuvent correspondre à la même espèce chimique.",
+          "type": "mcq",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correct": 0,
+          "solution": "Vrai ! C'est le principe d'identification par comparaison avec des espèces de référence."
+        },
+        {
+          "text": "Dans une CCM, comment appelle-t-on le niveau maximal atteint par l'éluant en haut de la plaque ? (3 mots)",
+          "type": "text",
+          "options": [],
+          "correct": 0,
+          "accepted": [
+            "front d'élution",
+            "le front d'élution",
+            "front d'elution"
+          ],
+          "solution": "C'est le front d'élution."
+        }
+      ]
+    },
+    {
+      "category": "6. Calculs pratiques & QCM multi-réponses",
+      "notepad": true,
+      "questions": [
+        {
+          "text": "Calcul : Un « clap » est capté par deux micros distants de d = 6,8 m avec un retard Δt = 20 ms (0,020 s). Quelle est la célérité v du son ?",
+          "type": "mcq",
+          "options": [
+            "340 m·s<sup>−1</sup>",
+            "136 m·s<sup>−1</sup>",
+            "680 m·s<sup>−1</sup>",
+            "3 400 m·s<sup>−1</sup>"
+          ],
+          "correct": 0,
+          "solution": "v = d / Δt = 6,8 / 0,020 = 340 m·s⁻¹."
+        },
+        {
+          "text": "Calcul : Une onde lumineuse jaune a une période T = 2,00 × 10⁻¹⁵ s dans le vide (c = 3,00 × 10⁸ m·s⁻¹). Quelle est sa longueur d'onde λ ?",
+          "type": "mcq",
+          "options": [
+            "6,00 × 10<sup>−7</sup> m, soit 600 nm",
+            "1,50 × 10<sup>23</sup> m, soit 150 nm",
+            "6,00 × 10<sup>−9</sup> m, soit 6,00 nm",
+            "2,00 × 10<sup>−7</sup> m, soit 200 nm"
+          ],
+          "correct": 0,
+          "solution": "λ = c × T = 3,00 × 10⁸ × 2,00 × 10⁻¹⁵ = 6,00 × 10⁻⁷ m = 600 × 10⁻⁹ m = 600 nm."
+        },
+        {
+          "text": "Calcul : Une source sonore produit une intensité I = 10⁻⁷ W·m⁻² (avec I₀ = 10⁻¹² W·m⁻²). Quel est le niveau d'intensité sonore L ?",
+          "type": "mcq",
+          "options": [
+            "50 dB",
+            "70 dB",
+            "120 dB",
+            "5 dB"
+          ],
+          "correct": 0,
+          "solution": "L = 10 × log(10⁻⁷ / 10⁻¹²) = 10 × log(10⁵) = 10 × 5 = 50 dB."
+        },
+        {
+          "text": "Calcul : Un solide a une masse m = 54 g. Plongé dans une éprouvette contenant V₁ = 30 mL d'eau, le niveau monte à V₂ = 50 mL. Quelle est sa masse volumique ρ ?",
+          "type": "mcq",
+          "options": [
+            "2,7 g·mL<sup>−1</sup> (soit 2,7 g·cm<sup>−3</sup>)",
+            "1,8 g·mL<sup>−1</sup> (soit 1,8 g·cm<sup>−3</sup>)",
+            "1,08 g·mL<sup>−1</sup> (soit 1,08 g·cm<sup>−3</sup>)",
+            "0,37 g·mL<sup>−1</sup> (soit 0,37 g·cm<sup>−3</sup>)"
+          ],
+          "correct": 0,
+          "solution": "Volume du solide : V = 50 − 30 = 20 mL. Masse volumique : ρ = m / V = 54 / 20 = 2,7 g·mL⁻¹ (aluminium)."
+        },
+        {
+          "text": "Parmi les affirmations suivantes sur les ondes sonores, lesquelles sont EXACTES ?",
+          "type": "multi",
+          "options": [
+            "Le son ne se propage pas dans le vide",
+            "La célérité du son est plus grande dans l'acier que dans l'air",
+            "La hauteur d'un son dépend de sa fréquence fondamentale",
+            "Doubler l'intensité sonore I multiplie le niveau en dB par 2"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "solution": "Le son exige un milieu matériel, va plus vite dans l'acier (5 800 m·s⁻¹) que dans l'air (340 m·s⁻¹), et sa hauteur dépend de F₁. Doubler I ajoute +3 dB (et ne multiplie pas L par 2)."
+        },
+        {
+          "text": "Parmi les affirmations suivantes sur les spectres lumineux, lesquelles sont EXACTES ?",
+          "type": "multi",
+          "options": [
+            "Le domaine visible s'étend environ de 400 nm à 800 nm",
+            "Un corps chaud émet un spectre continu dont la couleur dépend de sa température",
+            "Un gaz chaud à basse pression émet un spectre de raies signature de l'entité chimique",
+            "Un laser émet une lumière polychromatique contenant toutes les couleurs"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "solution": "Le visible va de 400 à 800 nm, un corps chaud donne un spectre continu thermique, et un gaz à basse pression un spectre de raies. Un laser est monochromatique."
+        },
+        {
+          "text": "Parmi les affirmations suivantes sur les mélanges et l'identification d'espèces chimiques, lesquelles sont EXACTES ?",
+          "type": "multi",
+          "options": [
+            "Le sulfate de cuivre anhydre bleuit en présence d'eau",
+            "L'eau de chaux se trouble en présence de dioxyde de carbone (CO<sub>2</sub>)",
+            "Une bûchette incandescente se ravive dans le dioxygène (O<sub>2</sub>)",
+            "Dans une CCM, la ligne de dépôt doit être immergée sous le niveau de l'éluant"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "solution": "Les trois tests chimiques sont exacts. En CCM, la ligne de dépôt doit impérativement être placée AU-DESSUS du niveau de l'éluant."
+        }
+      ]
+    }
+  ]
+}

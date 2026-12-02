@@ -490,6 +490,25 @@
         "enzymes"
       ],
       "added": "2026-12-01"
+    },
+    {
+      "id": "physique-chimie-sons-spectres-melanges",
+      "title": "Sons, spectres lumineux et mélanges (identification)",
+      "subject": "physique-chimie",
+      "file": "data/physique-chimie/sons-spectres-melanges.json",
+      "questionsCount": 61,
+      "description": "Émission et propagation du son, analyse spectrale et décibels, spectres lumineux (continu et raies), mélanges, masse volumique (protocoles), tests chimiques et chromatographie CCM (61 questions).",
+      "tags": [
+        "physique-chimie",
+        "son",
+        "lumiere",
+        "spectres",
+        "melanges",
+        "masse-volumique",
+        "ccm",
+        "tests-identification"
+      ],
+      "added": "2026-12-02"
     }
   ],
   "tools": [
