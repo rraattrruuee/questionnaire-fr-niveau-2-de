@@ -128,7 +128,7 @@
                         </div>
                         <div id="qr-holder" class="mp-qr"><span class="mp-dim">Génération du QR code…</span></div>
                         <div id="room-code" class="mp-code">•••••</div>
-                        <button id="btn-copy" class="btn btn-ghost" type="button">📋 Copier le lien</button>
+                        <button id="btn-copy" class="btn btn-ghost" type="button"><img src="../assets/papicons/copy.svg" class="papicon" alt="" /> Copier le lien</button>
                         <div id="lan-ip-notice" class="mp-lan-notice hidden"></div>
                         <p class="mp-hint">
                             Scanne ce QR code (ou saisis le code ci-dessus) pour rejoindre la partie.
@@ -147,11 +147,11 @@
 
                             <div class="mp-modes">
                                 <button type="button" class="mp-mode active" data-mode="1">
-                                    <span class="mp-mode-title">🙋 Même question</span>
+                                    <span class="mp-mode-title"><img src="../assets/papicons/user.svg" class="papicon" alt="" /> Même question</span>
                                     <span class="mp-mode-desc">Tout le monde répond à la même question, on voit qui a calqué quoi, l'hôte fait avancer.</span>
                                 </button>
                                 <button type="button" class="mp-mode" data-mode="2">
-                                    <span class="mp-mode-title">🔀 Questions différentes</span>
+                                    <span class="mp-mode-title"><img src="../assets/papicons/shuffle.svg" class="papicon" alt="" /> Questions différentes</span>
                                     <span class="mp-mode-desc">Chacun reçoit sa propre question (sans doublon tant que possible) et joue à son rythme.</span>
                                 </button>
                             </div>
@@ -165,12 +165,12 @@
                                 <div class="mp-quizzes-header">
                                     <span>Questionnaires (sélection multiple)</span>
                                     <div class="mp-quizzes-actions">
-                                        <button type="button" id="btn-select-all-quizzes" class="btn btn-ghost btn-xs">☑️ Tout cocher</button>
-                                        <button type="button" id="btn-deselect-all-quizzes" class="btn btn-ghost btn-xs">◻️ Tout décocher</button>
+                                        <button type="button" id="btn-select-all-quizzes" class="btn btn-ghost btn-xs"><img src="../assets/papicons/checkbox-on.svg" class="papicon" alt="" /> Tout cocher</button>
+                                        <button type="button" id="btn-deselect-all-quizzes" class="btn btn-ghost btn-xs"><img src="../assets/papicons/checkbox-off.svg" class="papicon" alt="" /> Tout décocher</button>
                                     </div>
                                 </div>
                                 <div class="mp-quizzes-filter">
-                                    <input type="search" id="setup-quiz-search" placeholder="🔍 Rechercher un questionnaire…" autocomplete="off" />
+                                    <input type="search" id="setup-quiz-search" placeholder="Rechercher un questionnaire…" autocomplete="off" />
                                 </div>
                                 <div id="setup-quizzes-list" class="mp-quizzes-list" role="group" aria-label="Sélection des questionnaires">
                                     <!-- Rempli dynamiquement -->
@@ -226,7 +226,7 @@
 
                             <div class="mp-import">
                                 <label class="mp-field">
-                                    <span>📄 QuizMaster (fichier HTML exporté)</span>
+                                    <span><img src="../assets/papicons/folder.svg" class="papicon" alt="" /> QuizMaster (fichier HTML exporté)</span>
                                     <span class="mp-file-btn">
                                         Importer un questionnaire…
                                         <input type="file" id="import-quiz" accept=".html,.htm,text/html" />
@@ -235,14 +235,14 @@
                                 <p class="mp-hint" id="import-status">Colle ou génère un quiz sur la page QuizMaster, exporte-le en HTML, puis importe-le ici pour le jouer en ligne.</p>
                             </div>
 
-                            <button id="btn-start" class="btn" type="button" disabled>🚀 Lancer la partie</button>
+                            <button id="btn-start" class="btn" type="button" disabled><img src="../assets/papicons/play.svg" class="papicon" alt="" /> Lancer la partie</button>
                             <p id="setup-status" class="mp-status"></p>
                         </div>
 
                         <div id="client-wait" class="mp-wait hidden">
-                            ⏳ En attente de l'hôte… il choisit le mode et le questionnaire.
+                            <img src="../assets/papicons/clock.svg" class="papicon" alt="" /> En attente de l'hôte… il choisit le mode et le questionnaire.
                             <div class="mp-rename">
-                                <button id="btn-rename" class="btn btn-ghost" type="button">✏️ Modifier mon pseudo</button>
+                                <button id="btn-rename" class="btn btn-ghost" type="button"><img src="../assets/papicons/pen.svg" class="papicon" alt="" /> Modifier mon pseudo</button>
                                 <div id="rename-form" class="mp-rename-form hidden">
                                     <input id="rename-input" maxlength="15" autocomplete="off" spellcheck="false"
                                            placeholder="Nouveau pseudo" />
@@ -295,7 +295,7 @@
 
                     <aside class="mp-side">
                         <div class="mp-card mp-lb-card">
-                            <h3>🏆 Classement <span id="lb-live" class="mp-chip mp-chip-live">en direct</span></h3>
+                            <h3><img src="../assets/papicons/crown.svg" class="papicon" alt="" /> Classement <span id="lb-live" class="mp-chip mp-chip-live">en direct</span></h3>
                             <div id="g-lb" class="mp-lb">
                                 <p class="mp-dim">Le classement s'affichera ici.</p>
                             </div>
@@ -308,13 +308,13 @@
             <!-- ================= FINALE ================= -->
             <section id="screen-final" class="mp-screen hidden">
                 <div class="mp-hero">
-                    <h1>🏆 Scores finaux</h1>
+                    <h1><img src="../assets/papicons/crown.svg" class="papicon" alt="" /> Scores finaux</h1>
                     <p id="final-sub"></p>
                 </div>
                 <div id="podium" class="mp-podium"></div>
                 <div id="final-table" class="mp-card mp-final-table"></div>
                 <div class="mp-foot">
-                    <button id="btn-again" class="btn" type="button">🔁 Nouvelle partie</button>
+                    <button id="btn-again" class="btn" type="button"><img src="../assets/papicons/refresh.svg" class="papicon" alt="" /> Nouvelle partie</button>
                     <a class="btn btn-ghost" href="../index.html">Retour au portail</a>
                 </div>
             </section>

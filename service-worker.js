@@ -19,8 +19,8 @@ const STATIC_ASSETS = [
   "./assets/papicons/accessibility.svg",
   "./assets/papicons/add.svg",
   "./assets/papicons/alert-circle.svg",
-  "./assets/papicons/alert-triangle.svg",
   "./assets/papicons/alert.svg",
+  "./assets/papicons/alert-triangle.svg",
   "./assets/papicons/apple.svg",
   "./assets/papicons/archive.svg",
   "./assets/papicons/arrow-down-box.svg",
@@ -28,15 +28,15 @@ const STATIC_ASSETS = [
   "./assets/papicons/arrow-left-box.svg",
   "./assets/papicons/arrow-left-down-box.svg",
   "./assets/papicons/arrow-left-down.svg",
+  "./assets/papicons/arrow-left.svg",
   "./assets/papicons/arrow-left-up-box.svg",
   "./assets/papicons/arrow-left-up.svg",
-  "./assets/papicons/arrow-left.svg",
   "./assets/papicons/arrow-right-box.svg",
   "./assets/papicons/arrow-right-down-box.svg",
   "./assets/papicons/arrow-right-down.svg",
+  "./assets/papicons/arrow-right.svg",
   "./assets/papicons/arrow-right-up-box.svg",
   "./assets/papicons/arrow-right-up.svg",
-  "./assets/papicons/arrow-right.svg",
   "./assets/papicons/arrow-up-box.svg",
   "./assets/papicons/arrow-up.svg",
   "./assets/papicons/bell.svg",
@@ -46,9 +46,11 @@ const STATIC_ASSETS = [
   "./assets/papicons/butterfly.svg",
   "./assets/papicons/calendar.svg",
   "./assets/papicons/camera.svg",
-  "./assets/papicons/car.svg",
   "./assets/papicons/card.svg",
+  "./assets/papicons/car.svg",
   "./assets/papicons/chair.svg",
+  "./assets/papicons/checkbox-off.svg",
+  "./assets/papicons/checkbox-on.svg",
   "./assets/papicons/check.svg",
   "./assets/papicons/chevron-down.svg",
   "./assets/papicons/chevron-left.svg",
@@ -58,6 +60,7 @@ const STATIC_ASSETS = [
   "./assets/papicons/code.svg",
   "./assets/papicons/coefficient.svg",
   "./assets/papicons/color-theme.svg",
+  "./assets/papicons/copy.svg",
   "./assets/papicons/cross.svg",
   "./assets/papicons/crown.svg",
   "./assets/papicons/cutlery.svg",
@@ -111,7 +114,9 @@ const STATIC_ASSETS = [
   "./assets/papicons/private_papillon-icon.svg",
   "./assets/papicons/pronote.svg",
   "./assets/papicons/qr-code.svg",
+  "./assets/papicons/refresh.svg",
   "./assets/papicons/search.svg",
+  "./assets/papicons/shuffle.svg",
   "./assets/papicons/skolengo.svg",
   "./assets/papicons/sparkles.svg",
   "./assets/papicons/sprite.svg",
@@ -126,8 +131,8 @@ const STATIC_ASSETS = [
   "./assets/papicons/sub-ses.svg",
   "./assets/papicons/sub-snat.svg",
   "./assets/papicons/sub-svt.svg",
-  "./assets/papicons/sun.svg",
   "./assets/papicons/sunrise.svg",
+  "./assets/papicons/sun.svg",
   "./assets/papicons/tasks.svg",
   "./assets/papicons/text-bubble.svg",
   "./assets/papicons/trash.svg",
@@ -195,7 +200,7 @@ const STATIC_ASSETS = [
 // END_ASSETS
 
 const CACHE_PREFIX = "quiz-cache-";
-const CACHE_NAME = "quiz-cache-1796244906";
+const CACHE_NAME = "quiz-cache-1796245404";
 const META_KEY = "__cache-meta__";
 
 function notifyClients(msg) {

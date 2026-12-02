@@ -64,25 +64,29 @@
     if (cls) el.classList.add(cls);
   }
 
+  function mpIcon(name) {
+    return '<img src="../assets/papicons/' + name + '.svg" class="papicon" alt="" />';
+  }
+
   function updateNetStatus(state) {
     var el = $("net-status");
     if (!el) return;
     if (S.netMode === "lan") {
-      el.textContent = "🏠 LAN direct";
+      el.innerHTML = mpIcon("home") + " LAN direct";
       el.classList.remove("is-off");
       bumpClass(el);
       return;
     }
     if (!navigator.onLine) {
-      el.textContent = "📴 Hors ligne";
+      el.innerHTML = mpIcon("globe-cross") + " Hors ligne";
       el.classList.add("is-off");
       return;
     }
     if (state === "reconnecting" || (S.peer && S.peer.disconnected)) {
-      el.textContent = "🔄 Reconnexion serveur…";
+      el.innerHTML = mpIcon("refresh") + " Reconnexion serveur…";
       el.classList.remove("is-off");
     } else {
-      el.textContent = "🌐 En ligne";
+      el.innerHTML = mpIcon("globe") + " En ligne";
       el.classList.remove("is-off");
     }
     bumpClass(el);
@@ -559,7 +563,7 @@
     var startBtn = $("btn-start");
     if (startBtn && S.role === "host") {
       startBtn.disabled = !S.started ? activePlayers().length < 1 : true;
-      startBtn.textContent = S.started ? "Partie en cours…" : "🚀 Lancer la partie";
+      startBtn.innerHTML = S.started ? "Partie en cours…" : mpIcon("play") + " Lancer la partie";
     }
   }
 
@@ -735,26 +739,26 @@
   function renderReveal(data) {
     // data: {rows:[{n, ans, ok, pts}], correct, solution}
     var box = $("g-reveal");
-    var html = "<h4>📋 Qui a calqué quoi ?</h4>";
+    var html = "<h4>" + mpIcon("tasks") + " Qui a calqué quoi ?</h4>";
     html += '<table class="mp-table"><tr><th>Joueur</th><th>Réponse</th><th></th><th>Points</th></tr>';
     (data.rows || []).forEach(function (r) {
       html +=
         "<tr><td>" + esc(r.n) + "</td>" +
         "<td>" + (r.ans == null ? '<span class="muted">Pas de réponse</span>' : esc(r.ans)) + "</td>" +
         '<td class="' + (r.ans == null ? "muted" : r.ok ? "ok" : "ko") + '">' +
-        (r.ans == null ? "—" : '<span class="mp-ico">' + (r.ok ? "✅" : "❌") + "</span>") + "</td>" +
+        (r.ans == null ? "—" : '<span class="mp-ico">' + mpIcon(r.ok ? "check" : "cross") + "</span>") + "</td>" +
         '<td class="' + (r.pts > 0 ? "ok" : "muted") + '">' +
         (r.ans == null ? "—" : "+" + fmtScore(r.pts)) + "</td></tr>";
     });
     html += "</table>";
     if (data.correct) {
-      html += '<div class="mp-correct-answer">✅ Bonne réponse : ' + esc(data.correct) + "</div>";
+      html += '<div class="mp-correct-answer">' + mpIcon("check") + " Bonne réponse : " + esc(data.correct) + "</div>";
     }
     if (data.solution) {
       html += '<div class="solution">' + data.solution + "</div>";
     }
     if (S.role === "client") {
-      html += '<p class="mp-dim" style="margin:.7rem 0 0">⏳ En attente de l\'hôte pour la question suivante…</p>';
+      html += '<p class="mp-dim" style="margin:.7rem 0 0">' + mpIcon("clock") + " En attente de l'hôte pour la question suivante…</p>";
     }
     box.innerHTML = html;
     box.classList.remove("hidden");
@@ -779,11 +783,11 @@
     fb.classList.remove("hidden", "feedback-correct", "feedback-incorrect");
     var sol = solution ? '<div class="solution">' + solution + "</div>" : "";
     if (ok) {
-      fb.innerHTML = '<div class="feedback-title">✅ Bravo !</div>' + sol;
+      fb.innerHTML = '<div class="feedback-title">' + mpIcon("check") + " Bravo !</div>" + sol;
       fb.classList.add("feedback-correct");
     } else {
       fb.innerHTML =
-        '<div class="feedback-title">❌ Faux.</div>' +
+        '<div class="feedback-title">' + mpIcon("cross") + " Faux.</div>" +
         (correct ? '<div class="feedback-answer">Bonne réponse : ' + esc(correct) + "</div>" : "") +
         sol;
       fb.classList.add("feedback-incorrect");
@@ -842,10 +846,10 @@
     var netBadge = $("lobby-net-badge");
     if (netBadge) {
       if (S.netMode === "lan") {
-        netBadge.textContent = "🏠 Mode Réseau Local (LAN)";
+        netBadge.innerHTML = mpIcon("home") + " Mode Réseau Local (LAN)";
         netBadge.style.color = "var(--accent, #3b82f6)";
       } else {
-        netBadge.textContent = "🌐 Mode Internet";
+        netBadge.innerHTML = mpIcon("globe") + " Mode Internet";
         netBadge.style.color = "var(--success, #10b981)";
       }
     }
@@ -1685,7 +1689,7 @@
 
         showScreen("screen-game");
         $("g-quiz").textContent = S.quizTitle + " · " + S.catLabel;
-        $("g-mode").textContent = S.mode === 1 ? "🙋 Même question" : "🔀 Questions différentes";
+        $("g-mode").innerHTML = S.mode === 1 ? mpIcon("user") + " Même question" : mpIcon("shuffle") + " Questions différentes";
         $("g-host-note").classList.toggle("hidden", S.hostAsPlayer);
         $("g-side-note").classList.toggle("hidden", S.mode !== 2);
         resetQuestionUI();
@@ -2023,7 +2027,7 @@
     broadcast({ t: "R" });
     showScreen("screen-lobby");
     $("btn-start").disabled = activePlayers().length < 1;
-    $("btn-start").textContent = "🚀 Lancer la partie";
+    $("btn-start").innerHTML = mpIcon("play") + " Lancer la partie";
     setStatus($("lobby-status"), "Partie terminée — réglage d'une nouvelle partie.");
     renderPlayers();
   }
@@ -2224,7 +2228,7 @@
         S.catLabel = msg.catLabel;
         showScreen("screen-game");
         if (msg.title) $("g-quiz").textContent = msg.title + (msg.catLabel ? " · " + msg.catLabel : "");
-        if (msg.mode) $("g-mode").textContent = S.mode === 1 ? "🙋 Même question" : "🔀 Questions différentes";
+        if (msg.mode) $("g-mode").innerHTML = S.mode === 1 ? mpIcon("user") + " Même question" : mpIcon("shuffle") + " Questions différentes";
         $("g-host-note").classList.add("hidden");
         $("g-side-note").classList.add("hidden");
         // Si une question est déjà arrivée et affichée, ne pas la détruire !
@@ -2247,7 +2251,7 @@
         if (msg.catLabel) S.catLabel = msg.catLabel;
         if (msg.mode) S.mode = msg.mode;
         if (S.quizTitle) $("g-quiz").textContent = S.quizTitle + (S.catLabel ? " · " + S.catLabel : "");
-        if (S.mode) $("g-mode").textContent = S.mode === 1 ? "🙋 Même question" : "🔀 Questions différentes";
+        if (S.mode) $("g-mode").innerHTML = S.mode === 1 ? mpIcon("user") + " Même question" : mpIcon("shuffle") + " Questions différentes";
         $("g-host-note").classList.add("hidden");
         $("g-side-note").classList.add("hidden");
 
@@ -2269,7 +2273,7 @@
         S.lastProg = msg.d + "/" + (msg.total != null ? msg.total : msg.t);
         if (S.clientQ && S.clientQ.submitted) {
           $("g-wait").textContent =
-            "✅ Réponse envoyée ! En attente des autres joueurs… (" + S.lastProg + ")";
+            mpIcon("check") + " Réponse envoyée ! En attente des autres joueurs… (" + S.lastProg + ")";
         }
         break;
 
@@ -2348,7 +2352,7 @@
     if (S.mode === 1) {
       // si tout le monde a répondu, hostOnAnswer a déjà révélé ; sinon on attend
       if (S.phase === "answering") {
-        $("g-wait").textContent = "✅ Ta réponse est enregistrée ! En attente des autres…";
+        $("g-wait").innerHTML = mpIcon("check") + " Ta réponse est enregistrée ! En attente des autres…";
         $("g-wait").classList.remove("hidden");
       }
     }
@@ -2370,8 +2374,8 @@
     S.conn.send({ t: "A", a: a });
     $("g-wait").textContent =
       S.mode === 1
-        ? "✅ Réponse envoyée ! En attente des autres joueurs… (" + S.lastProg + ")"
-        : "✅ Réponse envoyée ! Correction…";
+        ? mpIcon("check") + " Réponse envoyée ! En attente des autres joueurs… (" + S.lastProg + ")"
+        : mpIcon("check") + " Réponse envoyée ! Correction…";
     $("g-wait").classList.remove("hidden");
   }
 
