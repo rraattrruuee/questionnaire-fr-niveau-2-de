@@ -1349,11 +1349,12 @@
     });
     var matSel = $("setup-matiere");
     if (matSel) {
-      var matHtml = '<option value="__all__">🌍 Toutes les matières</option>';
+      var matHtml = '<option value="__all__">Toutes les matières</option>';
       CFG.subjects.forEach(function (s) {
         if (!bySubject[s.id]) return;
+        var iconText = (s.icon && !/\.svg$/i.test(s.icon)) ? s.icon + " " : "";
         matHtml += '<option value="' + esc(s.id) + '">' +
-          esc((s.icon || "📁") + " " + s.name) + " (" + bySubject[s.id].length + ")</option>";
+          esc(iconText + s.name) + " (" + bySubject[s.id].length + ")</option>";
       });
       matSel.innerHTML = matHtml;
       matSel.onchange = renderQuizList;
@@ -1429,13 +1430,22 @@
       var html = "";
       list.forEach(function (q) {
         var s = subjectsById[q.subject];
-        var icon = (s && s.icon) ? s.icon : '<img src="../assets/papicons/folder.svg" class="papicon" alt="" />';
+        var iconHtml = '<img src="../assets/papicons/folder.svg" class="papicon" alt="" />';
+        if (s && s.icon) {
+          if (/\.svg$/i.test(s.icon)) {
+            iconHtml = '<img src="../' + esc(s.icon) + '" class="papicon" alt="" />';
+          } else if (s.icon.indexOf("<") !== -1) {
+            iconHtml = s.icon;
+          } else {
+            iconHtml = esc(s.icon);
+          }
+        }
         var isChecked = selectedQuizIds.has(q.id);
         var count = q.questionsCount || (q.cats ? countQuizQuestions(q.cats) : "?");
         var subName = s ? s.name : (q.subject === "__imported__" ? "Quiz importé" : q.subject || "Général");
         html += '<label class="mp-quiz-item' + (isChecked ? " is-checked" : "") + '" data-quiz-id="' + esc(q.id) + '">' +
           '<input type="checkbox" class="mp-quiz-checkbox" value="' + esc(q.id) + '"' + (isChecked ? " checked" : "") + ' />' +
-          '<span class="mp-quiz-item-icon">' + (icon.indexOf("<") !== -1 ? icon : esc(icon)) + '</span>' +
+          '<span class="mp-quiz-item-icon">' + iconHtml + '</span>' +
           '<div class="mp-quiz-item-info">' +
             '<div class="mp-quiz-item-title">' + esc(q.title) + '</div>' +
             '<div class="mp-quiz-item-sub">' + esc(subName) + ' · ' + count + ' questions</div>' +
