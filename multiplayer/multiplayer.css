@@ -6,9 +6,11 @@
    ============================================================ */
 
 .mp-wrap {
+  width: 100%;
   max-width: 1040px;
   margin: 0 auto;
   padding: 1.6rem 1rem 3rem;
+  box-sizing: border-box;
 }
 
 .mp-screen {
@@ -41,11 +43,14 @@
 /* ---------- Cartes ---------- */
 .mp-cards {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 1.1rem;
 }
 
 .mp-card {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
@@ -171,12 +176,18 @@
 /* ---------- Lobby ---------- */
 .mp-lobby-grid {
   display: grid;
-  grid-template-columns: 1fr 1.15fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
   gap: 1.1rem;
   align-items: start;
 }
 
 .mp-qr-card { text-align: center; }
+
+.mp-qr-wrap {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+}
 
 .mp-qr {
   background: #ffffff;
@@ -185,9 +196,154 @@
   display: inline-block;
   min-width: 200px;
   min-height: 200px;
+  cursor: zoom-in;
 }
 
 .mp-qr img { display: block; margin: 0 auto; }
+
+.mp-qr-expand-btn {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.38rem 0.6rem;
+  border: 1px solid rgba(15, 23, 42, 0.18);
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.84);
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(6px);
+  transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+}
+
+.mp-qr-expand-btn:hover {
+  transform: scale(1.05);
+  background: var(--primary);
+  color: var(--primary-contrast);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.32);
+}
+
+.mp-qr-expand-btn .papicon {
+  width: 0.95rem;
+  height: 0.95rem;
+  filter: brightness(0) invert(1);
+}
+
+/* ---------- Modal QR code plein écran ---------- */
+.mp-qr-fs-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background: rgba(8, 12, 24, 0.88);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+[data-theme="light"] .mp-qr-fs-overlay {
+  background: rgba(15, 23, 42, 0.72);
+}
+
+.mp-qr-fs-overlay::backdrop {
+  background: rgba(8, 12, 24, 0.94);
+}
+
+.mp-qr-fs-overlay.hidden {
+  display: none;
+}
+
+.mp-qr-fs-panel {
+  position: relative;
+  width: min(94vw, 560px);
+  max-height: 94vh;
+  overflow-y: auto;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.48);
+  padding: 1.5rem 1.6rem 1.6rem;
+  text-align: center;
+  animation: mpFade 0.2s ease;
+}
+
+.mp-qr-fs-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.mp-qr-fs-head h3 {
+  margin: 0;
+  font-size: 1.15rem;
+  color: var(--text);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.mp-qr-fs-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.mp-qr-fs-close:hover {
+  background: var(--danger, #ef4444);
+  color: #ffffff;
+  border-color: transparent;
+  transform: scale(1.06);
+}
+
+.mp-qr-fs-box {
+  background: #ffffff;
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.22);
+}
+
+.mp-qr-fs-box img {
+  display: block;
+  width: min(68vmin, 420px);
+  height: min(68vmin, 420px);
+  image-rendering: pixelated;
+}
+
+.mp-qr-fs-code {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: clamp(1.8rem, 5vw, 2.7rem);
+  font-weight: 800;
+  letter-spacing: 10px;
+  color: var(--primary);
+  margin: 1rem 0 0.4rem;
+  text-shadow: var(--glow);
+  user-select: all;
+}
 
 .mp-code {
   font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;

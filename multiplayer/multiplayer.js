@@ -838,6 +838,8 @@
     $("host-setup").classList.remove("hidden");
     $("client-wait").classList.add("hidden");
     $("qr-holder").classList.remove("hidden");
+    var qrWrap = $("qr-wrap");
+    if (qrWrap) qrWrap.classList.remove("hidden");
     $("btn-copy").classList.remove("hidden");
     $("lobby-title").textContent = "Partie créée !";
     $("room-code").textContent = S.code;
@@ -1227,17 +1229,20 @@
   }
 
   function renderQR() {
+    var btnFs = $("btn-qr-fullscreen");
     ensureQR()
       .then(function () {
         var qr = window.qrcode(0, "M");
         qr.addData(S.joinUrl);
         qr.make();
         $("qr-holder").innerHTML = qr.createImgTag(5, 8);
+        if (btnFs) btnFs.classList.remove("hidden");
       })
       .catch(function () {
         $("qr-holder").innerHTML =
           '<span class="mp-dim">QR code indisponible — partage le code : <strong>' +
           esc(S.code) + "</strong></span>";
+        if (btnFs) btnFs.classList.add("hidden");
       });
   }
 
@@ -2109,6 +2114,10 @@
           $("host-setup").classList.add("hidden");
           $("client-wait").classList.remove("hidden");
           $("qr-holder").classList.add("hidden");
+          var qrWrap = $("qr-wrap");
+          if (qrWrap) qrWrap.classList.add("hidden");
+          var btnFs = $("btn-qr-fullscreen");
+          if (btnFs) btnFs.classList.add("hidden");
           $("btn-copy").classList.add("hidden");
           $("lobby-title").textContent = "Connecté à la partie !";
           $("room-code").textContent = code;
@@ -2855,6 +2864,86 @@
       $("join-code").value = room.toUpperCase();
       setTimeout(function () { $("join-name").focus(); }, 250);
     }
+
+    // QR code plein écran
+    var qrModal = $("qr-fullscreen-modal");
+    var qrFsBox = $("qr-fs-box");
+    var qrFsCode = $("qr-fs-code");
+    var qrFsClose = $("qr-fs-close");
+    var btnQrFs = $("btn-qr-fullscreen");
+    var qrHolderEl = $("qr-holder");
+
+    function openQrFullscreen() {
+      if (!qrModal || !qrFsBox) return;
+      if (typeof window.qrcode === "function" && S.joinUrl) {
+        try {
+          var qr = window.qrcode(0, "M");
+          qr.addData(S.joinUrl);
+          qr.make();
+          qrFsBox.innerHTML = qr.createImgTag(12, 12);
+        } catch (e) {
+          var fallbackImg = qrHolderEl ? qrHolderEl.querySelector("img") : null;
+          if (!fallbackImg) return;
+          qrFsBox.innerHTML = "";
+          qrFsBox.appendChild(fallbackImg.cloneNode(true));
+        }
+      } else {
+        var img = qrHolderEl ? qrHolderEl.querySelector("img") : null;
+        if (!img) return;
+        qrFsBox.innerHTML = "";
+        qrFsBox.appendChild(img.cloneNode(true));
+      }
+      if (qrFsCode) qrFsCode.textContent = S.code || "•••••";
+      qrModal.classList.remove("hidden");
+      if (qrModal.requestFullscreen) {
+        try {
+          var p = qrModal.requestFullscreen();
+          if (p && typeof p.catch === "function") p.catch(function () {});
+        } catch (e) {}
+      }
+      if (qrFsClose) qrFsClose.focus();
+    }
+
+    function closeQrFullscreen() {
+      if (!qrModal) return;
+      qrModal.classList.add("hidden");
+      if (document.fullscreenElement === qrModal && document.exitFullscreen) {
+        try {
+          var p = document.exitFullscreen();
+          if (p && typeof p.catch === "function") p.catch(function () {});
+        } catch (e) {}
+      }
+    }
+
+    if (btnQrFs) {
+      btnQrFs.addEventListener("click", function (e) {
+        e.stopPropagation();
+        openQrFullscreen();
+      });
+    }
+    if (qrHolderEl) {
+      qrHolderEl.addEventListener("click", function () {
+        if (!qrHolderEl.classList.contains("hidden") && qrHolderEl.querySelector("img")) {
+          openQrFullscreen();
+        }
+      });
+    }
+    if (qrFsClose) qrFsClose.addEventListener("click", closeQrFullscreen);
+    if (qrModal) {
+      qrModal.addEventListener("click", function (e) {
+        if (e.target === qrModal) closeQrFullscreen();
+      });
+    }
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && qrModal && !qrModal.classList.contains("hidden")) {
+        closeQrFullscreen();
+      }
+    });
+    document.addEventListener("fullscreenchange", function () {
+      if (!document.fullscreenElement && qrModal && !qrModal.classList.contains("hidden")) {
+        qrModal.classList.add("hidden");
+      }
+    });
   }
 
   /* ============================================================

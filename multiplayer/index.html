@@ -135,7 +135,12 @@
                         <div class="mp-lobby-badge-wrap">
                             <span id="lobby-net-badge" class="mp-chip"><img src="../assets/papicons/globe.svg" class="papicon" alt="" /> Mode Internet</span>
                         </div>
-                        <div id="qr-holder" class="mp-qr"><span class="mp-dim">Génération du QR code…</span></div>
+                        <div id="qr-wrap" class="mp-qr-wrap">
+                            <div id="qr-holder" class="mp-qr" title="Cliquer pour agrandir en plein écran"><span class="mp-dim">Génération du QR code…</span></div>
+                            <button id="btn-qr-fullscreen" class="mp-qr-expand-btn hidden" type="button" title="Agrandir le QR code en plein écran" aria-label="Agrandir le QR code en plein écran">
+                                <img src="../assets/papicons/arrow-right-up-box.svg" class="papicon" alt="" /> Plein écran
+                            </button>
+                        </div>
                         <div id="room-code" class="mp-code">•••••</div>
                         <button id="btn-copy" class="btn btn-ghost" type="button"><img src="../assets/papicons/copy.svg" class="papicon" alt="" /> Copier le lien</button>
                         <div id="lan-ip-notice" class="mp-lan-notice hidden"></div>
@@ -348,6 +353,19 @@
                 </div>
                 <p id="scan-status" class="mp-status" role="status">Ouverture de la caméra…</p>
                 <p class="mp-dim">Pointe la caméra vers le QR code affiché sur l'écran de l'hôte.</p>
+            </div>
+        </div>
+
+        <!-- ================= QR CODE PLEIN ÉCRAN ================= -->
+        <div id="qr-fullscreen-modal" class="mp-qr-fs-overlay hidden" role="dialog" aria-modal="true" aria-label="QR code en plein écran">
+            <div class="mp-qr-fs-panel">
+                <div class="mp-qr-fs-head">
+                    <h3><img src="../assets/papicons/qr-code.svg" class="papicon" alt="" /> Rejoindre la partie</h3>
+                    <button id="qr-fs-close" class="mp-qr-fs-close" type="button" aria-label="Fermer le plein écran">✕</button>
+                </div>
+                <div id="qr-fs-box" class="mp-qr-fs-box"></div>
+                <div id="qr-fs-code" class="mp-qr-fs-code">•••••</div>
+                <p class="mp-hint">Scanne ce QR code ou saisis le code ci-dessus pour rejoindre la partie.</p>
             </div>
         </div>
 
