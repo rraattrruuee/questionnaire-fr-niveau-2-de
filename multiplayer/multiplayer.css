@@ -184,8 +184,10 @@
 .mp-qr-card { text-align: center; }
 
 .mp-qr-wrap {
-  position: relative;
-  display: inline-block;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
   max-width: 100%;
 }
 
@@ -202,38 +204,30 @@
 .mp-qr img { display: block; margin: 0 auto; }
 
 .mp-qr-expand-btn {
-  position: absolute;
-  right: 10px;
-  bottom: 10px;
-  z-index: 3;
   display: inline-flex;
   align-items: center;
-  gap: 0.35rem;
-  padding: 0.38rem 0.6rem;
-  border: 1px solid rgba(15, 23, 42, 0.18);
+  gap: 0.4rem;
+  padding: 0.48rem 0.9rem;
+  border: 1px solid var(--border-strong);
   border-radius: 999px;
-  background: rgba(15, 23, 42, 0.84);
-  color: #ffffff;
-  font-size: 0.78rem;
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 0.85rem;
   font-weight: 700;
-  line-height: 1;
+  line-height: 1.2;
   cursor: pointer;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
-  backdrop-filter: blur(6px);
-  transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+  transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
 
 .mp-qr-expand-btn:hover {
-  transform: scale(1.05);
-  background: var(--primary);
-  color: var(--primary-contrast);
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.32);
+  transform: translateY(-1px);
+  border-color: var(--primary);
+  color: var(--primary);
 }
 
 .mp-qr-expand-btn .papicon {
-  width: 0.95rem;
-  height: 0.95rem;
-  filter: brightness(0) invert(1);
+  width: 1rem;
+  height: 1rem;
 }
 
 /* ---------- Modal QR code plein écran ---------- */
