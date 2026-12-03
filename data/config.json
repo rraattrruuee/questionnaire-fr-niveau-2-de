@@ -531,6 +531,14 @@
   ],
   "tools": [
     {
+      "id": "paragraphe-argumente",
+      "title": "Paragraphe Argumente - Redaction & Correction IA (/100)",
+      "description": "Redigez un paragraphe argumente en 5 etapes ou par photo (OCR IA), generez un prompt de correction sur 100 points et visualisez les corrections en couleur",
+      "url": "paragraphe-argumente.html",
+      "icon": "assets/papicons/pen.svg",
+      "color": "#3b82f6"
+    },
+    {
       "id": "quizmaster",
       "title": "QuizMaster Dynamique - Generateur & Importateur",
       "description": "Generez des questionnaires via IA, importez des JSON, testez et exportez en HTML autonome",

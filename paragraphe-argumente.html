@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Paragraphe Argumenté & Correction IA — Questionnaires 2nde</title>
+        <meta
+            name="description"
+            content="Rédige ton paragraphe argumenté en français étape par étape, importe une photo de ta copie (OCR via IA), génère un prompt de correction sur 100 points et visualise les corrections en couleur."
+        />
+        <link rel="canonical" href="https://rraattrruuee.github.io/questionnaire-fr-niveau-2-de/paragraphe-argumente.html" />
+        <link rel="icon" type="image/svg+xml" href="quiz_icon.svg" />
+        <link rel="icon" type="image/png" href="quiz_icon.png" />
+        <link rel="manifest" href="manifest.json" />
+        <meta name="theme-color" content="#0b0f1c" />
+        <script>
+            (function () {
+                try {
+                    var t = localStorage.getItem("theme-preference");
+                    if (t !== "light" && t !== "dark") {
+                        t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+                    }
+                    document.documentElement.setAttribute("data-theme", t);
+                    document.documentElement.style.colorScheme = t;
+                } catch (e) {}
+            })();
+        </script>
+        <link rel="stylesheet" href="css/theme.css" />
+        <link rel="stylesheet" href="css/paragraphe.css" />
+    </head>
+    <body>
+        <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+        <header class="topbar">
+            <div class="topbar-inner">
+                <a class="brand" href="index.html">
+                    <img src="quiz_icon.svg" alt="" width="30" height="30" />
+                    <span>Questionnaires <span class="brand-sub">2nde</span></span>
+                </a>
+                <div class="topbar-actions">
+                    <a class="btn btn-ghost btn-sm" href="index.html">
+                        <img src="assets/papicons/arrow-left.svg" class="papicon" alt="" /> Portail
+                    </a>
+                    <button class="theme-toggle" type="button" data-theme-toggle>
+                        <span class="theme-toggle-icon" aria-hidden="true"></span>
+                        <span class="theme-toggle-label">Thème clair</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <main id="main-content" class="pa-wrap" tabindex="-1">
+            <section class="pa-hero">
+                <h1>
+                    <img src="assets/papicons/pen.svg" class="papicon" alt="" />
+                    Atelier Paragraphe Argumenté &amp; Correction IA
+                </h1>
+                <p>
+                    Renseigne ton sujet et ton thème (ou scanne ton sujet par photo), rédige ton paragraphe ou importe ta copie en OCR, puis obtiens une correction détaillée sur <strong>100 points</strong> avec surlignage visuel.
+                </p>
+            </section>
+
+            <!-- ================= ÉTAPE 1 : SUJET & THÈME ================= -->
+            <section class="pa-card" aria-labelledby="sec-subject-title">
+                <div class="pa-card-head">
+                    <h2 id="sec-subject-title">
+                        <img src="assets/papicons/tasks.svg" class="papicon" alt="" />
+                        1. Sujet &amp; Thème
+                    </h2>
+                </div>
+
+                <div class="pa-field">
+                    <label for="step-sujet">Sujet / Consigne / Question posée (tu peux coller tout l'énoncé)</label>
+                    <textarea id="step-sujet" style="min-height: 95px;" placeholder="Colle ou écris ici le sujet complet, la consigne ou la question posée..."></textarea>
+                </div>
+
+                <details class="pa-ocr-box" style="margin-bottom: 0.9rem;">
+                    <summary style="cursor:pointer; font-weight:700; color:var(--text);">
+                        <img src="assets/papicons/camera.svg" class="papicon" alt="" />
+                        Importer le sujet depuis une photo (OCR via IA)
+                    </summary>
+                    <ol class="pa-ocr-steps">
+                        <li>Sélectionne éventuellement la photo du sujet pour la vérifier.</li>
+                        <li>Clique sur <strong>« Générer le prompt OCR du sujet »</strong> puis copie-le.</li>
+                        <li>Colle la photo du sujet + ce prompt dans ton IA préférée.</li>
+                        <li>Colle le JSON renvoyé ci-dessous pour remplir automatiquement le sujet.</li>
+                    </ol>
+                    <div class="pa-ocr-preview-wrap">
+                        <label class="btn btn-ghost btn-sm" style="cursor:pointer;">
+                            <img src="assets/papicons/camera.svg" class="papicon" alt="" /> Aperçu du sujet (optionnel)
+                            <input type="file" id="subject-ocr-image-input" accept="image/*" style="display:none;" />
+                        </label>
+                        <img id="subject-ocr-preview-img" class="pa-ocr-preview hidden" alt="Aperçu du sujet" />
+                    </div>
+                    <div class="pa-actions-row" style="margin: 0.75rem 0;">
+                        <button type="button" id="btn-generate-subject-ocr-prompt" class="btn btn-sm">
+                            <img src="assets/papicons/sparkles.svg" class="papicon" alt="" />
+                            Générer le prompt OCR du sujet
+                        </button>
+                    </div>
+                    <div class="pa-field" style="margin-bottom: 0.5rem;">
+                        <label for="subject-ocr-json-input">Colle ici le JSON OCR du sujet :</label>
+                        <textarea
+                            id="subject-ocr-json-input"
+                            style="min-height: 76px; font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace; font-size: 0.83rem;"
+                            placeholder='{ "sujet_transcrit": "Énoncé du sujet lu sur l&#39;image..." }'
+                        ></textarea>
+                    </div>
+                    <button type="button" id="btn-import-subject-ocr-json" class="btn btn-ghost btn-sm">
+                        <img src="assets/papicons/check.svg" class="papicon" alt="" />
+                        Importer le sujet transcrit
+                    </button>
+                    <p id="subject-ocr-status" class="pa-status" role="status"></p>
+                </details>
+
+                <div class="pa-field" style="margin-bottom: 0;">
+                    <label for="step-these">Thème (facultatif)</label>
+                    <input id="step-these" type="text" placeholder="Ex : La poésie du XIXe au XXIe siècle, l'argumentation, le théâtre..." />
+                </div>
+            </section>
+
+            <!-- ================= ÉTAPE 2 : RÉDACTION OU IMAGE OCR ================= -->
+            <section class="pa-card" aria-labelledby="sec-write-title">
+                <div class="pa-card-head">
+                    <h2 id="sec-write-title">
+                        <img src="assets/papicons/pen-alt.svg" class="papicon" alt="" />
+                        2. Rédiger mon texte ou importer une image (OCR)
+                    </h2>
+                </div>
+
+                <div class="pa-mode-tabs" role="tablist" aria-label="Mode de saisie du texte">
+                    <button type="button" class="pa-mode-tab active" id="tab-mode-write" role="tab" aria-selected="true">
+                        <img src="assets/papicons/pen.svg" class="papicon" alt="" /> Écrire / Modifier mon texte
+                    </button>
+                    <button type="button" class="pa-mode-tab" id="tab-mode-ocr" role="tab" aria-selected="false">
+                        <img src="assets/papicons/camera.svg" class="papicon" alt="" /> Photo / Image (OCR via IA)
+                    </button>
+                </div>
+
+                <div id="panel-write">
+                    <div class="pa-field">
+                        <label for="essay-editor">Ton paragraphe argumenté</label>
+                        <textarea
+                            id="essay-editor"
+                            class="pa-editor-box"
+                            placeholder="Écris ou modifie ici ton paragraphe argumenté complet..."
+                        ></textarea>
+                        <div class="pa-stats-bar">
+                            <span id="essay-stats">0 mot · 0 phrase · 0 caractère</span>
+                            <button type="button" id="btn-clear-all" class="btn btn-ghost btn-xs">
+                                <img src="assets/papicons/trash.svg" class="papicon" alt="" /> Tout effacer
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="panel-ocr" class="hidden">
+                    <div class="pa-ocr-box">
+                        <strong>
+                            <img src="assets/papicons/gallery.svg" class="papicon" alt="" />
+                            Étape A : Transcrire ta copie manuscrite (OCR seul)
+                        </strong>
+                        <ol class="pa-ocr-steps">
+                            <li>Sélectionne éventuellement ton image ci-dessous pour la vérifier (elle reste 100 % sur ton appareil).</li>
+                            <li>Clique sur <strong>« Générer le prompt OCR (transcription) »</strong> puis copie-le.</li>
+                            <li>Ouvre ton IA préférée, <strong>colle ton image + ce prompt</strong> : l'IA va uniquement transcrire ton texte en JSON.</li>
+                            <li>Colle ce JSON ci-dessous pour charger le texte dans l'éditeur, le vérifier, puis passer à la <strong>correction (/100) à l'étape 3</strong>.</li>
+                        </ol>
+                        <div class="pa-ocr-preview-wrap">
+                            <label class="btn btn-ghost btn-sm" style="cursor:pointer;">
+                                <img src="assets/papicons/camera.svg" class="papicon" alt="" /> Aperçu d'image (optionnel)
+                                <input type="file" id="ocr-image-input" accept="image/*" style="display:none;" />
+                            </label>
+                            <img id="ocr-preview-img" class="pa-ocr-preview hidden" alt="Aperçu de la copie" />
+                        </div>
+                    </div>
+                    <div class="pa-actions-row" style="margin-bottom:0.9rem;">
+                        <button type="button" id="btn-generate-ocr-prompt" class="btn">
+                            <img src="assets/papicons/sparkles.svg" class="papicon" alt="" />
+                            Générer le prompt OCR (transcription)
+                        </button>
+                    </div>
+                    <div class="pa-field">
+                        <label for="ocr-json-input">Étape B : Colle ici le JSON de transcription OCR renvoyé par l'IA</label>
+                        <textarea
+                            id="ocr-json-input"
+                            style="min-height: 95px; font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace; font-size: 0.84rem;"
+                            placeholder='{ "texte_transcrit": "Le texte lu sur ta copie..." }'
+                        ></textarea>
+                    </div>
+                    <button type="button" id="btn-import-ocr-json" class="btn btn-ghost">
+                        <img src="assets/papicons/check.svg" class="papicon" alt="" />
+                        Importer le texte transcrit dans l'éditeur
+                    </button>
+                    <p id="ocr-status" class="pa-status" role="status"></p>
+                </div>
+            </section>
+
+            <!-- ================= ÉTAPE 3 : PROMPT DE CORRECTION /100 ================= -->
+            <section class="pa-card" aria-labelledby="sec-prompt-title">
+                <div class="pa-card-head">
+                    <h2 id="sec-prompt-title">
+                        <img src="assets/papicons/sparkles.svg" class="papicon" alt="" />
+                        3. Prompt de correction détaillée (/100 points)
+                    </h2>
+                </div>
+                <p class="pa-muted">
+                    Quand tu as fini d'écrire ton paragraphe, clique sur le bouton ci-dessous pour générer un prompt complet avec barème strict sur <strong>100 points</strong>. Colle-le dans ton IA préférée : elle te renverra le JSON formaté.
+                </p>
+
+                <div class="pa-actions-row" style="margin-bottom:0.85rem;">
+                    <button type="button" id="btn-generate-prompt" class="btn">
+                        <img src="assets/papicons/sparkles.svg" class="papicon" alt="" />
+                        Générer le prompt de correction (/100)
+                    </button>
+                    <button type="button" id="btn-copy-prompt" class="btn btn-ghost" disabled>
+                        <img src="assets/papicons/copy.svg" class="papicon" alt="" />
+                        Copier le prompt
+                    </button>
+                </div>
+
+                <textarea
+                    id="prompt-output"
+                    class="pa-prompt-output"
+                    readonly
+                    spellcheck="false"
+                    aria-label="Prompt de correction généré"
+                    placeholder="Clique sur « Générer le prompt de correction (/100) » (ou sur le bouton OCR si tu utilises une image)..."
+                ></textarea>
+                <p id="prompt-status" class="pa-status" role="status"></p>
+            </section>
+
+            <!-- ================= ÉTAPE 4 : CORRECTION VISUELLE (JSON) ================= -->
+            <section class="pa-card" aria-labelledby="sec-visual-title">
+                <div class="pa-card-head">
+                    <h2 id="sec-visual-title">
+                        <img src="assets/papicons/check.svg" class="papicon" alt="" />
+                        4. Coller le JSON &amp; Correction visuelle
+                    </h2>
+                    <button type="button" id="btn-demo-correction" class="btn btn-ghost btn-sm">
+                        Charger un exemple démo
+                    </button>
+                </div>
+
+                <div class="pa-field">
+                    <label for="json-input">Colle ici le JSON renvoyé par ton IA :</label>
+                    <textarea
+                        id="json-input"
+                        style="min-height: 120px; font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace; font-size: 0.84rem;"
+                        placeholder='{ "texte_transcrit": "...", "note_globale": 78, "annotations": [ ... ] }'
+                    ></textarea>
+                </div>
+
+                <div class="pa-actions-row">
+                    <button type="button" id="btn-render-correction" class="btn">
+                        <img src="assets/papicons/check.svg" class="papicon" alt="" />
+                        Afficher la correction visuelle
+                    </button>
+                </div>
+                <p id="json-status" class="pa-status" role="status"></p>
+
+                <div id="correction-results" class="pa-results hidden" style="margin-top: 1.25rem;">
+                    <div class="pa-score-banner">
+                        <div class="pa-score-left">
+                            <div class="pa-score-ring" id="res-score-ring">
+                                <span id="res-score" class="pa-score-value">0</span>
+                                <span class="pa-score-max">/100</span>
+                            </div>
+                            <span id="res-mention" class="pa-score-mention"></span>
+                        </div>
+                        <p id="res-appreciation" class="pa-score-appreciation"></p>
+                    </div>
+
+                    <div id="res-criteria" class="pa-criteria-grid"></div>
+
+                    <div class="pa-feedback-cols">
+                        <div class="pa-feedback-box is-strengths">
+                            <h3>Points forts</h3>
+                            <ul id="res-strengths"></ul>
+                        </div>
+                        <div class="pa-feedback-box is-improvements">
+                            <h3>Axes d'amélioration</h3>
+                            <ul id="res-improvements"></ul>
+                        </div>
+                    </div>
+
+                    <div class="pa-legend-bar">
+                        <div class="pa-legend" aria-label="Légende des corrections visuelles">
+                            <span class="pa-legend-item">
+                                <span class="pa-anno-reformulation">Phrase soulignée en bleu</span> : reformulation
+                            </span>
+                            <span class="pa-legend-item">
+                                <span class="pa-anno-erreur">Phrase soulignée en rouge</span> : correction (erreur)
+                            </span>
+                            <span class="pa-legend-item">
+                                <span class="pa-anno-orthographe">Mot surligné en jaune</span> : correction orthographique
+                            </span>
+                            <span class="pa-legend-item">
+                                <span class="pa-anno-conseil">Passage souligné en vert</span> : conseil pédagogique
+                            </span>
+                        </div>
+                        <div class="pa-toolbar-row">
+                            <div id="anno-filters" class="pa-anno-filters" role="group" aria-label="Filtrer les annotations">
+                                <button type="button" class="pa-filter-pill active" data-filter="all">Toutes (<span id="count-all">0</span>)</button>
+                                <button type="button" class="pa-filter-pill type-reformulation" data-filter="reformulation">Bleu (<span id="count-reformulation">0</span>)</button>
+                                <button type="button" class="pa-filter-pill type-erreur" data-filter="erreur">Rouge (<span id="count-erreur">0</span>)</button>
+                                <button type="button" class="pa-filter-pill type-orthographe" data-filter="orthographe">Jaune (<span id="count-orthographe">0</span>)</button>
+                                <button type="button" class="pa-filter-pill type-conseil" data-filter="conseil">Conseils (<span id="count-conseil">0</span>)</button>
+                            </div>
+                            <button type="button" id="toggle-conseils" class="pa-conseil-toggle active" aria-pressed="true">
+                                <span class="pa-toggle-dot" aria-hidden="true"></span>
+                                Conseils : activés
+                            </button>
+                        </div>
+                    </div>
+
+                    <p class="pa-hover-tip">
+                        Passe la souris (ou clique) sur un passage souligné ou surligné : la remarque s'affiche sur le côté avec un trait indicateur sans jamais masquer ton texte.
+                    </p>
+
+                    <div id="correction-stage" class="pa-correction-stage">
+                        <svg id="pa-connector-svg" class="pa-connector-svg" aria-hidden="true"></svg>
+
+                        <div class="pa-text-col">
+                            <div id="annotated-text" class="pa-annotated-text" aria-label="Texte corrigé avec annotations visuelles"></div>
+                            <div class="pa-actions-row" style="margin-top: 0.85rem;">
+                                <button type="button" id="btn-send-to-editor" class="btn btn-ghost btn-sm">
+                                    <img src="assets/papicons/pen.svg" class="papicon" alt="" />
+                                    Retravailler ce texte dans l'éditeur
+                                </button>
+                                <button type="button" id="btn-copy-corrected" class="btn btn-ghost btn-sm">
+                                    <img src="assets/papicons/copy.svg" class="papicon" alt="" />
+                                    Copier la version corrigée
+                                </button>
+                            </div>
+                            <p id="copy-corrected-status" class="pa-status" role="status"></p>
+                        </div>
+
+                        <aside class="pa-margin-col" aria-label="Remarque active dans la marge">
+                            <div id="pa-active-callout" class="pa-active-callout">
+                                <div class="pa-callout-empty">
+                                    Survole un passage souligné ou surligné dans le texte pour afficher ici la correction ou le conseil détaillé.
+                                </div>
+                            </div>
+                        </aside>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <script src="js/theme.js"></script>
+        <script src="js/analytics.js"></script>
+        <script src="js/paragraphe.js"></script>
+    </body>
+</html>
