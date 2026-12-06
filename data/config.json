@@ -185,6 +185,22 @@
       "added": "2026-09-20"
     },
     {
+      "id": "sfide-transizioni-generazione-z",
+      "title": "L'Italia digitale : Sfide e transizioni & Generazione Z",
+      "subject": "italien",
+      "file": "data/italien/sfide-transizioni-generazione-z.json",
+      "questionsCount": 54,
+      "description": "Lexique de la carte mentale (Il mondo virtuale), presentation et but du texte Generazione Z, axe Sfide e transizioni et verbes modaux (54 questions).",
+      "tags": [
+        "italien",
+        "sfide-e-transizioni",
+        "generazione-z",
+        "mondo-virtuale",
+        "modali"
+      ],
+      "added": "2026-12-06"
+    },
+    {
       "id": "mathematiques-calcul-litteral-numerique",
       "title": "Chapitre 1 — Calcul litteral et numerique",
       "subject": "mathematiques",
@@ -530,6 +546,14 @@
     }
   ],
   "tools": [
+    {
+      "id": "flashcards",
+      "title": "FlashQuestions - Revision espacee multi-cours",
+      "description": "Revisez toutes les questions de tous les cours en Flashcards ou FlashQCM avec memorisation intelligente",
+      "url": "flashcards.html",
+      "icon": "assets/papicons/card.svg",
+      "color": "#10b981"
+    },
     {
       "id": "paragraphe-argumente",
       "title": "Paragraphe Argumente - Redaction & Correction IA (/100)",

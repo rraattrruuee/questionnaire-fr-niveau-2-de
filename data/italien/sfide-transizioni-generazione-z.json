@@ -1,0 +1,687 @@
+{
+  "subject": "italien",
+  "title": "L'Italia digitale : Sfide e transizioni & Generazione Z",
+  "description": "Révision complète (54 questions) : lexique de la carte mentale (Il mondo virtuale), présentation et but du texte « Nativi digitali : la generazione Z », axe « Sfide e transizioni » et verbes modaux.",
+  "categories": [
+    {
+      "category": "1. Lexique de la carte mentale : Il mondo virtuale",
+      "questions": [
+        {
+          "text": "Dans la carte mentale de la séquence, quels mots italiens désignent le cœur du thème « le monde virtuel / le réseau / Internet / le web » ?",
+          "type": "mcq",
+          "options": [
+            "Il mondo virtuale, la rete, Internet, il web",
+            "Il mondo reale, la scuola, il giornale, la radio",
+            "La vita privata, il negozio, la strada, il libro",
+            "Il lavoro manuale, la natura, il viaggio, il mare"
+          ],
+          "correct": 0,
+          "solution": "Le centre de la carte mentale associe « Il mondo virtuale », « la rete » (le réseau), « Internet » et « il web »."
+        },
+        {
+          "text": "Que signifie l'expression italienne « gli schermi » (ou « gli schermi a plasma ») dans les outils numériques ?",
+          "type": "mcq",
+          "options": [
+            "Les écrans (écrans plasma)",
+            "Les claviers sans fil",
+            "Les écouteurs audio",
+            "Les câbles réseau"
+          ],
+          "correct": 0,
+          "solution": "« Lo schermo / gli schermi » signifie « l'écran / les écrans ». Dans le texte, on parle aussi de « schermi a plasma »."
+        },
+        {
+          "text": "Comment dit-on « l'ordinateur » et « la tablette » en italien selon la carte mentale ?",
+          "type": "mcq",
+          "options": [
+            "Il computer e il tablet",
+            "Il quaderno e la penna",
+            "Il televisore e la radio",
+            "La tastiera e il topo"
+          ],
+          "correct": 0,
+          "solution": "Dans « Gli strumenti digitali », on retrouve « il computer », « il tablet », « il telefono (lo smartphone) », « la PlayStation », « la televisione » et « gli schermi »."
+        },
+        {
+          "text": "Dans la carte mentale, que signifie « il telelavoro / lo smartworking » ?",
+          "type": "mcq",
+          "options": [
+            "Lavorare a distanza",
+            "Studiare all'estero",
+            "Giocare ai videogiochi",
+            "Comprare su Internet"
+          ],
+          "correct": 0,
+          "solution": "La carte mentale définit « il telelavoro (lo smartworking) = lavorare a distanza » (travailler à distance)."
+        },
+        {
+          "text": "Selon la carte mentale, que signifie l'expression « informarsi = fare ricerche » ?",
+          "type": "mcq",
+          "options": [
+            "S'informer et faire des recherches en ligne",
+            "Envoyer des messages privés à ses amis",
+            "Regarder des séries toute la journée",
+            "Protéger son compte avec un mot de passe"
+          ],
+          "correct": 0,
+          "solution": "Dans « Le funzioni / le opportunità », « informarsi = fare ricerche » désigne le fait de s'informer et d'effectuer des recherches."
+        },
+        {
+          "text": "Que signifie « la scuola digitale (studiare più rapidamente) » dans les opportunités du numérique ?",
+          "type": "mcq",
+          "options": [
+            "L'école numérique, qui permet d'étudier plus rapidement",
+            "La salle informatique réservée aux seuls professeurs",
+            "L'interdiction d'utiliser les téléphones au lycée",
+            "Le cahier papier utilisé pour prendre des notes"
+          ],
+          "correct": 0,
+          "solution": "« La scuola digitale » est une opportunité citée dans la carte mentale : « studiare più rapidamente »."
+        },
+        {
+          "text": "Parmi les fonctions positives d'Internet citées dans la carte mentale, lesquelles sont exactes ?",
+          "type": "multi",
+          "options": [
+            "Comunicare (telefonare, scrivere messaggi)",
+            "Divertirsi e incontrare la gente (fare amicizie)",
+            "Il telelavoro (lavorare a distanza)",
+            "La raccolta di dati privati"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "solution": "Comunicare, divertirsi, incontrare la gente (fare amicizie) et il telelavoro sont des opportunités ; « la raccolta di dati privati » est un danger."
+        },
+        {
+          "text": "Dans « I pericoli del web / i rischi », que désigne « il cyberbullismo » ?",
+          "type": "mcq",
+          "options": [
+            "Le cyberharcèlement en ligne",
+            "Le téléchargement gratuit",
+            "La création d'un blog personnel",
+            "La connexion Wi-Fi publique"
+          ],
+          "correct": 0,
+          "solution": "« Il cyberbullismo » signifie le cyberharcèlement (de « bullismo » = harcèlement)."
+        },
+        {
+          "text": "Comment la carte mentale définit-elle « un hacker (hackerare) » ?",
+          "type": "mcq",
+          "options": [
+            "Un pirata informatico",
+            "Un giornalista digitale",
+            "Un professore di informatica",
+            "Un creatore di tutorial"
+          ],
+          "correct": 0,
+          "solution": "La carte mentale indique : « Un hacker (hackerare) = un pirata informatico » (un pirate informatique)."
+        },
+        {
+          "text": "Que signifient les deux risques suivants de la carte mentale : « la dipendenza » et « l'isolamento sociale » ?",
+          "type": "mcq",
+          "options": [
+            "La dépendance (aux écrans/réseaux) et l'isolement social",
+            "L'autonomie scolaire et l'ouverture sur le monde",
+            "La rapidité des recherches et le travail à distance",
+            "L'apprentissage des langues et la curiosité culturelle"
+          ],
+          "correct": 0,
+          "solution": "« La dipendenza da qualcosa » (la dépendance) peut entraîner « l'isolamento sociale » (l'isolement social)."
+        },
+        {
+          "text": "Que signifie le danger « la raccolta di dati privati » en français ?",
+          "type": "mcq",
+          "options": [
+            "La collecte de données privées",
+            "Le partage de photos de vacances",
+            "La mise à jour des applications",
+            "La création d'un profil public"
+          ],
+          "correct": 0,
+          "solution": "« La raccolta di dati privati » désigne la collecte / récupération de données personnelles."
+        },
+        {
+          "text": "Que désigne l'expression « i problemi legati alla salute » dans la rubrique des risques du web ?",
+          "type": "mcq",
+          "options": [
+            "Les problèmes liés à la santé",
+            "Les pannes de connexion réseau",
+            "Les erreurs de traduction automatique",
+            "Les publicités sur les réseaux sociaux"
+          ],
+          "correct": 0,
+          "solution": "« I problemi legati alla salute » (fatigue visuelle, manque de sommeil, sédentarité...) fait partie des 5 risques cités dans la carte mentale."
+        },
+        {
+          "text": "Comment dit-on « les réseaux sociaux » en italien dans la carte mentale ? (2 mots avec l'article)",
+          "type": "text",
+          "options": [],
+          "correct": 0,
+          "accepted": [
+            "i social media",
+            "i social networks",
+            "social media",
+            "social networks"
+          ],
+          "solution": "Dans la carte mentale, la case s'intitule : « I social media - I social networks » (YouTube, Instagram, TikTok, X, Snapchat, Facebook)."
+        },
+        {
+          "text": "En italien, « usare in modo consapevole » signifie « utiliser de manière responsable / consciente ».",
+          "type": "mcq",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correct": 0,
+          "solution": "Vrai ! « Consapevole » signifie « conscient / responsable ». C'est le mot-clé des défis : « usare in modo consapevole il mondo virtuale »."
+        }
+      ]
+    },
+    {
+      "category": "2. Présenter le texte « Nativi digitali : la generazione Z »",
+      "questions": [
+        {
+          "text": "Quel est le type de document et la source (la fonte) du texte « Nativi digitali : la generazione Z » ?",
+          "type": "mcq",
+          "options": [
+            "Un articolo di un sito web : www.argoservit",
+            "Un romanzo storico pubblicato da Mondadori",
+            "Un'intervista radiofonica su Rai Radio 2",
+            "Una lettera personale scritta da un genitore"
+          ],
+          "correct": 0,
+          "solution": "Dans la compréhension globale : « Il tipo di documento : un articolo (di un sito web) », « La fonte : www.argoservit »."
+        },
+        {
+          "text": "Quel est le sujet principal (l'argomento principale) du document « Nativi digitali : la generazione Z » ?",
+          "type": "mcq",
+          "options": [
+            "L'identikit della generazione Z e il suo rapporto con i social media",
+            "La storia dell'invenzione del primo computer negli anni Ottanta",
+            "Le regole di sicurezza per evitare i virus sugli smartphone",
+            "Il confronto tra la scuola italiana e la scuola francese oggi"
+          ],
+          "correct": 0,
+          "solution": "L'article présente le portrait-robot (« l'identikit ») de la génération Z et son rapport aux réseaux sociaux et aux nouvelles technologies."
+        },
+        {
+          "text": "Entre quelles années sont nés les membres de la « generazione Z » selon le texte ?",
+          "type": "mcq",
+          "options": [
+            "Tra il 1995 e il 2010",
+            "Tra il 1980 e il 1994",
+            "Tra il 2011 e il 2022",
+            "Tra il 1970 e il 1985"
+          ],
+          "correct": 0,
+          "solution": "Le texte précise dès la première ligne : « Nati tra il 1995 e il 2010, i membri di questa generazione sono chiamati Z »."
+        },
+        {
+          "text": "Pourquoi les jeunes nés entre 1995 et 2010 sont-ils appelés « la generazione Z » ?",
+          "type": "mcq",
+          "options": [
+            "Perché sono i successori dei « millennials », chiamati anche « generazione Y »",
+            "Perché sono stati i primi a usare i computer a scuola nel 2000",
+            "Perché preferiscono comunicare soltanto con messaggi di una parola",
+            "Perché vivono tutti nelle grandi città italiane con la fibra ottica"
+          ],
+          "correct": 0,
+          "solution": "Ils succèdent aux « millennials », aussi appelés « generazione Y » : après Y vient Z !"
+        },
+        {
+          "text": "Pourquoi les membres de la génération Z sont-ils définis comme des « nativi digitali / nativi tecnologici » ?",
+          "type": "mcq",
+          "options": [
+            "Perché sono nati tra smartphone, tablet e schermi a plasma, a differenza dei millennials",
+            "Perché hanno tutti seguito un corso universitario di programmazione informatica",
+            "Perché rifiutano di leggere i libri di carta e usano solo la voce",
+            "Perché lavorano tutti come tecnici o ingegneri nelle aziende digitali"
+          ],
+          "correct": 0,
+          "solution": "Contrairement aux millennials qui ont découvert ces outils plus tard, la génération Z est née avec les smartphones, tablettes et écrans plasma."
+        },
+        {
+          "text": "Quels éléments montrent que la génération Z est très indépendante face aux outils numériques (points 1 et 2) ?",
+          "type": "multi",
+          "options": [
+            "Scoprono le istruzioni del prodotto da soli, senza l'aiuto di nessuno",
+            "Sanno fare un selfie e seguire una lista di video su YouTube",
+            "Ricorrono a Internet per tutto e sono grandi utilizzatori di tutorial",
+            "Chiedono sempre aiuto ai genitori prima di installare un'app"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "solution": "Ils découvrent les modes d'emploi seuls, savent faire un selfie, suivre une playlist YouTube, recourent à Internet pour tout et utilisent énormément les tutoriels."
+        },
+        {
+          "text": "Dans le point 3 du texte, qui sont « i maestri / i guru » de la génération Z et qu'est-ce qu'ils dictent aux jeunes ?",
+          "type": "mcq",
+          "options": [
+            "Gli youtuber : dettano come vestirsi, quali marche consumare e l'opinione su alcool e droghe",
+            "I professori : dettano i compiti da fare a casa e i libri da leggere in classe",
+            "I giornalisti : dettano le notizie politiche e gli orari dei telegiornali",
+            "I genitori : dettano l'orario per spegnere lo smartphone la sera prima di dormire"
+          ],
+          "correct": 0,
+          "solution": "« Gli youtuber sono i loro maestri. Ci sono autentici guru... dettano come devono vestirsi, che marche e che prodotti devono consumare, l'opinione da avere su alcool e droghe. »"
+        },
+        {
+          "text": "Quels sont les deux réseaux sociaux cités dans le point 4 pour communiquer (avec des messages courts d'une phrase maximum) ?",
+          "type": "mcq",
+          "options": [
+            "Instagram e Snapchat",
+            "Facebook e LinkedIn",
+            "Pinterest e Telegram",
+            "Reddit e WhatsApp"
+          ],
+          "correct": 0,
+          "solution": "Point 4 : « Il modo di comunicare più efficace per la Generazione Z è costituito da Instagram e Snapchat : una frase al massimo. »"
+        },
+        {
+          "text": "Pourquoi le texte parle-t-il de « globalizzazione in termini di amicizia e amore » (point 5) ?",
+          "type": "mcq",
+          "options": [
+            "Perché contattano giovani di altri Paesi su Internet, viaggiano per conoscersi e sono aperti ad altre lingue",
+            "Perché passano tutto il tempo chiusi in camera senza mai incontrare nessuno dal vivo",
+            "Perché parlano esclusivamente inglese e rifiutano di studiare le altre lingue europee",
+            "Perché usano le stesse applicazioni bancarie per fare acquisti in tutto il mondo"
+          ],
+          "correct": 0,
+          "solution": "Ils sont « amici senza frontiere » : ils contactent des jeunes d'autres pays, voyagent pour se rencontrer et sont très ouverts à apprendre d'autres langues (pas seulement l'anglais)."
+        },
+        {
+          "text": "Pour quel type de métiers la génération Z se forme-t-elle selon le point 5 ?",
+          "type": "mcq",
+          "options": [
+            "Professioni che oggi ancora non conosciamo, legate al settore tecnologico (IA, comunicazioni)",
+            "Mestieri tradizionali dell'artigianato che non usano nessun tipo di schermo o rete",
+            "Professioni legate soltanto alla stampa cartacea e alla distribuzione dei giornali",
+            "Lavori agricoli che non richiedono nessuna conoscenza delle lingue straniere"
+          ],
+          "correct": 0,
+          "solution": "Point 5 : « Si formano per professioni che oggi ancora non conosciamo, collegate al settore tecnologico (intelligenza artificiale, comunicazioni...). »"
+        },
+        {
+          "text": "Quel est le but du document (Qual è lo scopo del documento) ?",
+          "type": "mcq",
+          "options": [
+            "Informare la società sulla generazione Z e facilitare il legame tra i genitori e i nativi tecnologici",
+            "Vietare ai giovani nati dopo il 1995 di usare Instagram, Snapchat e YouTube",
+            "Convincere gli insegnanti a sostituire tutti i corsi con video di YouTube",
+            "Spiegare come diventare uno youtuber famoso e guadagnare soldi online"
+          ],
+          "correct": 0,
+          "solution": "Réponse du cours (C/) : « Il documento serve a informare la società italiana a proposito della generazione Z e dell'importanza dei social media per questa generazione, e a facilitare il legame tra i genitori e i nativi tecnologici. »"
+        },
+        {
+          "text": "Que signifie le mot « l'identikit » utilisé dans l'introduction du texte (« Eccone l'identikit in 5 punti ») ?",
+          "type": "text",
+          "options": [],
+          "correct": 0,
+          "accepted": [
+            "le portrait-robot",
+            "portrait-robot",
+            "un portrait-robot"
+          ],
+          "solution": "La note de bas de page du texte traduit : « 1. le portrait-robot »."
+        }
+      ]
+    },
+    {
+      "category": "3. Parler de l'axe « Sfide e transizioni » & lien avec le texte",
+      "questions": [
+        {
+          "text": "Quelle est l'intitulé exact de la séquence et de l'axe étudiés en cours ?",
+          "type": "mcq",
+          "options": [
+            "Sequenza 2 : L'Italia digitale — Asse 4 : Sfide e transizioni",
+            "Sequenza 1 : Siamo fatti così — Asse 1 : Auto rappresentazione",
+            "Sequenza 3 : La moda giovanile — Asse 2 : Spazio privato e pubblico",
+            "Sequenza 4 : Il turismo verde — Asse 3 : Arte e cultura"
+          ],
+          "correct": 0,
+          "solution": "Le cours s'intitule « Sequenza 2 – L'Italia digitale », rattaché à l'« Asse 4 – Sfide e transizioni » (Défis et transitions)."
+        },
+        {
+          "text": "Quelle est la problématique centrale de la séquence « L'Italia digitale » ?",
+          "type": "mcq",
+          "options": [
+            "La transizione digitale : progresso, opportunità, rischi o una sfida per la società ?",
+            "Come scegliere lo stile vestimentario più adatto per andare a scuola ?",
+            "Quali sono le differenze tra la cucina tradizionale e i ristoranti moderni ?",
+            "Perché gli adolescenti preferiscono leggere romanzi invece di guardare film ?"
+          ],
+          "correct": 0,
+          "solution": "Problématique du cours : « La transizione digitale : progresso, opportunità, rischi o una sfida per la società »."
+        },
+        {
+          "text": "Comment résumer l'idée générale de l'axe « Sfide e transizioni » à propos du monde virtuel ?",
+          "type": "mcq",
+          "options": [
+            "Il mondo virtuale è una transizione digitale che offre nuove opportunità ma anche nuovi rischi e sfide da affrontare",
+            "Il mondo virtuale è una moda passeggera che non cambia né il lavoro né la comunicazione",
+            "Il mondo virtuale porta solo pericoli e deve essere completamente eliminato dalla società",
+            "Il mondo virtuale riguarda esclusivamente gli adulti e non interessa i giovani di oggi"
+          ],
+          "correct": 0,
+          "solution": "Phrase-clé du cours : « Il mondo virtuale rappresenta una vera e propria transizione o rivoluzione digitale rispetto all'era di prima. Le nuove tecnologie offrono nuove opportunità ma anche nuovi rischi e nuove sfide che dobbiamo imparare ad affrontare. »"
+        },
+        {
+          "text": "Pourquoi peut-on relier le texte « Nativi digitali : la generazione Z » à l'axe « Sfide e transizioni » ? (3 éléments clés du cours)",
+          "type": "multi",
+          "options": [
+            "Il testo descrive la profonda transizione / trasformazione della società grazie alle nuove tecnologie",
+            "La generazione Z si trova al centro di questi cambiamenti (modo di vivere, di comunicare, di lavorare)",
+            "I giovani devono imparare ad affrontare nuove sfide e adottare comportamenti adatti",
+            "Il testo dimostra che la tecnologia non ha avuto nessun impatto sulle nuove generazioni"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "solution": "Réponse D/ du cours : 1) transition/transformation de la société ; 2) la Gen Z est au cœur de ces changements (vivre, communiquer, travailler) ; 3) elle doit relever de nouveaux défis et adopter des comportements adaptés."
+        },
+        {
+          "text": "Dans l'expression écrite de bilan sur la génération Z, quels risques ou excès apparaissent malgré les opportunités ?",
+          "type": "mcq",
+          "options": [
+            "Diventano dipendenti da Internet e dai tutorial, e si lasciano influenzare dagli youtuber (guru)",
+            "Non riescono più a usare nessun telefono senza l'aiuto costante dei nonni",
+            "Rifiutano di viaggiare e di conoscere persone di altri Paesi nel mondo",
+            "Non guardano mai video su YouTube e comunicano soltanto con lunghe lettere"
+          ],
+          "correct": 0,
+          "solution": "Bilan du cours : ils sont ouverts au monde, mais « ricorrono spesso a internet e ai tutorial diventandone dipendenti e si lasciano influenzare dagli youtuber considerati dei guru »."
+        },
+        {
+          "text": "Que faut-il faire face aux défis du monde virtuel selon la carte mentale (« Le sfide ») ?",
+          "type": "mcq",
+          "options": [
+            "Usare in modo consapevole il mondo virtuale e adottare comportamenti adatti",
+            "Condividere tutti i propri dati privati con gli sconosciuti sui social",
+            "Seguire senza riflettere tutto quello che dicono gli influencer su YouTube",
+            "Passare tutte le proprie giornate davanti agli schermi senza fare sport"
+          ],
+          "correct": 0,
+          "solution": "Les défis consistent à utiliser le numérique de manière consciente/responsable (« usare in modo consapevole ») et à adopter des comportements adaptés (« adottare comportamenti adatti »)."
+        },
+        {
+          "text": "Dans le lien avec l'axe « Sfide e transizioni », les changements numériques touchent trois domaines précis de la vie de la génération Z : il modo di vivere, di comunicare e di lavorare.",
+          "type": "mcq",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correct": 0,
+          "solution": "Vrai ! Le cours précise exactement : « nel modo di vivere, di comunicare, di lavorare »."
+        },
+        {
+          "text": "Comment traduire en italien « relever / affronter de nouveaux défis » ?",
+          "type": "mcq",
+          "options": [
+            "Affrontare nuove sfide",
+            "Evitare nuove ricerche",
+            "Dimenticare i social media",
+            "Comprare nuovi schermi"
+          ],
+          "correct": 0,
+          "solution": "« Affrontare nuove sfide » est l'expression centrale de la séquence (« dobbiamo imparare ad affrontare nuove sfide »)."
+        }
+      ]
+    },
+    {
+      "category": "4. Les verbes modaux (potere, volere, dovere, sapere)",
+      "questions": [
+        {
+          "text": "Quelle est la conjugaison correcte de « sapere » (savoir) dans : « I nativi digitali (sapere) ___ usare bene le nuove tecnologie » ?",
+          "type": "mcq",
+          "options": [
+            "sanno",
+            "sapete",
+            "sappiamo",
+            "sa"
+          ],
+          "correct": 0,
+          "solution": "« I nativi digitali » = 3e personne du pluriel (loro) → « sanno » (so, sai, sa, sappiamo, sapete, sanno)."
+        },
+        {
+          "text": "Complète avec « sapere » : « E tu, (sapere) ___ usare internet ? Sì, io (sapere) ___ usare molto bene. »",
+          "type": "mcq",
+          "options": [
+            "sai / so",
+            "sa / sai",
+            "sapete / sappiamo",
+            "so / sanno"
+          ],
+          "correct": 0,
+          "solution": "Tu → « sai », Io → « so »."
+        },
+        {
+          "text": "Complète avec « sapere » : « Mio padre non (sapere) ___ usare Twitter. »",
+          "type": "mcq",
+          "options": [
+            "sa",
+            "sai",
+            "so",
+            "sanno"
+          ],
+          "correct": 0,
+          "solution": "« Mio padre » = lui (3e personne du singulier) → « sa »."
+        },
+        {
+          "text": "Complète avec « sapere » : « Che cosa (noi - sapere) ___ della generazione Z ? »",
+          "type": "mcq",
+          "options": [
+            "sappiamo",
+            "sapete",
+            "sanno",
+            "sa"
+          ],
+          "correct": 0,
+          "solution": "Noi → « sappiamo » (avec deux p !)."
+        },
+        {
+          "text": "Complète avec « volere » (vouloir) : « I giovani di oggi (volere) ___ studiare molte lingue. »",
+          "type": "mcq",
+          "options": [
+            "vogliono",
+            "vogliamo",
+            "volete",
+            "vuole"
+          ],
+          "correct": 0,
+          "solution": "« I giovani di oggi » = loro → « vogliono » (voglio, vuoi, vuole, vogliamo, volete, vogliono)."
+        },
+        {
+          "text": "Complète avec « volere » : « Io (volere) ___ andare all'estero. »",
+          "type": "mcq",
+          "options": [
+            "voglio",
+            "vuoi",
+            "vuole",
+            "vogliono"
+          ],
+          "correct": 0,
+          "solution": "Io → « voglio »."
+        },
+        {
+          "text": "Complète avec « volere » : « Noi (volere) ___ farci un selfie. »",
+          "type": "mcq",
+          "options": [
+            "vogliamo",
+            "volete",
+            "vogliono",
+            "vuole"
+          ],
+          "correct": 0,
+          "solution": "Noi → « vogliamo »."
+        },
+        {
+          "text": "Complète avec « dovere » (devoir) : « Noi (dovere) ___ vestirci secondo la moda ? »",
+          "type": "mcq",
+          "options": [
+            "dobbiamo",
+            "dovete",
+            "devono",
+            "devo"
+          ],
+          "correct": 0,
+          "solution": "Noi → « dobbiamo » (devo, devi, deve, dobbiamo, dovete, devono)."
+        },
+        {
+          "text": "Complète avec « dovere » : « Tu (dovere) ___ informarti. »",
+          "type": "mcq",
+          "options": [
+            "devi",
+            "devo",
+            "deve",
+            "dovete"
+          ],
+          "correct": 0,
+          "solution": "Tu → « devi »."
+        },
+        {
+          "text": "Complète avec « dovere » : « Loro (dovere) ___ mandare un SMS. »",
+          "type": "mcq",
+          "options": [
+            "devono",
+            "dobbiamo",
+            "dovete",
+            "deve"
+          ],
+          "correct": 0,
+          "solution": "Loro → « devono »."
+        },
+        {
+          "text": "Complète avec « potere » (pouvoir) : « Io (potere) ___ cercare facilmente informazioni su internet. »",
+          "type": "mcq",
+          "options": [
+            "posso",
+            "puoi",
+            "può",
+            "possono"
+          ],
+          "correct": 0,
+          "solution": "Io → « posso » (posso, puoi, può, possiamo, potete, possono)."
+        },
+        {
+          "text": "Complète avec « potere » : « Per favore, Roberto, (tu - potere) ___ aiutarmi ? »",
+          "type": "mcq",
+          "options": [
+            "puoi",
+            "può",
+            "posso",
+            "potete"
+          ],
+          "correct": 0,
+          "solution": "Tu → « puoi »."
+        },
+        {
+          "text": "Complète avec « potere » : « Voi non (potere) ___ capire. »",
+          "type": "mcq",
+          "options": [
+            "potete",
+            "possiamo",
+            "possono",
+            "puoi"
+          ],
+          "correct": 0,
+          "solution": "Voi → « potete »."
+        },
+        {
+          "text": "Complète avec « potere » : « Che cosa si (potere) ___ vedere su YouTube ? »",
+          "type": "mcq",
+          "options": [
+            "può",
+            "posso",
+            "puoi",
+            "possono"
+          ],
+          "correct": 0,
+          "solution": "Forme impersonnelle « si + 3e personne du singulier » → « si può » (avec accent grave sur le ò)."
+        }
+      ]
+    },
+    {
+      "category": "5. Bilan & phrases clés à savoir dire (oral / écrit)",
+      "questions": [
+        {
+          "text": "Quelle phrase complète en italien résume le mieux la problématique de la séquence 2 ?",
+          "type": "mcq",
+          "options": [
+            "Il mondo virtuale offre nuove opportunità ma anche nuovi rischi che dobbiamo imparare ad affrontare.",
+            "La generazione Z usa soltanto la televisione e non conosce ancora gli smartphone né i tablet.",
+            "I social media servono unicamente a guardare film e non permettono mai di fare ricerche.",
+            "Le nuove tecnologie hanno sostituito tutte le lingue straniere con la sola lingua inglese."
+          ],
+          "correct": 0,
+          "solution": "Cette phrase articule parfaitement transition numérique, opportunités, risques et défi (« imparare ad affrontare »)."
+        },
+        {
+          "text": "Complète la phrase bilan sur la génération Z : « I giovani della generazione Z comunicano ___ app come Instagram e Snapchat. »",
+          "type": "mcq",
+          "options": [
+            "tramite",
+            "contro",
+            "senza",
+            "dopo"
+          ],
+          "correct": 0,
+          "solution": "« Tramite » signifie « par l'intermédiaire de / via » (utilisé dans l'expression écrite de synthèse du cours)."
+        },
+        {
+          "text": "Dans la phrase bilan « si affidano spesso a internet e ai tutorial diventandone dipendenti », que signifie « si affidano a » ?",
+          "type": "mcq",
+          "options": [
+            "Ils se fient à / ils s'en remettent à",
+            "Ils se méfient de / ils refusent",
+            "Ils enseignent à / ils expliquent",
+            "Ils achètent à / ils vendent"
+          ],
+          "correct": 0,
+          "solution": "« Affidarsi a » signifie « se fier à / s'en remettre à ». « Diventandone dipendenti » = « en devenant dépendants »."
+        },
+        {
+          "text": "Que veut dire « si lasciano influenzare dagli youtuber considerati dei guru » ?",
+          "type": "mcq",
+          "options": [
+            "Ils se laissent influencer par les youtubeurs, considérés comme des gourous",
+            "Ils critiquent sévèrement les youtubeurs qu'ils ne regardent jamais",
+            "Ils interdisent aux youtubeurs de parler de marques ou de vêtements",
+            "Ils apprennent à créer des vidéos sans jamais suivre aucun modèle"
+          ],
+          "correct": 0,
+          "solution": "« Lasciarsi influenzare da » = se laisser influencer par."
+        },
+        {
+          "text": "Pour présenter le texte à l'oral en italien, quel enchaînement est complet et juste ?",
+          "type": "mcq",
+          "options": [
+            "È un articolo di argoservit che presenta l'identikit della generazione Z per informare la società e facilitare il legame con i genitori.",
+            "È una poesia di Victor Hugo che racconta i sentimenti intimi di un ragazzo nato prima dell'invenzione di Internet.",
+            "È un dialogo tra due amici che parlano soltanto del loro segno zodiacale e del loro carattere timido o solare.",
+            "È un regolamento scolastico che vieta ai ragazzi nati tra il 1995 e il 2010 di aprire un account YouTube."
+          ],
+          "correct": 0,
+          "solution": "On y retrouve : le type (« un articolo »), la source (« argoservit »), le thème (« l'identikit della generazione Z ») et le but (« informare la società e facilitare il legame con i genitori »)."
+        },
+        {
+          "text": "Dans l'axe « Sfide e transizioni », on peut utiliser « dobbiamo » (nous devons) et « possiamo » (nous pouvons) pour expliquer comment agir face au numérique.",
+          "type": "mcq",
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "correct": 0,
+          "solution": "Vrai ! Par exemple : « Possiamo comunicare e fare ricerche, ma dobbiamo usare Internet in modo consapevole e affrontare i rischi. »"
+        }
+      ]
+    }
+  ]
+}
