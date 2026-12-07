@@ -2,11 +2,16 @@
   "use strict";
 
   var SRS_STORAGE_KEY = "flashcards_srs_v1";
+  var FILTERS_STORAGE_KEY = "flashcards_filters_v1";
   var LADDER = [1, 2, 4, 7, 15, 30, 60];
 
   var allQuestions = [];
   var subjectsMap = {};
+  var subjectsList = [];
+  var quizzesList = [];
   var srsData = {};
+  var excludedSubjects = {};
+  var excludedQuizzes = {};
 
   var fcMode = "card"; // "card" | "qcm"
   var currentQuestion = null;
@@ -111,13 +116,50 @@
     return !!(rec && (rec.level || 0) >= 3 && rec.lastResult === "ok");
   }
 
+  function loadFilters() {
+    try {
+      var raw = localStorage.getItem(FILTERS_STORAGE_KEY);
+      if (!raw) return;
+      var parsed = JSON.parse(raw);
+      excludedSubjects = {};
+      excludedQuizzes = {};
+      if (parsed && Array.isArray(parsed.excludedSubjects)) {
+        parsed.excludedSubjects.forEach(function (k) { excludedSubjects[k] = true; });
+      }
+      if (parsed && Array.isArray(parsed.excludedQuizzes)) {
+        parsed.excludedQuizzes.forEach(function (k) { excludedQuizzes[k] = true; });
+      }
+    } catch (e) {
+      excludedSubjects = {};
+      excludedQuizzes = {};
+    }
+  }
+
+  function saveFilters() {
+    try {
+      localStorage.setItem(FILTERS_STORAGE_KEY, JSON.stringify({
+        excludedSubjects: Object.keys(excludedSubjects),
+        excludedQuizzes: Object.keys(excludedQuizzes)
+      }));
+    } catch (e) {}
+  }
+
+  function isQuestionActive(q) {
+    return !excludedSubjects[q.subjectKey] && !excludedQuizzes[q.quizId];
+  }
+
+  function getActiveQuestions() {
+    return allQuestions.filter(isQuestionActive);
+  }
+
   function updateMemoryStats() {
     var today = todayStr();
+    var active = getActiveQuestions();
     var dueCount = 0;
     var weakCount = 0;
     var masteredCount = 0;
 
-    allQuestions.forEach(function (q) {
+    active.forEach(function (q) {
       var rec = srsData[q.uid];
       if (isDueToday(rec, today)) dueCount++;
       if (isWeak(rec)) weakCount++;
@@ -127,7 +169,7 @@
     var el = $("fc-memory-stats");
     if (el) {
       el.textContent =
-        allQuestions.length + " questions · " +
+        active.length + " actives / " + allQuestions.length + " · " +
         dueCount + " dues · " +
         weakCount + " à revoir · " +
         masteredCount + " maîtrisées";
@@ -139,11 +181,26 @@
     return fetch("data/config.json")
       .then(function (r) { return r.json(); })
       .then(function (cfg) {
-        (cfg.subjects || []).forEach(function (s) {
-          subjectsMap[s.key] = s.label || s.key;
+        subjectsList = (cfg.subjects || []).map(function (s) {
+          var key = s.id || s.key;
+          var label = s.name || s.label || key;
+          subjectsMap[key] = label;
+          return { key: key, label: label, icon: s.icon || "" };
         });
 
         var quizzes = cfg.quizzes || [];
+        quizzesList = quizzes.map(function (meta) {
+          return {
+            id: meta.id,
+            title: meta.title,
+            subjectKey: meta.subject || "autre",
+            subjectLabel: subjectsMap[meta.subject] || meta.subject || "Général",
+            count: 0
+          };
+        });
+        var quizMetaById = {};
+        quizzesList.forEach(function (q) { quizMetaById[q.id] = q; });
+
         return Promise.all(
           quizzes.map(function (meta) {
             return fetch(meta.file)
@@ -151,7 +208,9 @@
               .then(function (data) {
                 if (!window.QUIZ_CORE || !window.QUIZ_CORE.normalizeQuiz) return;
                 var cats = window.QUIZ_CORE.normalizeQuiz(data, meta.title);
-                var subjectLabel = subjectsMap[meta.subject] || meta.subject || "Général";
+                var subjKey = meta.subject || "autre";
+                var subjectLabel = subjectsMap[subjKey] || subjKey || "Général";
+                var addedForQuiz = 0;
                 cats.forEach(function (cat) {
                   (cat.questions || []).forEach(function (q) {
                     var qText = q && (q.text || q.question || q.q);
@@ -177,9 +236,12 @@
                     }
                     if (!answerText) return;
 
+                    addedForQuiz++;
                     allQuestions.push({
                       uid: meta.id + "::" + hashString(qText + "|" + answerText),
+                      subjectKey: subjKey,
                       subjectLabel: subjectLabel,
+                      quizId: meta.id,
                       quizTitle: meta.title,
                       question: qText,
                       image: q.image || "",
@@ -191,6 +253,7 @@
                     });
                   });
                 });
+                if (quizMetaById[meta.id]) quizMetaById[meta.id].count = addedForQuiz;
               })
               .catch(function () {});
           })
@@ -207,9 +270,10 @@
   }
 
   function pickNextQuestion() {
+    var active = getActiveQuestions();
     var pool = fcMode === "qcm"
-      ? allQuestions.filter(function (q) { return !q.isMultiple && q.options && q.options.length >= 2 && typeof q.correct === "number" && q.correct >= 0; })
-      : allQuestions;
+      ? active.filter(function (q) { return !q.isMultiple && q.options && q.options.length >= 2 && typeof q.correct === "number" && q.correct >= 0; })
+      : active;
 
     if (!pool.length) return null;
 
@@ -235,15 +299,34 @@
     return "Palier " + (rec.level + 1) + " · " + (rec.okCount || 0) + "/" + total + " réussies";
   }
 
+  function replayAnim(el, cls) {
+    if (!el) return;
+    el.classList.remove(cls);
+    void el.offsetWidth;
+    el.classList.add(cls);
+  }
+
   function renderQuestion(q) {
     if (!q) {
-      $("fc-question-text").textContent = "Aucune question disponible.";
+      currentQuestion = null;
+      $("fc-badge-subject").textContent = "Aucune";
+      $("fc-badge-quiz").textContent = "Filtres actifs";
+      $("fc-badge-srs").textContent = "0 question";
+      $("fc-question-text").textContent = "Toutes les questions sont exclues — réactive au moins une matière ou un questionnaire dans « Exclusions ».";
+      $("fc-flashcard-area").classList.add("hidden");
+      $("fc-qcm-area").classList.add("hidden");
+      var imgEl0 = $("fc-question-image");
+      if (imgEl0) imgEl0.classList.add("hidden");
       return;
     }
 
     currentQuestion = q;
     lastUid = q.uid;
     questionCounter++;
+
+    replayAnim($("fc-session"), "is-entering");
+    var box = $("fc-flashcard-area");
+    if (box) box.classList.remove("is-flipping");
 
     $("fc-counter").textContent = "Question #" + questionCounter;
     $("fc-badge-subject").textContent = q.subjectLabel;
@@ -318,6 +401,7 @@
 
   function revealCardAnswer() {
     if (!currentQuestion) return;
+    replayAnim($("fc-flashcard-area"), "is-flipping");
     $("btn-reveal-answer").classList.add("hidden");
     $("fc-answer-reveal").classList.remove("hidden");
   }
@@ -368,6 +452,129 @@
     }
   }
 
+  function positionMobileMenu(menu) {
+    if (!menu) return;
+    if (window.innerWidth > 640) {
+      menu.style.top = "";
+      menu.style.maxHeight = "";
+      return;
+    }
+    var topbar = document.querySelector(".topbar");
+    var topOffset = topbar ? Math.max(12, Math.ceil(topbar.getBoundingClientRect().bottom + 8)) : 64;
+    menu.style.top = topOffset + "px";
+    menu.style.maxHeight = "calc(100dvh - " + (topOffset + 12) + "px)";
+  }
+
+  /* ---------- Menu Exclusions (Matières & Questionnaires) ---------- */
+  function closeFiltersMenu() {
+    var menu = $("fc-filters-menu");
+    var btn = $("btn-filters-toggle");
+    if (menu) menu.classList.add("hidden");
+    if (btn) btn.setAttribute("aria-expanded", "false");
+  }
+
+  function toggleFiltersMenu(e) {
+    if (e) e.stopPropagation();
+    closeMemoryMenu();
+    var menu = $("fc-filters-menu");
+    var btn = $("btn-filters-toggle");
+    if (!menu || !btn) return;
+    var isHidden = menu.classList.toggle("hidden");
+    btn.setAttribute("aria-expanded", isHidden ? "false" : "true");
+    if (!isHidden) positionMobileMenu(menu);
+  }
+
+  function updateFiltersSummary() {
+    var exclCount = Object.keys(excludedSubjects).length + Object.keys(excludedQuizzes).length;
+    var badge = $("fc-filters-badge");
+    if (badge) {
+      badge.textContent = String(exclCount);
+      badge.classList.toggle("hidden", exclCount === 0);
+    }
+    var sum = $("fc-filters-summary");
+    if (sum) {
+      var activeCount = getActiveQuestions().length;
+      sum.textContent = activeCount + " / " + allQuestions.length + " questions actives" +
+        (exclCount ? " (" + exclCount + " exclusion" + (exclCount > 1 ? "s" : "") + ")" : "");
+    }
+  }
+
+  function onFilterChanged() {
+    saveFilters();
+    updateFiltersSummary();
+    updateMemoryStats();
+    if (!currentQuestion || !isQuestionActive(currentQuestion)) {
+      renderQuestion(pickNextQuestion());
+    }
+  }
+
+  function renderFiltersUI() {
+    var subjBox = $("fc-subjects-filter");
+    if (subjBox) {
+      subjBox.innerHTML = "";
+      subjectsList.forEach(function (s) {
+        var label = document.createElement("label");
+        label.className = "fc-filter-check-chip" + (excludedSubjects[s.key] ? " is-excluded" : "");
+        var cb = document.createElement("input");
+        cb.type = "checkbox";
+        cb.checked = !excludedSubjects[s.key];
+        cb.addEventListener("change", function () {
+          if (cb.checked) delete excludedSubjects[s.key];
+          else excludedSubjects[s.key] = true;
+          label.classList.toggle("is-excluded", !cb.checked);
+          renderQuizzesList();
+          onFilterChanged();
+        });
+        var span = document.createElement("span");
+        span.textContent = s.label;
+        label.appendChild(cb);
+        label.appendChild(span);
+        subjBox.appendChild(label);
+      });
+    }
+    renderQuizzesList();
+    updateFiltersSummary();
+  }
+
+  function renderQuizzesList() {
+    var box = $("fc-quizzes-filter");
+    if (!box) return;
+    var query = ($("fc-quiz-search") ? $("fc-quiz-search").value : "").toLowerCase().trim();
+    box.innerHTML = "";
+
+    quizzesList.forEach(function (q) {
+      if (query && q.title.toLowerCase().indexOf(query) === -1 && q.subjectLabel.toLowerCase().indexOf(query) === -1) {
+        return;
+      }
+      var subjectExcl = !!excludedSubjects[q.subjectKey];
+      var isExcl = subjectExcl || !!excludedQuizzes[q.id];
+
+      var row = document.createElement("label");
+      row.className = "fc-quiz-check-row" + (isExcl ? " is-excluded" : "");
+      var cb = document.createElement("input");
+      cb.type = "checkbox";
+      cb.checked = !excludedQuizzes[q.id] && !subjectExcl;
+      cb.disabled = subjectExcl;
+      cb.addEventListener("change", function () {
+        if (cb.checked) delete excludedQuizzes[q.id];
+        else excludedQuizzes[q.id] = true;
+        row.classList.toggle("is-excluded", !cb.checked);
+        onFilterChanged();
+      });
+
+      var titleSpan = document.createElement("span");
+      titleSpan.textContent = q.title;
+      var metaSpan = document.createElement("span");
+      metaSpan.className = "fc-quiz-check-meta";
+      metaSpan.textContent = q.subjectLabel + " · " + q.count + " q";
+
+      row.appendChild(cb);
+      row.appendChild(titleSpan);
+      row.appendChild(metaSpan);
+      box.appendChild(row);
+    });
+  }
+
   /* ---------- Menu Mémoire ---------- */
   function closeMemoryMenu() {
     var menu = $("fc-memory-menu");
@@ -378,15 +585,23 @@
 
   function toggleMemoryMenu(e) {
     if (e) e.stopPropagation();
+    closeFiltersMenu();
     var menu = $("fc-memory-menu");
     var btn = $("btn-memory-toggle");
     if (!menu || !btn) return;
     var isHidden = menu.classList.toggle("hidden");
     btn.setAttribute("aria-expanded", isHidden ? "false" : "true");
+    if (!isHidden) positionMobileMenu(menu);
   }
 
   function exportMemory() {
-    var payload = JSON.stringify({ version: 1, exportedAt: new Date().toISOString(), srs: srsData }, null, 2);
+    var payload = JSON.stringify({
+      version: 1,
+      exportedAt: new Date().toISOString(),
+      srs: srsData,
+      excludedSubjects: Object.keys(excludedSubjects),
+      excludedQuizzes: Object.keys(excludedQuizzes)
+    }, null, 2);
     var blob = new Blob([payload], { type: "application/json" });
     var url = URL.createObjectURL(blob);
     var a = document.createElement("a");
@@ -413,10 +628,23 @@
             srsData[k] = incoming[k];
           }
         });
+        if (parsed && Array.isArray(parsed.excludedSubjects)) {
+          excludedSubjects = {};
+          parsed.excludedSubjects.forEach(function (k) { excludedSubjects[k] = true; });
+        }
+        if (parsed && Array.isArray(parsed.excludedQuizzes)) {
+          excludedQuizzes = {};
+          parsed.excludedQuizzes.forEach(function (k) { excludedQuizzes[k] = true; });
+        }
+        saveFilters();
         saveSrs();
+        renderFiltersUI();
         updateMemoryStats();
         closeMemoryMenu();
-        setStatus("Mémoire importée avec succès !", "is-ok");
+        if (!currentQuestion || !isQuestionActive(currentQuestion)) {
+          renderQuestion(pickNextQuestion());
+        }
+        setStatus("Mémoire et exclusions importées avec succès !", "is-ok");
       } catch (err) {
         setStatus("Impossible d'importer ce fichier JSON : " + err.message, "is-error");
       }
@@ -440,6 +668,7 @@
   /* ---------- Init ---------- */
   function init() {
     loadSrs();
+    loadFilters();
 
     document.querySelectorAll(".fc-mode-tab").forEach(function (btn) {
       btn.addEventListener("click", function () {
@@ -453,10 +682,26 @@
       });
     });
 
+    $("btn-filters-toggle").addEventListener("click", toggleFiltersMenu);
+    if ($("btn-filters-close")) $("btn-filters-close").addEventListener("click", closeFiltersMenu);
+    $("btn-filters-reset").addEventListener("click", function () {
+      excludedSubjects = {};
+      excludedQuizzes = {};
+      if ($("fc-quiz-search")) $("fc-quiz-search").value = "";
+      renderFiltersUI();
+      onFilterChanged();
+    });
+    if ($("fc-quiz-search")) {
+      $("fc-quiz-search").addEventListener("input", renderQuizzesList);
+    }
+
     $("btn-memory-toggle").addEventListener("click", toggleMemoryMenu);
+    if ($("btn-memory-close")) $("btn-memory-close").addEventListener("click", closeMemoryMenu);
     document.addEventListener("click", function (e) {
-      var wrap = document.querySelector(".fc-memory-wrap");
-      if (wrap && !wrap.contains(e.target)) closeMemoryMenu();
+      var memWrap = document.querySelector(".fc-memory-wrap");
+      if (memWrap && !memWrap.contains(e.target)) closeMemoryMenu();
+      var filtWrap = document.querySelector(".fc-filters-wrap");
+      if (filtWrap && !filtWrap.contains(e.target)) closeFiltersMenu();
     });
 
     $("btn-reveal-answer").addEventListener("click", revealCardAnswer);
@@ -475,7 +720,10 @@
     $("btn-reset-srs").addEventListener("click", resetMemory);
 
     document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape") closeMemoryMenu();
+      if (e.key === "Escape") {
+        closeMemoryMenu();
+        closeFiltersMenu();
+      }
       if (fcMode !== "card" || !currentQuestion) return;
       if (e.target && (e.target.tagName === "INPUT" || e.target.tagName === "SELECT" || e.target.tagName === "TEXTAREA")) return;
       var revealHidden = $("fc-answer-reveal").classList.contains("hidden");
@@ -493,8 +741,16 @@
       }
     });
 
+    window.addEventListener("resize", function () {
+      var fMenu = $("fc-filters-menu");
+      var mMenu = $("fc-memory-menu");
+      if (fMenu && !fMenu.classList.contains("hidden")) positionMobileMenu(fMenu);
+      if (mMenu && !mMenu.classList.contains("hidden")) positionMobileMenu(mMenu);
+    });
+
     loadAllQuestions()
       .then(function () {
+        renderFiltersUI();
         updateMemoryStats();
         renderQuestion(pickNextQuestion());
       })

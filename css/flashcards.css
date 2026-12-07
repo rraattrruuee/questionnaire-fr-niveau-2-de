@@ -9,6 +9,7 @@
   margin: 0 auto;
   padding: 1.4rem 1rem 3.5rem;
   box-sizing: border-box;
+  touch-action: pan-y;
 }
 
 .fc-topbar-row {
@@ -42,6 +43,11 @@
   flex-wrap: wrap;
 }
 
+.fc-controls-right .btn {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
 .fc-mode-tabs {
   display: inline-flex;
   gap: 0.25rem;
@@ -70,6 +76,213 @@
 .fc-mode-tab.active {
   background: var(--primary);
   color: var(--primary-contrast);
+}
+
+/* ---------- Menu Exclusions (Matières & Questionnaires) ---------- */
+.fc-filters-wrap {
+  position: relative;
+}
+
+#btn-filters-toggle {
+  position: relative;
+}
+
+.fc-filters-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  pointer-events: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.2rem;
+  height: 1.2rem;
+  padding: 0 0.3rem;
+  border-radius: 999px;
+  background: var(--primary);
+  color: var(--primary-contrast);
+  font-size: 0.7rem;
+  font-weight: 800;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+.fc-filters-menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 0.45rem);
+  z-index: 45;
+  width: min(92vw, 370px);
+  box-sizing: border-box;
+  max-height: 75vh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md, 0 12px 32px rgba(0, 0, 0, 0.28));
+  padding: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.fc-filters-menu > * {
+  flex-shrink: 0;
+}
+
+.fc-filters-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.fc-head-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.fc-menu-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.85rem;
+  height: 1.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-2);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.fc-menu-close:hover {
+  border-color: var(--danger, #ef4444);
+  color: var(--danger, #ef4444);
+}
+
+.fc-filters-summary {
+  margin: 0 0 0.25rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.fc-filters-section-title {
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.fc-subjects-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.fc-filter-check-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  max-width: 100%;
+  padding: 0.28rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+}
+
+.fc-filter-check-chip.is-excluded {
+  opacity: 0.52;
+  text-decoration: line-through;
+}
+
+.fc-filter-check-chip input {
+  accent-color: var(--primary);
+  margin: 0;
+}
+
+.fc-quiz-search {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.45rem 0.65rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-strong);
+  background: var(--surface-2);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.84rem;
+}
+
+.fc-quizzes-filter {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  max-height: 220px;
+  overflow-y: auto;
+  padding-right: 0.15rem;
+}
+
+.fc-quiz-check-row {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.5rem;
+  border-radius: var(--radius);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  font-size: 0.82rem;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.fc-quiz-check-row.is-excluded {
+  opacity: 0.52;
+}
+
+.fc-quiz-check-row input {
+  accent-color: var(--primary);
+  flex-shrink: 0;
+}
+
+.fc-quiz-check-meta {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .fc-filters-menu,
+  .fc-memory-menu {
+    position: fixed;
+    left: 0.75rem;
+    right: 0.75rem;
+    top: 5.5rem;
+    width: auto;
+    max-height: calc(100vh - 6.25rem);
+    max-height: calc(100dvh - 6.25rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-y;
+    z-index: 600;
+  }
+
+  .fc-quizzes-filter {
+    max-height: none;
+    overflow: visible;
+  }
 }
 
 /* ---------- Menu Mémoire ---------- */
@@ -289,12 +502,70 @@
   border-color: #10b981;
   background: rgba(16, 185, 129, 0.16);
   color: var(--success, #10b981);
+  animation: fcPopCorrect 0.34s cubic-bezier(0.34, 1.4, 0.64, 1) both;
 }
 
 .fc-qcm-opt.is-wrong {
   border-color: #ef4444;
   background: rgba(239, 68, 68, 0.16);
   color: var(--danger, #ef4444);
+  animation: fcShakeWrong 0.34s ease both;
+}
+
+/* ---------- Animations de passage & retournement ---------- */
+.fc-card.is-entering {
+  animation: fcCardEnter 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.fc-flashcard-box.is-flipping {
+  animation: fcCardFlip 0.34s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes fcCardEnter {
+  from {
+    opacity: 0;
+    transform: translateX(18px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes fcCardFlip {
+  0% {
+    transform: perspective(900px) rotateX(-16deg) scale(0.97);
+  }
+  60% {
+    transform: perspective(900px) rotateX(4deg) scale(1.01);
+  }
+  100% {
+    transform: perspective(900px) rotateX(0deg) scale(1);
+  }
+}
+
+@keyframes fcPopCorrect {
+  0% { transform: scale(0.97); }
+  55% { transform: scale(1.025); box-shadow: 0 0 18px rgba(16, 185, 129, 0.35); }
+  100% { transform: scale(1); }
+}
+
+@keyframes fcShakeWrong {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  45% { transform: translateX(6px); }
+  70% { transform: translateX(-4px); }
+  85% { transform: translateX(3px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fc-card.is-entering,
+  .fc-flashcard-box.is-flipping,
+  .fc-qcm-opt.is-correct,
+  .fc-qcm-opt.is-wrong,
+  .fc-answer-reveal {
+    animation: none !important;
+  }
 }
 
 .fc-status {

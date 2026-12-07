@@ -68,12 +68,40 @@
                         </button>
                     </div>
 
+                    <div class="fc-filters-wrap">
+                        <button type="button" id="btn-filters-toggle" class="btn btn-ghost btn-sm" aria-expanded="false" aria-controls="fc-filters-menu">
+                            <img src="assets/papicons/filter.svg" class="papicon" alt="" /> Exclusions <span id="fc-filters-badge" class="fc-filters-badge hidden">0</span>
+                        </button>
+
+                        <div id="fc-filters-menu" class="fc-filters-menu hidden" role="region" aria-label="Exclure des matières ou questionnaires">
+                            <div class="fc-filters-head">
+                                <strong>Matières &amp; Questionnaires</strong>
+                                <div class="fc-head-actions">
+                                    <button type="button" id="btn-filters-reset" class="btn btn-ghost btn-xs">Tout inclure</button>
+                                    <button type="button" id="btn-filters-close" class="fc-menu-close" aria-label="Fermer les exclusions">✕</button>
+                                </div>
+                            </div>
+                            <p id="fc-filters-summary" class="fc-filters-summary">Chargement…</p>
+
+                            <div class="fc-filters-section-title">Matières (décocher pour exclure)</div>
+                            <div id="fc-subjects-filter" class="fc-subjects-filter"></div>
+
+                            <div class="fc-filters-section-title" style="margin-top:0.65rem;">Questionnaires (décocher pour exclure)</div>
+                            <input type="search" id="fc-quiz-search" class="fc-quiz-search" placeholder="Rechercher un questionnaire…" autocomplete="off" />
+                            <div id="fc-quizzes-filter" class="fc-quizzes-filter"></div>
+                        </div>
+                    </div>
+
                     <div class="fc-memory-wrap">
                         <button type="button" id="btn-memory-toggle" class="btn btn-ghost btn-sm" aria-expanded="false" aria-controls="fc-memory-menu">
                             <img src="assets/papicons/gears.svg" class="papicon" alt="" /> Mémoire
                         </button>
 
                         <div id="fc-memory-menu" class="fc-memory-menu hidden" role="region" aria-label="Gestion de la mémoire">
+                            <div class="fc-filters-head">
+                                <strong>Mémoire</strong>
+                                <button type="button" id="btn-memory-close" class="fc-menu-close" aria-label="Fermer la mémoire">✕</button>
+                            </div>
                             <div id="fc-memory-stats" class="fc-memory-stats">Chargement…</div>
                             <button type="button" id="btn-export-srs" class="btn btn-ghost btn-sm fc-memory-item">
                                 <img src="assets/papicons/copy.svg" class="papicon" alt="" /> Exporter mémoire
