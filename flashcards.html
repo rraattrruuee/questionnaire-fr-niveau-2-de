@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>FlashQuestions — Répétition espacée — Questionnaires 2nde</title>
+        <meta
+            name="description"
+            content="Révise toutes les questions de tous les cours en continu avec mémorisation intelligente : revois dès le lendemain ce que tu as raté et espace ce que tu maîtrises."
+        />
+        <link rel="canonical" href="https://rraattrruuee.github.io/questionnaire-fr-niveau-2-de/flashcards.html" />
+        <link rel="icon" type="image/svg+xml" href="quiz_icon.svg" />
+        <link rel="icon" type="image/png" href="quiz_icon.png" />
+        <link rel="manifest" href="manifest.json" />
+        <meta name="theme-color" content="#0b0f1c" />
+        <script>
+            (function () {
+                try {
+                    var t = localStorage.getItem("theme-preference");
+                    if (t !== "light" && t !== "dark") {
+                        t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+                    }
+                    document.documentElement.setAttribute("data-theme", t);
+                    document.documentElement.style.colorScheme = t;
+                } catch (e) {}
+            })();
+        </script>
+        <link rel="stylesheet" href="css/theme.css" />
+        <link rel="stylesheet" href="css/flashcards.css" />
+    </head>
+    <body>
+        <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+        <header class="topbar">
+            <div class="topbar-inner">
+                <a class="brand" href="index.html">
+                    <img src="quiz_icon.svg" alt="" width="30" height="30" />
+                    <span>Questionnaires <span class="brand-sub">2nde</span></span>
+                </a>
+                <div class="topbar-actions">
+                    <a class="btn btn-ghost btn-sm" href="index.html">
+                        <img src="assets/papicons/arrow-left.svg" class="papicon" alt="" /> Portail
+                    </a>
+                    <button class="theme-toggle" type="button" data-theme-toggle>
+                        <span class="theme-toggle-icon" aria-hidden="true"></span>
+                        <span class="theme-toggle-label">Thème clair</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <main id="main-content" class="fc-wrap" tabindex="-1">
+            <div class="fc-topbar-row">
+                <div class="fc-title-group">
+                    <h1>
+                        <img src="assets/papicons/sparkles.svg" class="papicon" alt="" />
+                        FlashQuestions
+                    </h1>
+                </div>
+
+                <div class="fc-controls-right">
+                    <div class="fc-mode-tabs" role="tablist" aria-label="Mode d'affichage">
+                        <button type="button" class="fc-mode-tab active" data-fc-mode="card" role="tab" aria-selected="true">
+                            <img src="assets/papicons/card.svg" class="papicon" alt="" /> Flashcard
+                        </button>
+                        <button type="button" class="fc-mode-tab" data-fc-mode="qcm" role="tab" aria-selected="false">
+                            <img src="assets/papicons/check.svg" class="papicon" alt="" /> QCM
+                        </button>
+                    </div>
+
+                    <div class="fc-memory-wrap">
+                        <button type="button" id="btn-memory-toggle" class="btn btn-ghost btn-sm" aria-expanded="false" aria-controls="fc-memory-menu">
+                            <img src="assets/papicons/gears.svg" class="papicon" alt="" /> Mémoire
+                        </button>
+
+                        <div id="fc-memory-menu" class="fc-memory-menu hidden" role="region" aria-label="Gestion de la mémoire">
+                            <div id="fc-memory-stats" class="fc-memory-stats">Chargement…</div>
+                            <button type="button" id="btn-export-srs" class="btn btn-ghost btn-sm fc-memory-item">
+                                <img src="assets/papicons/copy.svg" class="papicon" alt="" /> Exporter mémoire
+                            </button>
+                            <label class="btn btn-ghost btn-sm fc-memory-item" style="cursor:pointer;">
+                                <img src="assets/papicons/folder.svg" class="papicon" alt="" /> Importer mémoire
+                                <input type="file" id="input-import-srs" accept=".json,application/json" style="display:none;" />
+                            </label>
+                            <button type="button" id="btn-reset-srs" class="btn btn-ghost btn-sm fc-memory-item is-danger">
+                                <img src="assets/papicons/trash.svg" class="papicon" alt="" /> Supprimer mémoire
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= QUESTION EN CONTINU ================= -->
+            <section id="fc-session" class="fc-card" aria-live="polite">
+                <div class="fc-meta-badges">
+                    <div class="fc-badges-left">
+                        <span id="fc-badge-subject" class="fc-badge">Chargement…</span>
+                        <span id="fc-badge-quiz" class="fc-badge">Tous les cours</span>
+                        <span id="fc-badge-srs" class="fc-badge is-srs">Nouvelle</span>
+                    </div>
+                    <span id="fc-counter" class="fc-counter">Question #1</span>
+                </div>
+
+                <p id="fc-question-text" class="fc-question-text">Chargement de toutes les questions…</p>
+                <img id="fc-question-image" class="hidden" alt="Illustration de la question" style="max-width:100%; max-height:260px; border-radius:var(--radius); margin:0 auto 1rem; display:block;" />
+
+                <!-- Mode Flashcard -->
+                <div id="fc-flashcard-area" class="fc-flashcard-box">
+                    <button type="button" id="btn-reveal-answer" class="btn" disabled>
+                        Retourner la carte (Espace)
+                    </button>
+
+                    <div id="fc-answer-reveal" class="fc-answer-reveal hidden">
+                        <div id="fc-answer-pill" class="fc-answer-pill"></div>
+                        <p id="fc-card-explanation" class="fc-explanation"></p>
+
+                        <div class="fc-rate-row">
+                            <button type="button" id="btn-rate-ko" class="fc-rate-btn is-ko">
+                                <strong>À revoir (faux)</strong>
+                                <span id="fc-ko-hint">Reviendra demain (J+1)</span>
+                            </button>
+                            <button type="button" id="btn-rate-ok" class="fc-rate-btn is-ok">
+                                <strong>Réussi (juste)</strong>
+                                <span id="fc-ok-hint">Saute demain (J+2)</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mode FlashQCM -->
+                <div id="fc-qcm-area" class="hidden">
+                    <div id="fc-qcm-options" class="fc-qcm-options"></div>
+                    <div id="fc-qcm-feedback" class="fc-answer-reveal hidden">
+                        <p id="fc-qcm-status" style="margin:0 0 0.35rem; font-weight:800;"></p>
+                        <p id="fc-qcm-explanation" class="fc-explanation"></p>
+                        <div style="margin-top:0.9rem;">
+                            <button type="button" id="btn-qcm-next" class="btn">Question suivante →</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <p id="fc-status" class="fc-status" role="status"></p>
+        </main>
+
+        <script>
+            window.__QUIZ_NO_AUTOINIT__ = true;
+        </script>
+        <script src="js/theme.js"></script>
+        <script src="js/analytics.js"></script>
+        <script src="js/quiz.js"></script>
+        <script src="js/flashcards.js"></script>
+    </body>
+</html>

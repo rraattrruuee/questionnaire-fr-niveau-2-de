@@ -1,0 +1,313 @@
+/* ============================================================
+   flashcards.css — FlashQuestions directes & infinies (SRS)
+   S'appuie sur les variables CSS de theme.css (clair & sombre).
+   ============================================================ */
+
+.fc-wrap {
+  width: 100%;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 1.4rem 1rem 3.5rem;
+  box-sizing: border-box;
+}
+
+.fc-topbar-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.fc-title-group {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.fc-title-group h1 {
+  margin: 0;
+  font-size: clamp(1.25rem, 3vw, 1.6rem);
+  color: var(--text);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.fc-controls-right {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+}
+
+.fc-mode-tabs {
+  display: inline-flex;
+  gap: 0.25rem;
+  background: var(--surface);
+  padding: 0.25rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+}
+
+.fc-mode-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.38rem 0.75rem;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-muted);
+  font: inherit;
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.fc-mode-tab.active {
+  background: var(--primary);
+  color: var(--primary-contrast);
+}
+
+/* ---------- Menu Mémoire ---------- */
+.fc-memory-wrap {
+  position: relative;
+}
+
+.fc-memory-menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 0.45rem);
+  z-index: 40;
+  width: 250px;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md, 0 12px 32px rgba(0, 0, 0, 0.28));
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.fc-memory-stats {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 0.15rem;
+}
+
+.fc-memory-item {
+  width: 100%;
+  justify-content: flex-start;
+  text-align: left;
+}
+
+.fc-memory-item.is-danger:hover {
+  border-color: var(--danger, #ef4444);
+  color: var(--danger, #ef4444);
+}
+
+/* ---------- Carte Question ---------- */
+.fc-card {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: 1.5rem;
+}
+
+.fc-meta-badges {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.fc-badges-left {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.fc-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  background: var(--surface-2);
+  border: 1px solid var(--border-strong);
+  color: var(--text-muted);
+}
+
+.fc-badge.is-srs {
+  color: var(--primary);
+  border-color: var(--primary);
+}
+
+.fc-counter {
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: var(--text-muted);
+}
+
+.fc-question-text {
+  font-size: clamp(1.12rem, 2.6vw, 1.38rem);
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.5;
+  margin: 0 0 1.25rem;
+}
+
+.fc-flashcard-box {
+  background: var(--surface-2);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  padding: 1.4rem;
+  text-align: center;
+}
+
+.fc-answer-reveal {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px dashed var(--border-strong);
+  text-align: left;
+  animation: fcFade 0.2s ease;
+}
+
+@keyframes fcFade {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.fc-answer-pill {
+  display: inline-block;
+  padding: 0.4rem 0.9rem;
+  border-radius: var(--radius);
+  background: rgba(16, 185, 129, 0.16);
+  border: 1px solid rgba(16, 185, 129, 0.45);
+  color: var(--success, #10b981);
+  font-weight: 800;
+  font-size: 1.04rem;
+  margin-bottom: 0.55rem;
+}
+
+.fc-explanation {
+  margin: 0.4rem 0 0;
+  font-size: 0.94rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+.fc-rate-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0.85rem;
+  margin-top: 1.15rem;
+}
+
+@media (max-width: 560px) {
+  .fc-rate-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.fc-rate-btn {
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  transition: all 0.15s ease;
+}
+
+.fc-rate-btn span {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.fc-rate-btn.is-ko:hover {
+  border-color: #ef4444;
+  background: rgba(239, 68, 68, 0.12);
+}
+
+.fc-rate-btn.is-ok:hover {
+  border-color: #10b981;
+  background: rgba(16, 185, 129, 0.14);
+}
+
+/* ---------- Mode FlashQCM ---------- */
+.fc-qcm-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.fc-qcm-opt {
+  width: 100%;
+  text-align: left;
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-strong);
+  background: var(--surface-2);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.96rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.fc-qcm-opt:hover:not(:disabled) {
+  border-color: var(--primary);
+  transform: translateY(-1px);
+}
+
+.fc-qcm-opt.is-correct {
+  border-color: #10b981;
+  background: rgba(16, 185, 129, 0.16);
+  color: var(--success, #10b981);
+}
+
+.fc-qcm-opt.is-wrong {
+  border-color: #ef4444;
+  background: rgba(239, 68, 68, 0.16);
+  color: var(--danger, #ef4444);
+}
+
+.fc-status {
+  margin: 0.75rem 0 0;
+  font-size: 0.88rem;
+  font-weight: 600;
+  min-height: 1.2em;
+  text-align: center;
+}
+
+.fc-status.is-ok { color: var(--success, #10b981); }
+.fc-status.is-error { color: var(--danger, #ef4444); }
+
+.hidden {
+  display: none !important;
+}

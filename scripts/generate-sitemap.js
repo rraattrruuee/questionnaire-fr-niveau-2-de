@@ -23,6 +23,7 @@ const today = new Date().toISOString().slice(0, 10);
 
 const urls = [
   { loc: BASE_URL + "/", lastmod: today, changefreq: "weekly", priority: "1.0" },
+  { loc: BASE_URL + "/flashcards.html", lastmod: today, changefreq: "monthly", priority: "0.8" },
   { loc: BASE_URL + "/paragraphe-argumente.html", lastmod: today, changefreq: "monthly", priority: "0.8" },
   { loc: BASE_URL + "/quizmaster.html", lastmod: today, changefreq: "monthly", priority: "0.8" },
   { loc: BASE_URL + "/multiplayer/", lastmod: today, changefreq: "monthly", priority: "0.8" }
